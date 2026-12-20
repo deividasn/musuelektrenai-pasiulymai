@@ -11,7 +11,10 @@ from botas.geokodas import ar_elektrenu_krastas, geokoduoti
 from botas.rinkti import apdoroti_ir_issaugoti, kurti_id, paruosti_irasa
 from botas.saltiniai import (
     apibendrinti_savaitgalio_orus,
+    ar_atmestinas_irasas,
     ar_svarbu,
+    isvalyti_allevents_pavadinima,
+    isvalyti_eku_pavadinima,
     isvalyti_esvb_pavadinima,
     isvalyti_spaudos_pavadinima,
     parse_html_sarasas,
@@ -150,6 +153,35 @@ class TestParseriai(unittest.TestCase):
         )
         self.assertEqual(sp_pav, "OKT / Vilniaus miesto teatras: Šventoji | Elektrėnai")
         self.assertEqual(sp_salt, "77.lt")
+
+    def test_allevents_eku_ir_triuksmo_filtrai(self):
+        raw_ae = "kakava \ue87d \ue8df2027 Vasaris 04 - 19:00 „ROMANTIC SAX“ – JUOZAS KURAITIS Elektrėnai, Elektrėnų kultūros centras"
+        self.assertEqual(rasti_data_tekste(raw_ae, dt.date(2026, 12, 20)), "2027-02-04")
+        ae_pav, ae_vieta = isvalyti_allevents_pavadinima(raw_ae)
+        self.assertEqual(ae_pav, "„ROMANTIC SAX“ – JUOZAS KURAITIS")
+        self.assertEqual(ae_vieta, "Elektrėnų kultūros centras")
+
+        eku_pav = isvalyti_eku_pavadinima(
+            "2026-12-17 2027 METŲ DIDELIŲ GABARITŲ ATLIEKŲ SURINKIMO GRAFIKAI UAB „Elektrėnų komunalinis ūkis“ skelbia"
+        )
+        self.assertEqual(eku_pav, "2027 METŲ DIDELIŲ GABARITŲ ATLIEKŲ SURINKIMO GRAFIKAI")
+
+        self.assertTrue(ar_atmestinas_irasas("SKAIDRUMO PRANEŠIMAS", "", "https://www.kronika.lt/skaidrumo-pranesimas-29/"))
+        self.assertTrue(ar_atmestinas_irasas("In Memoriam Vardas", "", "https://www.kronika.lt/in-memoriam/"))
+        self.assertTrue(ar_atmestinas_irasas("Prevencinės programos", "", "https://www.elektrenuvsb.lt/prevencines-programos/"))
+        self.assertTrue(ar_atmestinas_irasas("Visos naujienos", "", "https://www.elektrenuap.lt/naujienos/"))
+
+        # Senesnė nei 14 d. naujiena turi būti atmesta
+        sena = {
+            "tipas": "naujienos",
+            "pavadinimas": "Sena 2024 m. naujiena",
+            "data": "2024-12-23",
+            "tekstas": "Senas pranešimas.",
+            "nuoroda": "https://www.elektrenuap.lt/naujienos/2024/senas/",
+            "saltinio_pav": "EAP",
+            "oficialus": True,
+        }
+        self.assertIsNone(paruosti_irasa(sena, dt.date(2026, 12, 20)))
 
 
 class TestIntegracijaIrSchema(unittest.TestCase):
