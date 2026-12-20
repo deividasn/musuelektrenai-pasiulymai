@@ -506,6 +506,9 @@ def parse_html_sarasas(
             pav_svarus, vieta_is_pav = isvalyti_allevents_pavadinima(pav_svarus)
         elif "eku.lt" in pilnas.lower():
             pav_svarus = isvalyti_eku_pavadinima(pav_svarus)
+        elif "elektrenai.lt" in pilnas.lower():
+            pav_svarus = re.sub(r"^\s*20\d{2}-\d{2}-\d{2}\s+", "", pav_svarus).strip()
+            pav_svarus = re.sub(r"\s*20\d{2}-\d{2}-\d{2}\s*[-–]\s*20\d{2}-\d{2}-\d{2}\s*$", "", pav_svarus).strip()
         irasas: Dict[str, object] = {
             "tipas": tipas,
             "pavadinimas": pav_svarus[:118],
@@ -708,8 +711,17 @@ SALTINIU_KONFIG = [
         "tipas": "html",
         "turinys": "naujienos",
         "url": "https://www.elektrenai.lt/",
-        "fallback_urls": ["https://elektrenai.lt/", "https://www.elektrenai.lt/go.php/lit/Naujienos"],
-        "regex": r"elektrenai\.lt/(?:go\.php|l\.php|naujienos/).*(?:article_id=|/\d+)",
+        "fallback_urls": ["https://elektrenai.lt/"],
+        "regex": r"elektrenai\.lt/l\.php.*m_article_view.*article_id=\d+",
+        "gauti_teksta": True,
+    },
+    {
+        "pav": "Elektrėnų savivaldybės kalendorius",
+        "tipas": "html",
+        "turinys": "renginiai",
+        "url": "https://www.elektrenai.lt/",
+        "fallback_urls": ["https://elektrenai.lt/"],
+        "regex": r"elektrenai\.lt/go\.php/lit/Kalendorius\?eventid=\d+",
         "gauti_teksta": True,
     },
     {

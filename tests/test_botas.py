@@ -183,6 +183,38 @@ class TestParseriai(unittest.TestCase):
         }
         self.assertIsNone(paruosti_irasa(sena, dt.date(2026, 12, 20)))
 
+    def test_elektrenai_lt_naujienos_ir_kalendorius(self):
+        html_el = """<html><body>
+          <a href="/l.php?tmpl_into[0]=index&tmpl_name[1]=m_article_view&article_id=12345">
+            2026-12-16 Dėl UAB „VAATC“ Vilniaus regioninio nepavojingų atliekų sąvartyno
+          </a>
+          <a href="/go.php/lit/Klausimai-atsakymai/1">Klausimai-atsakymai</a>
+          <a href="/go.php/lit/Kalendorius?eventid=2896">Kalėdinė vakaronė Beižionyse2026-12-26 - 2026-12-26</a>
+        </body></html>"""
+        n = parse_html_sarasas(
+            html_el,
+            "https://www.elektrenai.lt/",
+            "Elektrėnų savivaldybė",
+            r"elektrenai\.lt/l\.php.*m_article_view.*article_id=\d+",
+            tipas="naujienos",
+            siandien=dt.date(2026, 12, 20),
+        )
+        self.assertEqual(len(n), 1)
+        self.assertEqual(n[0]["data"], "2026-12-16")
+        self.assertTrue(n[0]["pavadinimas"].startswith("Dėl UAB"))
+
+        r = parse_html_sarasas(
+            html_el,
+            "https://www.elektrenai.lt/",
+            "Elektrėnų savivaldybės kalendorius",
+            r"elektrenai\.lt/go\.php/lit/Kalendorius\?eventid=\d+",
+            tipas="renginiai",
+            siandien=dt.date(2026, 12, 20),
+        )
+        self.assertEqual(len(r), 1)
+        self.assertEqual(r[0]["pavadinimas"], "Kalėdinė vakaronė Beižionyse")
+        self.assertTrue(r[0]["pradzia"].startswith("2026-12-26"))
+
 
 class TestIntegracijaIrSchema(unittest.TestCase):
     def test_pilnas_ciklas_deduplikacija_ir_php_schema(self):
