@@ -21,7 +21,7 @@ from typing import Dict, List, Optional, Tuple
 
 from .di_redaktorius import isvalyti_teksta, redaguoti_naujiena
 from .geokodas import geokoduoti
-from .saltiniai import atpazinti_renginio_kategorija, surinkti_visus_saltinius
+from .saltiniai import ar_atmestinas_irasas, atpazinti_renginio_kategorija, surinkti_visus_saltinius
 from .savaitgalio_gidas import kurti_savaitgalio_gida
 from .telegram_pranesimas import siusti_telegram_suvestine
 
@@ -134,6 +134,14 @@ def paruosti_irasa(zalias: Dict[str, object], siandien: dt.date) -> Optional[Tup
     data_iso = str(zalias.get("data") or siandien.isoformat())[:10]
     if not re.match(r"^\d{4}-\d{2}-\d{2}$", data_iso):
         data_iso = siandien.isoformat()
+    # Praleidžiame senesnes nei 14 dienų naujienas ir atmestinus (reklama/klaidos) įrašus
+    try:
+        if (siandien - dt.date.fromisoformat(data_iso)).days > 14:
+            return None
+    except ValueError:
+        pass
+    if ar_atmestinas_irasas(pav, str(zalias.get("tekstas") or ""), nuoroda):
+        return None
 
     red = redaguoti_naujiena(
         pavadinimas=pav,
