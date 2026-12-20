@@ -13,6 +13,7 @@ from botas.saltiniai import (
     apibendrinti_savaitgalio_orus,
     ar_atmestinas_irasas,
     ar_svarbu,
+    istraukti_straipsnio_teksta,
     isvalyti_allevents_pavadinima,
     isvalyti_eku_pavadinima,
     isvalyti_esvb_pavadinima,
@@ -214,6 +215,21 @@ class TestParseriai(unittest.TestCase):
         self.assertEqual(len(r), 1)
         self.assertEqual(r[0]["pavadinimas"], "Kalėdinė vakaronė Beižionyse")
         self.assertTrue(r[0]["pradzia"].startswith("2026-12-26"))
+
+    def test_istraukti_straipsnio_teksta_be_meniu(self):
+        html_doc = """<html><head><title>Elektrėnų savivaldybė - straipsniai</title></head>
+        <body>
+          <nav><ul><li>Meniu</li><li>Gyventojams</li><li>Klausimai-atsakymai</li></ul></nav>
+          <div class="article_a_text">
+            <p>2026-12-16</p>
+            <p>Pateikta UAB „VAATC“ Vilniaus regioninio sąvartyno patikslinta paraiška TIPK leidimui pakeisti.</p>
+          </div>
+          <footer>Kontaktai ir slapukai</footer>
+        </body></html>"""
+        txt = istraukti_straipsnio_teksta(html_doc)
+        self.assertIn("Pateikta UAB", txt)
+        self.assertNotIn("Klausimai-atsakymai", txt)
+        self.assertNotIn("Elektrėnų savivaldybė - straipsniai", txt)
 
 
 class TestIntegracijaIrSchema(unittest.TestCase):

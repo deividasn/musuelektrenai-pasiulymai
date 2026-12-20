@@ -133,13 +133,16 @@ def gauti_url(url: str, timeout: int = 18) -> Optional[str]:
 
 
 class _PaprastasTekstas(HTMLParser):
-    """Ištraukia švarų matomą tekstą ir nuorodas iš HTML (be script/style/nav)."""
+    """Ištraukia švarų matomą tekstą ir nuorodas iš HTML (be script/style/head)."""
 
-    PRALEISTI = {"script", "style", "noscript", "svg", "iframe"}
+    PRALEISTI = {"script", "style", "noscript", "svg", "iframe", "head", "title"}
 
-    def __init__(self) -> None:
+    def __init__(self, praleisti_nav: bool = False) -> None:
         super().__init__(convert_charrefs=True)
         self._gylis = 0
+        self._praleisti = set(self.PRALEISTI)
+        if praleisti_nav:
+            self._praleisti.update({"header", "nav", "footer", "aside"})
         self.dalys: List[str] = []
         self.nuorodos: List[Tuple[str, str]] = []
         self._a_href: Optional[str] = None
@@ -147,7 +150,7 @@ class _PaprastasTekstas(HTMLParser):
 
     def handle_starttag(self, tag: str, attrs: List[Tuple[str, Optional[str]]]) -> None:
         t = tag.lower()
-        if t in self.PRALEISTI:
+        if t in self._praleisti:
             self._gylis += 1
             return
         if self._gylis > 0:
@@ -163,7 +166,7 @@ class _PaprastasTekstas(HTMLParser):
 
     def handle_endtag(self, tag: str) -> None:
         t = tag.lower()
-        if t in self.PRALEISTI and self._gylis > 0:
+        if t in self._praleisti and self._gylis > 0:
             self._gylis -= 1
             return
         if self._gylis > 0:
@@ -185,9 +188,9 @@ class _PaprastasTekstas(HTMLParser):
             self._a_tekstas.append(data)
 
 
-def html_i_teksta(html_str: str) -> str:
+def html_i_teksta(html_str: str, praleisti_nav: bool = False) -> str:
     """Paverčia HTML fragmentą į tvarkingą pastraipų tekstą."""
-    p = _PaprastasTekstas()
+    p = _PaprastasTekstas(praleisti_nav=praleisti_nav)
     p.feed(html_str or "")
     s = "".join(p.dalys)
     s = html.unescape(s)
@@ -196,19 +199,48 @@ def html_i_teksta(html_str: str) -> str:
     return "\n\n".join(pastraipos)
 
 
+def _istraukti_div_klase(html_str: str, klases_regex: str) -> str:
+    """Subalansuotai ištraukia <div class="...klase...">...</div> turinį (įskaitant vidinius div)."""
+    m = re.search(r'<div\b[^>]*class="[^"]*(?:' + klases_regex + r')[^"]*"[^>]*>', html_str or "", re.IGNORECASE)
+    if not m:
+        return ""
+    pradzia = m.end()
+    gylis = 1
+    for tag in re.finditer(r"<(/?)div\b", html_str[pradzia:], re.IGNORECASE):
+        gylis += -1 if tag.group(1) else 1
+        if gylis == 0:
+            return html_str[pradzia : pradzia + tag.start()]
+    return html_str[pradzia : pradzia + 8000]
+
+
 def istraukti_straipsnio_teksta(html_str: str) -> str:
-    """Bando rasti pagrindinį straipsnio bloką (<article> / <main>) ir grąžina švarų tekstą."""
+    """Bando rasti pagrindinį straipsnio bloką (be svetainės meniu/header/footer) ir grąžina švarų tekstą."""
+    # 1. Konkretūs straipsnių blokai (pvz., elektrenai.lt „article_a_text“, WP „entry-content“ ir kt.)
+    bloko_html = _istraukti_div_klase(
+        html_str,
+        r"article_a_text|entry-content|article-body|post-content|news-content|content-text|article_text|news-view",
+    )
+    if bloko_html:
+        txt = html_i_teksta(bloko_html, praleisti_nav=True)
+        if len(txt) >= 60:
+            return txt
+    # 2. Semantiniai <article> arba <main> blokai
     for pat in (
         r"<article\b[^>]*>(.*?)</article>",
         r"<main\b[^>]*>(.*?)</main>",
-        r'<div[^>]+class="[^"]*(?:entry-content|article-body|post-content|news-content|content-text)[^"]*"[^>]*>(.*?)</div>',
     ):
         m = re.search(pat, html_str or "", flags=re.IGNORECASE | re.DOTALL)
         if m:
-            txt = html_i_teksta(m.group(1))
+            txt = html_i_teksta(m.group(1), praleisti_nav=True)
             if len(txt) >= 80:
                 return txt
-    return html_i_teksta(html_str)
+    # 3. Atsarginis kelias: tik <p> pastraipos (išvengia šoninių <ul>/<li> meniu sąrašų!)
+    be_nav = re.sub(r"<(?:header|nav|footer|aside|script|style)\b[^>]*>.*?</(?:header|nav|footer|aside|script|style)>", " ", html_str or "", flags=re.IGNORECASE | re.DOTALL)
+    ps = [html_i_teksta(x) for x in re.findall(r"<p\b[^>]*>(.*?)</p>", be_nav, flags=re.IGNORECASE | re.DOTALL)]
+    ps = [x for x in ps if len(x) >= 35 and "slapuk" not in x.lower() and "cookie" not in x.lower()]
+    if ps:
+        return "\n\n".join(ps[:12])
+    return ""
 
 
 def rasti_data_tekste(tekstas: str, siandien: Optional[dt.date] = None) -> Optional[str]:
