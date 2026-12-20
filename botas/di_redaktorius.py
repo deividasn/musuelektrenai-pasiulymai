@@ -128,7 +128,7 @@ def redaguoti_naujiena(
         )
         try:
             if gemini_raktas:
-                modelis = os.environ.get("LLM_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+                modelis = os.environ.get("LLM_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
                 raw = _call_gemini(promptas, gemini_raktas, modelis)
             else:
                 modelis = os.environ.get("LLM_MODEL", "gpt-4o-mini").strip() or "gpt-4o-mini"
