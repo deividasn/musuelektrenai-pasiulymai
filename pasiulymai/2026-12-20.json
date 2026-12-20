@@ -121,6 +121,23 @@
       "auto": true
     },
     {
+      "id": "edukacine-pamokele-apie-higiena-semeli-2026-12-15-b82967",
+      "pavadinimas": "Edukacinė pamokėlė apie higieną Semeliškių gimnazijos priešmokyklinukams",
+      "data": "2026-12-15",
+      "tekstas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko edukacinė pamokėlė apie užkrečiamųjų ligų prevenciją ir rankų higieną. Vaikai sužinojo apie rankų plovimo svarbą, mokėsi taisyklingai naudotis muilu bei vandeniu ir atliko praktines užduotis.\n\nŠi veikla padeda mūsų krašto mažiausiesiems įgyti sveikatai palankių įpročių, išmokti saugoti savo bei draugų sveikatą ir susipažinti su kosėjimo bei čiaudėjimo etiketu.\n\nDaugiau informacijos apie šį renginį ir kitas visuomenės sveikatos biuro iniciatyvas galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": true,
+      "galioja": "2026-12-22",
+      "vieta": "Semeliškės",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 5,
+      "kodel": "Trumpa ir aiški bendruomeninė naujiena apie vaikų sveikatą be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "elektrenu-versmes-gimnazijoje-ivyko-ja-2026-12-15-559ade",
       "pavadinimas": "Elektrėnų „Versmės“ gimnazijoje įvyko jaunimo apdovanojimai „(Gal)aktyvūs 2026“",
       "data": "2026-12-15",
@@ -682,6 +699,23 @@
       "auto": true
     },
     {
+      "id": "sveikatos-valandeles-pylimu-lopselyje-2026-12-10-c5ebca",
+      "pavadinimas": "Sveikatos valandėlės Pylimų lopšelyje-darželyje",
+      "data": "2026-12-10",
+      "tekstas": "Pylimų lopšelyje-darželyje vyko sveikatos valandėlės, skirtos higienos įgūdžiams lavinti. Vaikai per eksperimentus ir žaidimus susipažino su asmens higiena bei sužinojo, kaip muilas padeda apsisaugoti nuo nešvarumų.\n\nŠios veiklos padeda mažiausiems bendruomenės nariams suprasti švaros svarbą per patirtį ir žaidimus. Vaikai sužinojo, kiek laiko reikia plauti rankas, ir patys tapo švaros ambasadoriais.\n\nDaugiau informacijos apie Visuomenės sveikatos biuro organizuojamus užsiėmimus galima rasti biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Pylimų lopšelis-darželis",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/sveikatos-valandeles-higienos-igudziu-lavinimui-pylimu-lopselyje-darzelyje/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parengtas remiantis tik šaltinyje pateikta informacija, išlaikant bendruomeninį toną ir nepridėjimą išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "2026-12-08-ieskome-valytojos-o-ieskome-2026-12-08-da1efb",
       "pavadinimas": "2026-12-08 IEŠKOME VALYTOJOS (-O) Ieškome žmogaus, kuriam patinka tvarka ir švara. Darbas tinkamas ir neturintiems pat",
       "data": "2026-12-08",
@@ -764,6 +798,23 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/viktorina-protu-musis-aids-geriau-zinoti/",
       "ivertinimas": 4,
       "kodel": "Pateikta informacija apie visuomenės sveikatos biuro organizuotą renginį mokykloje be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "viktorina-protu-musis-aids-geriau-zino-2026-12-07-1177d0",
+      "pavadinimas": "Viktorina–protų mūšis „AIDS – geriau žinoti“ Ąžuolyno progimnazijoje",
+      "data": "2026-12-07",
+      "tekstas": "Ąžuolyno progimnazijoje vyko viktorina–protų mūšis „AIDS – geriau žinoti“. Renginio metu mokiniai gilino žinias apie ŽIV ir AIDS prevenciją bei ugdė atsakingą požiūrį į sveikatą.\n\nŠis renginys moksleiviams davė progą pasitikrinti žinias ir stiprinti komandinį darbą. Varžybose geriausiai sekėsi aštuntokams: pirmoji vieta atiteko 8E klasei, o antroji – 8C klasės komandai.\n\nDaugiau informacijos apie renginį ir visuomenės sveikatos biuro veiklą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų „Ąžuolyno“ progimnazija",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/viktorina-protu-musis-aids-geriau-zinoti/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena atitinka bendruomenės portalo formatą ir remiasi tik pateiktu šaltiniu.",
       "auto": true
     },
     {
@@ -1291,6 +1342,23 @@
       "nuoroda": "https://vilnius.policija.lrv.lt/lt/naujienos/pavogto-automobilio-byloje-trys-itariamieji-rasta-ir-galimai-nusikalstamai-veiklai-skirta-iranga-video-RPyn/",
       "ivertinimas": 3,
       "kodel": "Naujiena paremta tik patvirtintu policijos pranešimu be išgalvotų detalių.",
+      "auto": false
+    },
+    {
+      "id": "policija-sulaike-itariamuosius-del-ele-2026-12-11-dbd24f",
+      "pavadinimas": "Policija sulaikė įtariamuosius dėl Elektrėnuose pavogto automobilio",
+      "data": "2026-12-11",
+      "tekstas": "Vilniaus apskrities policija pranešė apie baigtą tyrimą dėl spalio pabaigoje Elektrėnuose, Trakų gatvėje, iš aikštelės pavogto automobilio „Hyundai Tucson IX35“. Pareigūnai nustatė tris įtariamuosius bei aptiko galimai nusikalstamai veiklai skirtą įrangą.\n\nTokie įvykiai primena apie būtinybę pasirūpinti savo turto saugumu ir atsargiau palikti transporto priemones bendrose stovėjimo aikštelėse.\n\nDaugiau informacijos ir vaizdo medžiagą galima rasti oficialioje Vilniaus apskrities policijos svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://vilnius.policija.lrv.lt/lt/naujienos/pavogto-automobilio-byloje-trys-itariamieji-rasta-ir-galimai-nusikalstamai-veiklai-skirta-iranga-video-RPyn/",
+      "ivertinimas": 3,
+      "kodel": "Naujiena paremta tik Vilniaus apskrities policijos pranešimu be išgalvotų detalių.",
       "auto": false
     }
   ],
