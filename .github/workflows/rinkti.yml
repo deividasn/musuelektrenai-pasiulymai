@@ -1,0 +1,61 @@
+name: Rinkti Elektrėnų naujienas ir renginius
+
+on:
+  schedule:
+    # Kas 3 valandas (UTC; LT laiku: 02:15, 05:15, 08:15, 11:15, 14:15, 17:15, 20:15, 23:15)
+    - cron: '15 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      savaitgalis:
+        description: 'Priverstinai sugeneruoti savaitgalio gidą'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+
+jobs:
+  rinkti:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Atsisiųsti saugyklą
+        uses: actions/checkout@v4
+
+      - name: Paruošti Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Paleisti testus
+        run: python -m unittest discover -s tests -v
+
+      - name: Surinkti naujienas ir renginius
+        env:
+          TZ: Europe/Vilnius
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          FLAGS=""
+          if [ "${{ github.event.inputs.savaitgalis }}" = "true" ]; then
+            FLAGS="--savaitgalis"
+          fi
+          python -m botas.rinkti --isvestis pasiulymai --busena duomenys/matyti.json $FLAGS
+
+      - name: Įkelti naujus pasiūlymus į saugyklą
+        run: |
+          git config user.name "musuelektrenai-bot"
+          git config user.email "bot@musuelektrenai.lt"
+          git add pasiulymai/ duomenys/matyti.json socialiniai-ruosiniai/ || true
+          if git diff --cached --quiet; then
+            echo "Naujų įrašų nėra."
+            exit 0
+          fi
+          git commit -m "Nauji Elektrėnų pasiūlymai ($(date +%Y-%m-%d_%H:%M))"
+          git push
