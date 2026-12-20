@@ -48,6 +48,41 @@ OFICIALUS_DOMENAI = {
     "lhf.lv",
 }
 
+# Politinės reklamos, nekrologų ir techninių klaidų filtrai (pagal musuelektrenai.lt taisykles)
+ATMETAMI_PAV_RAKTAZODZIAI = (
+    "skaidrumo pranešimas",
+    "politinė reklama",
+    "politine reklama",
+    "in memoriam",
+    "cms made simple",
+    "error console",
+)
+
+ATMETAMI_URL_FRAGM = (
+    "/pagrindinis-meniu-",
+    "/prevencines-programos",
+    "ankstyvosios-diagnostikos",
+    "-prevencine-programa",
+    "dantu-dengimas-silantais",
+    "-ataskaita-202",
+)
+
+IGNORUOTI_NUORODU_PAV = {
+    "plačiau",
+    "skaityti daugiau",
+    "daugiau",
+    "naujienos",
+    "visos naujienos",
+    "pamatyti daugiau",
+    "renginiai",
+    "visi renginiai",
+    "pradžia",
+    "prevencinės programos",
+    "visuomenės sveikatos stiprinimas",
+    "visuomenės sveikatos stebėsena",
+    "daugiau naujienų",
+}
+
 LT_MENESIAI = {
     "saus": 1, "vasar": 2, "kov": 3, "baland": 4, "geguž": 5, "geguz": 5,
     "biržel": 6, "birzel": 6, "liep": 7, "rugpjū": 8, "rugpju": 8,
@@ -187,9 +222,9 @@ def rasti_data_tekste(tekstas: str, siandien: Optional[dt.date] = None) -> Optio
             return dt.date(y, mo, d).isoformat()
         except ValueError:
             pass
-    # 2. Lietuviškas formatas: „2026 m. gruodžio 20 d.“ arba „gruodžio 20 d.“
+    # 2. Lietuviškas formatas: „2026 m. gruodžio 20 d.“ arba „2027 Vasaris 04“ arba „gruodžio 20 d.“
     m2 = re.search(
-        r"(?:(20\d{2})\s*m\.?\s*)?([a-ząčęėįšųūž]{4,12})\s+(\d{1,2})\s*d\.?",
+        r"(?:(20\d{2})\s*(?:m\.?\s*)?)?([a-ząčęėįšųūž]{4,12})\s+(\d{1,2})(?:\s*d\.?|\b)",
         tekstas.lower(),
     )
     if m2:
@@ -250,6 +285,53 @@ def isvalyti_esvb_pavadinima(pav: str) -> Tuple[str, str]:
             s = m_po.group(1).strip()
             break
     return s, vieta
+
+
+def isvalyti_allevents_pavadinima(pav: str) -> Tuple[str, str]:
+    """
+    Iš allevents.lt kortelės:
+    'kakava  2027 Vasaris 04 - 19:00 „ROMANTIC SAX“ ... Elektrėnai, Elektrėnų kultūros centras'
+    ištraukia švarų (pavadinimą, vietą).
+    """
+    s = re.sub(r"[\ue000-\uf8ff]", " ", pav)
+    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"^(?:bilietai|kakava|tiketa|paysera)\s+", "", s, flags=re.IGNORECASE)
+    s = re.sub(
+        r"^20\d{2}\s+[A-ZĄČĘĖĮŠŲŪŽa-ząčęėįšųūž]+\s+\d{1,2}\s*[-–]\s*\d{1,2}:\d{2}\s*",
+        "",
+        s,
+    )
+    vieta = ""
+    m_v = re.search(r"\s+Elektrėnai,\s+(.+)$", s)
+    if m_v:
+        vieta = m_v.group(1).strip()
+        s = s[: m_v.start()].strip()
+    return s, vieta
+
+
+def isvalyti_eku_pavadinima(pav: str) -> str:
+    """Pašalina priekinę datą (2026-12-17) ir nutraukia per ilgą eku.lt anonso tęsinį."""
+    s = re.sub(r"^\s*20\d{2}[-./]\d{2}[-./]\d{2}\s+", "", pav).strip()
+    for riba in (" UAB „Elektrėnų komunalinis", " Informuojame,", " nformuojame,", " Bendrovė ", " Ieškome žmogaus"):
+        idx = s.find(riba)
+        if idx >= 18:
+            s = s[:idx].strip(" .:-")
+            break
+    return s
+
+
+def ar_atmestinas_irasas(pavadinimas: str, tekstas: str = "", url: str = "") -> bool:
+    """Atfiltruoja politinę reklamą, nekrologus, CMS klaidas ir statinius meniu puslapius."""
+    p_low = f"{pavadinimas} {tekstas[:300]}".lower()
+    if any(k in p_low for k in ATMETAMI_PAV_RAKTAZODZIAI):
+        return True
+    u_low = url.lower()
+    if any(f in u_low for f in ATMETAMI_URL_FRAGM):
+        return True
+    # Bare index/archive endpoints like /naujienos/ or /naujienos/536 or /naujienos-ir-aktualijos
+    if re.search(r"/(?:naujienos|naujienos-ir-aktualijos|naujienos/\d+)/?$", u_low):
+        return True
+    return False
 
 
 def isvalyti_spaudos_pavadinima(pav: str) -> Tuple[str, str]:
@@ -342,6 +424,8 @@ def parse_rss(
             pass
 
         svarus_pav = html.unescape(title)
+        if ar_atmestinas_irasas(svarus_pav, tekstas, link):
+            continue
         galut_saltinis = saltinio_pav
         if spaudos_apzvalga:
             svarus_pav, rad_salt = isvalyti_spaudos_pavadinima(svarus_pav)
@@ -393,8 +477,6 @@ def parse_html_sarasas(
     matyti_url = set()
     rez: List[Dict[str, object]] = []
 
-    ignoruoti_pav = {"plačiau", "skaityti daugiau", "daugiau", "naujienos", "renginiai", "visi renginiai", "pradžia"}
-
     for href, pav in p.nuorodos:
         pilnas = urllib.parse.urljoin(baze_url, href)
         if not pilnas.startswith(("http://", "https://")):
@@ -402,17 +484,28 @@ def parse_html_sarasas(
         if not pat.search(pilnas):
             continue
         pav_svarus = re.sub(r"\s+", " ", html.unescape(pav)).strip()
-        if len(pav_svarus) < 12 or pav_svarus.lower() in ignoruoti_pav:
+        if len(pav_svarus) < 12 or pav_svarus.lower() in IGNORUOTI_NUORODU_PAV:
+            continue
+        if ar_atmestinas_irasas(pav_svarus, "", pilnas):
             continue
         if pilnas in matyti_url:
             continue
         matyti_url.add(pilnas)
 
-        data_iso = rasti_data_tekste(pav_svarus, siandien) or siandien.isoformat()
+        data_iso = rasti_data_tekste(pav_svarus, siandien)
+        if not data_iso:
+            m_url_y = re.search(r"/(20\d{2})/", pilnas)
+            if m_url_y and int(m_url_y.group(1)) < siandien.year:
+                continue
+            data_iso = siandien.isoformat()
         laikas = rasti_laika_tekste(pav_svarus)
         vieta_is_pav = ""
         if "esvb.lt" in pilnas.lower():
             pav_svarus, vieta_is_pav = isvalyti_esvb_pavadinima(pav_svarus)
+        elif "allevents.lt" in pilnas.lower():
+            pav_svarus, vieta_is_pav = isvalyti_allevents_pavadinima(pav_svarus)
+        elif "eku.lt" in pilnas.lower():
+            pav_svarus = isvalyti_eku_pavadinima(pav_svarus)
         irasas: Dict[str, object] = {
             "tipas": tipas,
             "pavadinimas": pav_svarus[:118],
@@ -632,7 +725,7 @@ SALTINIU_KONFIG = [
         "tipas": "html",
         "turinys": "naujienos",
         "url": "https://www.elektrenuvsb.lt/naujienos/",
-        "regex": r"elektrenuvsb\.lt/(?:naujienos/|20\d{2}/|[a-z0-9-]+-[a-z0-9-]+/)",
+        "regex": r"elektrenuvsb\.lt/naujienos/[a-z0-9-]+",
         "gauti_teksta": True,
     },
     {
