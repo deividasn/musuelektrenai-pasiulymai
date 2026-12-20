@@ -36,6 +36,23 @@
       "auto": true
     },
     {
+      "id": "patikslinta-uab-vaatc-savartyno-parais-2026-12-16-4157b7",
+      "pavadinimas": "Patikslinta UAB „VAATC“ sąvartyno paraiška TIPK leidimui pakeisti",
+      "data": "2026-12-16",
+      "tekstas": "Elektrėnų savivaldybėje, Vidugirio kaimo teritorijoje, eksploatuojamam Vilniaus regioninio nepavojingų atliekų sąvartynui pateikta patikslinta paraiška taršos integruotos prevencijos ir kontrolės leidimui pakeisti.\n\nGyventojai kviečiami susipažinti su šiuo dokumentu ir teikti savo pasiūlymus bei pastabas atsakingoms institucijoms iki nustatyto termino pabaigos.\n\nDaugiau informacijos ir pačią paraišką galima rasti Aplinkos apsaugos agentūros interneto svetainėje.",
+      "svarbu": true,
+      "galioja": "2026-12-22",
+      "vieta": "Vidugirio k., Vievio sen.",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8126",
+      "ivertinimas": 5,
+      "kodel": "Pateikta informacija apie savivaldybės teritorijoje esančio sąvartyno TIPK leidimo patikslinimą.",
+      "auto": true
+    },
+    {
       "id": "2026-12-15-semeliskiu-gimnazijos-pries-2026-12-15-737433",
       "pavadinimas": "2026-12-15 Semeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko edukacinė pamokėlė Plačiau",
       "data": "2026-12-15",
@@ -67,6 +84,57 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/pavojai-tykantys-ziema/",
       "ivertinimas": 5,
       "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "pamokele-apie-higiena-semeliskiu-gimna-2026-12-15-de5b1f",
+      "pavadinimas": "Pamokėlė apie higieną Semeliškių gimnazijos priešmokyklinukams",
+      "data": "2026-12-15",
+      "tekstas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko edukacinė pamokėlė apie užkrečiamųjų ligų prevenciją. Vaikai sužinojo apie rankų higienos svarbą ir mokėsi taisyklingai plauti rankas su muilu bei vandeniu.\n\nŠi veikla padeda mažiausiems mūsų krašto gyventojams įgyti sveikatai palankių įpročių. Vaikai pakartojo, kaip apsisaugoti nuo virusų ir bakterijų bei kaip taisyklingai elgtis kosėjant ar čiaudėjant.\n\nDaugiau informacijos apie šį užsiėmimą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": true,
+      "galioja": "2026-12-22",
+      "vieta": "Semeliškių gimnazija",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 5,
+      "kodel": "Pateikiama trumpa žinutė apie sveikos gyvensenos pamokėlę darželinukams be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "vievio-darzelyje-eglute-vyko-uzsiemima-2026-12-15-f0c412",
+      "pavadinimas": "Vievio darželyje „Eglutė“ vyko užsiėmimas apie saugumą žiemą",
+      "data": "2026-12-15",
+      "tekstas": "Vievio lopšelyje-darželyje „Eglutė“ visuomenės sveikatos specialistė Dovilė Kieravičienė vedė edukacinę veiklą „Pavojai tykantys žiemą“. Jos metu su vaikais kalbėta apie žiemos ypatumus ir lauke tykančius pavojus, tokius kaip slidūs šaligatviai, varvekliai, plonas ledas ar šaltis.\n\nMažieji sužinojo, kaip saugiai elgtis lauke, kodėl negalima lipti ant užšalusių vandens telkinių ar laužyti varveklių. Vaikai taip pat mokėsi tinkamai apsirengti šaltuoju metu laiku ir per praktines užduotis bei paveikslėlių aptarimą pratinosi atpažinti pavojingas situacijas.\n\nDaugiau informacijos apie Visuomenės sveikatos biuro veiklas galima rasti įstaigos interneto svetainėje www.elektrenuvsb.lt.",
+      "svarbu": true,
+      "galioja": "2026-12-22",
+      "vieta": "Vievio lopšelis-darželis „Eglutė“",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/pavojai-tykantys-ziema/",
+      "ivertinimas": 5,
+      "kodel": "Naujiena trumpai ir aiškiai informuoja bendruomenę apie vaikams rudenį/žiemą svarbią sveikatos ir saugumo edukaciją be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "elektrenu-versmes-gimnazijoje-ivyko-ja-2026-12-15-559ade",
+      "pavadinimas": "Elektrėnų „Versmės“ gimnazijoje įvyko jaunimo apdovanojimai „(Gal)aktyvūs 2026“",
+      "data": "2026-12-15",
+      "tekstas": "Elektrėnų „Versmės“ gimnazijoje susirinko bendruomenės nariai ir jaunimas, kur vyko kasmetiniai apdovanojimai „(Gal)aktyvūs 2026“. Šių metų tema „Sutemų perlai“ skirta pastebėti bei įvertinti žmones ir organizacijas, kurie savo idėjomis prisideda prie aktyvesnio jaunimo gyvenimo savivaldybėje. Renginio metu buvo paskelbti ir apdovanoti dešimties nominacijų laimėtojai.\n\nMums, Elektrėnų krašto gyventojams, tai proga pasidžiaugti aktyviais kaimynais, jaunimu, darbdaviais bei ugdytojais, kuriančiais geresnę aplinką. Apdovanojimai atkreipia dėmesį į tuos, kurie ugdo jaunimo saviraišką, skatina savanorystę ir garsina kraštą sporto bei meno srityse.\n\nDaugiau informacijos apie visus šių metų nominantus ir renginį galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų „Versmės“ gimnazija",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8125",
+      "ivertinimas": 5,
+      "kodel": "Tekstas parašytas ramiu bendruomenišku tonu, laikantis visų administratoriaus nurodymų ir taisyklių.",
       "auto": true
     },
     {
@@ -325,6 +393,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-savivaldybe-susidure-su-micr-2026-12-18-376061",
+      "pavadinimas": "Elektrėnų savivaldybė susidūrė su „Microsoft“ pažeidžiamumu",
+      "data": "2026-12-18",
+      "tekstas": "Visame pasaulyje ir Lietuvoje fiksuojami kibernetiniai incidentai, susiję su „Microsoft“ pažeidžiamumu. Ši ataka buvo nukreipta ir į Elektrėnų savivaldybės informacinę sistemą.\n\nAtlikus patikrinimą paaiškėjo, kad jokie duomenys nenutekėjo, nebuvo panaikinti ar pakeisti. Savivaldybė po šio įvykio ėmėsi papildomų saugumo priemonių.\n\nDaugiau informacijos apie saugumo situaciją galima ieškoti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8127",
+      "ivertinimas": 4,
+      "kodel": "Naujiena parengta tik iš pateikto šaltinio be jokių išgalvotų detalių.",
+      "auto": true
+    },
+    {
       "id": "2026-12-17-2027-metu-dideliu-gabaritu-2026-12-17-92a750",
       "pavadinimas": "2026-12-17 2027 METŲ DIDELIŲ GABARITŲ ATLIEKŲ SURINKIMO GRAFIKAI UAB „Elektrėnų komunalinis ūkis“ skelbia 2027 metų di",
       "data": "2026-12-17",
@@ -373,6 +458,40 @@
       "nuoroda": "https://www.eku.lt/naujienos/536/2027-metu-dideliu-gabaritu-atlieku-surinkimo-grafikai:331",
       "ivertinimas": 4,
       "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
+      "id": "paskelbti-nauji-dideliu-gabaritu-atlie-2026-12-17-1603d8",
+      "pavadinimas": "Paskelbti nauji didelių gabaritų atliekų surinkimo grafikai",
+      "data": "2026-12-17",
+      "tekstas": "UAB „Elektrėnų komunalinis ūkis“ paskelbė naujus didelių gabaritų atliekų surinkimo grafikus, skirtus savivaldybės gyventojams.\n\nŠie grafikai padeda palaikyti tvarką prie konteinerių aikštelių ir užtikrina, kad stambios atliekos būtų išvežamos laiku. Kiekvienai gyvenamajai vietovei ir namų tipui taikoma skirtinga atliekų surinkimo bei registracijos tvarka.\n\nIšsamius grafikus, registracijos numerius ir tikslias sąlygas gyventojai gali rasti „Elektrėnų komunalinio ūkio“ interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/2027-metu-dideliu-gabaritu-atlieku-surinkimo-grafikai:331",
+      "ivertinimas": 4,
+      "kodel": "Pateikiama informacija apie paskelbtus atliekų surinkimo grafikus be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "pokyciai-elektrenu-autobusu-parko-eism-2026-12-17-a5bbb9",
+      "pavadinimas": "Pokyčiai Elektrėnų autobusų parko eisme šventiniu laikotarpiu",
+      "data": "2026-12-17",
+      "tekstas": "Elektrėnų autobusų parkas praneša, kaip šventinėmis dienomis kursuos vietinio ir priemiestinio reguliaraus susisiekimo autobusai. Gruodžio 24, gruodžio 25 ir sausio 1 dienomis autobusai važiuos pagal sekmadienio tvarkaraštį. Gruodžio 26 dieną eismas bus organizuojamas pagal šeštadienio tvarkaraštį.\n\nPlanuojantiems keliones šiuo laikotarpiu gyventojams verta atkreipti dėmesį į pasikeitusius tvarkaraščius. Tai padės patogiai suplanuoti kasdienes keliones bei susitikimus su artimaisiais.\n\nIšsamesnę informaciją apie tikslius autobusų laikus galima rasti Elektrėnų autobusų parko interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/del-autobusu-kursavimo-sventiniu-laikotarpiu/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta tiksli informacija apie autobusų tvarkaraščių pokyčius švenčių metu be išgalvotų faktų.",
       "auto": true
     },
     {
@@ -444,6 +563,23 @@
       "auto": true
     },
     {
+      "id": "keiciasi-popieriaus-ir-plastiko-atliek-2026-12-15-2fc2e3",
+      "pavadinimas": "Keičiasi popieriaus ir plastiko atliekų surinkimo laikas Elektrėnuose",
+      "data": "2026-12-15",
+      "tekstas": "Dėl techninių kliūčių Elektrėnuose ir aplinkinėse gyvenvietėse nespėta laiku baigti surinkti popieriaus bei plastiko atliekų. Darbai bus tęsiami ir baigiami artimiausiomis dienomis.\n\nJei gyveni nurodytose gatvėse Elektrėnuose, Sabališkėse ar Šarkinėse, pasirūpink, kad konteineriai liktų prieinamose vietose. Atliekų surinkimas bus baigtas gruodžio 16–17 dienomis.\n\nDaugiau informacijos ir tikslų gatvių sąrašą gali rasti Elektrėnų komunalinio ūkio interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai ir apylinkės",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/informacija-del-atlieku-surinkimo:330",
+      "ivertinimas": 4,
+      "kodel": "Pateikta svarbi praktinė informacija gyventojams apie atliekų surinkimo grafikų pasikeitimus.",
+      "auto": true
+    },
+    {
       "id": "ne-visos-dovanos-telpa-i-dezutes-rupin-2026-12-14-9cb87d",
       "pavadinimas": "Ne visos dovanos telpa į dėžutes – rūpinimasis žmogumi socialinio darbo kasdienybėje",
       "data": "2026-12-14",
@@ -478,6 +614,40 @@
       "auto": true
     },
     {
+      "id": "zmogiskasis-demesys-ir-rupinimasis-soc-2026-12-14-fb92c1",
+      "pavadinimas": "Žmogiškasis dėmesys ir rūpinimasis socialinio darbo kasdienybėje",
+      "data": "2026-12-14",
+      "tekstas": "Gruodis yra metas, kai dažniau prisimename artumą, supratimą ir bendrystę. Tačiau ne kiekvienam šis laikotarpis yra lengvas, o socialinio darbo kasdienybėje tenka susidurti su nelengvomis žmonių istorijomis.\n\nElektrėnų krašto gyventojui tai priminimas, kad pagalbos stokojantys žmonės nėra vieni. Socialinio darbo organizatoriaus darbas apima ne tik dokumentų pildymą, bet ir pagalbos paiešką, bendradarbiavimą bei paprastą žmogišką pokalbį.\n\nDaugiau informacijos apie socialines paslaugas galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8123",
+      "ivertinimas": 4,
+      "kodel": "Tekstas atitinka portalo toną ir apibendrina šaltinio mintis be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "paskirtas-naujas-socialiniu-paslaugu-p-2026-12-14-7dd7ac",
+      "pavadinimas": "Paskirtas naujas socialinių paslaugų projekto partneris",
+      "data": "2026-12-14",
+      "tekstas": "Elektrėnų savivaldybės administracijos direktorės įsakymu paskirtas projekto partneris, vykdysiantis veiklą „Grupinio gyvenimo namų ir dienos užimtumo paslaugų plėtra Elektrėnų savivaldybėje asmenims su intelekto ir (arba) psichikos negalia“. Partneriu tapo Sutrikusio intelekto žmonių globos bendrija „Elektrėnų Viltis“, kuri sėkmingai dalyvavo paraiškų atrankoje ir atitiko nustatytus reikalavimus.\n\nŠis sprendimas reiškia, kad savivaldybė bendradarbiaus su bendrija plėtodama reikalingas bendruomenines paslaugas krašto gyventojams, turintiems intelekto ir (arba) psichikos negalią. Tai padės užtikrinti kokybiškesnę tokių paslaugų plėtrą mūsų bendruomenėje.\n\nDaugiau informacijos apie šį projektą ir jo eigą galima ieškoti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78594,
+        24.66255
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8122",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa ir aiški informacija apie savivaldybės paskirtą projekto partnerį be išgalvotų detalių.",
+      "auto": true
+    },
+    {
       "id": "2026-12-10-sveikatos-valandeles-higien-2026-12-10-61196b",
       "pavadinimas": "2026-12-10 Sveikatos valandėlės higienos įgūdžių lavinimui Pylimų lopšelyje-darželyje Plačiau",
       "data": "2026-12-10",
@@ -492,6 +662,23 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/sveikatos-valandeles-higienos-igudziu-lavinimui-pylimu-lopselyje-darzelyje/",
       "ivertinimas": 4,
       "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "pylimu-lopselyje-darzelyje-vyko-sveika-2026-12-10-e979e9",
+      "pavadinimas": "Pylimų lopšelyje-darželyje vyko sveikatos valandėlės apie higieną",
+      "data": "2026-12-10",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuro specialistė Violeta Kerševičienė Pylimų lopšelyje-darželyje surengė sveikatos valandėles. Vaikams ratelyje ir per kūrybinius eksperimentus buvo aiškinama, kas yra mikrobai ir kaip taisyklingai plauti rankas.\n\nPer užsiėmimus darželio auklėtiniai per žaidimus sužinojo, kodėl svarbu naudoti muilą. Tokios pamokėlės padeda mažiesiems įgyti kasdienių higienos įgūdžių, kurie saugo sveikatą.\n\nDaugiau informacijos apie biuro veiklą ir vykdomas sveikatos valandėles galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Pylimų lopšelis-darželis",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/sveikatos-valandeles-higienos-igudziu-lavinimui-pylimu-lopselyje-darzelyje/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parengtas remiantis tik šaltinyje pateikta informacija be išgalvotų faktų.",
       "auto": true
     },
     {
@@ -529,6 +716,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-komunalinis-ukis-iesko-valyt-2026-12-08-2a3468",
+      "pavadinimas": "Elektrėnų komunalinis ūkis ieško valytojos ar valytojo",
+      "data": "2026-12-08",
+      "tekstas": "Elektrėnų komunalinis ūkis praneša apie ieškomą darbuotoją laiptinių ir bendrų erdvių priežiūrai. Naujajam komandos nariui reikės valyti laiptines, duris, liftus bei prižiūrėti aplinką prie namų įėjimų. Darbo patirtis nebūtina, nes visi reikalingi įgūdžiai suteikiami vietoje.\n\nŠi darbo vieta siūlo stabilias sąlygas ir pilną darbo savaitę Elektrėnų mieste. Tai yra proga rasti pastovų darbą vietinėje įmonėje tiems, kurie vertina tvarką ir nori dirbti bendruomenės labui.\n\nDaugiau informacijos apie siūlomą poziciją galima sužinoti susisiekus su įmone telefonu arba el. paštu, kurie nurodyti oficialiame Elektrėnų komunalinio ūkio puslapyje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/ieskome-valytojos-o:329",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie darbo pasiūlymą Elektrėnų komunaliniame ūkyje be politikos ar reklaminių perteklių.",
+      "auto": true
+    },
+    {
       "id": "2026-12-11-viktorina-protu-musis-aids-2026-12-07-279db2",
       "pavadinimas": "2026-12-11 Viktorina–protų mūšis „AIDS – geriau žinoti“ Ąžuolyno progimnazijoje Plačiau",
       "data": "2026-12-07",
@@ -543,6 +747,23 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/viktorina-protu-musis-aids-geriau-zinoti/",
       "ivertinimas": 4,
       "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "azuolyno-progimnazijoje-vyko-protu-mus-2026-12-07-e2296c",
+      "pavadinimas": "Ąžuolyno progimnazijoje vyko protų mūšis „AIDS – geriau žinoti“",
+      "data": "2026-12-07",
+      "tekstas": "Ąžuolyno progimnazijoje vyko viktorina–protų mūšis „AIDS – geriau žinoti“. Renginys buvo skirtas atkreipti mokinių dėmesį į ŽIV ir AIDS temą, gilinti žinias apie šių infekcijų prevenciją bei ugdyti atsakingą požiūrį į sveikatą. Mokiniai atsakinėjo į klausimus, diskutavo ir demonstravo komandinį darbą.\n\nŠis renginys moksleiviams leido pasitikrinti žinias ir pasidalinti mintimis apie saugų elgesį bei sveikatą. Viktorinoje geriausiai sekėsi aštuntokams: pirmoji vieta atiteko 8E klasės komandai, o antroji vieta – 8C klasės komandai.\n\nRenginį organizavo progimnazijos visuomenės sveikatos specialistė Rūta Zacharovienė ir psichologė Oksana Apanavičienė. Daugiau informacijos galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Ąžuolyno progimnazija",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/viktorina-protu-musis-aids-geriau-zinoti/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie visuomenės sveikatos biuro organizuotą renginį mokykloje be išgalvotų faktų.",
       "auto": true
     },
     {
@@ -1054,6 +1275,23 @@
       "ivertinimas": 3,
       "kodel": "Krašto spaudos apžvalga (Google News (Elektrėnai)) – trumpa nuoroda į originalą.",
       "auto": false
+    },
+    {
+      "id": "policija-atskleide-automobilio-vagyste-2026-12-11-592e1a",
+      "pavadinimas": "Policija atskleidė automobilio vagystę Elektrėnuose",
+      "data": "2026-12-11",
+      "tekstas": "Vilniaus apskrities policija pranešė apie baigtą tyrimą dėl spalio pabaigoje Elektrėnuose, Trakų gatvėje, iš stovėjimo aikštelės pavogto automobilio „Hyundai Tucson IX35“. Pareigūnai nustatė tris įtariamuosius bei aptiko galimai nusikalstamai veiklai skirtą įrangą.\n\nTokie įvykiai primena apie būtinistį pasirūpinti savo turto saugumu, paliekant transporto priemones bendrose aikštelėse. Gyventojams svarbu išlikti budriems ir pastebėjus įtartinus asmenis iškart pranešti skubios pagalbos tarnyboms.\n\nIšsamesnę informaciją bei vaizdo medžiagą apie šį įvykį galima rasti oficialioje Vilniaus apskrities vyriausiojo policijos komisariato interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://vilnius.policija.lrv.lt/lt/naujienos/pavogto-automobilio-byloje-trys-itariamieji-rasta-ir-galimai-nusikalstamai-veiklai-skirta-iranga-video-RPyn/",
+      "ivertinimas": 3,
+      "kodel": "Naujiena paremta tik patvirtintu policijos pranešimu be išgalvotų detalių.",
+      "auto": false
     }
   ],
   "renginiai": [
@@ -1236,6 +1474,86 @@
       "ivertinimas": 4,
       "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
       "auto": true
+    },
+    {
+      "id": "kino-filmas-kaledu-senelio-dirbtuves-2026-12-23-836db8",
+      "pavadinimas": "Kino filmas „Kalėdų Senelio dirbtuvės“",
+      "pradzia": "2026-12-23T00:00",
+      "pabaiga": "",
+      "kategorija": "vaikams",
+      "vieta": "Elektrėnai",
+      "adresas": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2935",
+      "saltinis": "https://www.elektrenai.lt/",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš Elektrėnų savivaldybės kalendorius.",
+      "auto": false
+    },
+    {
+      "id": "kaledine-vakarone-beizionyse-2026-12-26-15f6ef",
+      "pavadinimas": "Kalėdinė vakaronė Beižionyse",
+      "pradzia": "2026-12-26T00:00",
+      "pabaiga": "",
+      "kategorija": "sventes",
+      "vieta": "Beižionys",
+      "adresas": "Beižionys, Elektrėnų sav.",
+      "taskas": [
+        54.6776,
+        24.4812
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2896",
+      "saltinis": "https://www.elektrenai.lt/",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš Elektrėnų savivaldybės kalendorius.",
+      "auto": false
+    },
+    {
+      "id": "paroda-paslaptingas-miskas-2026-12-26-ddc11b",
+      "pavadinimas": "Paroda „Paslaptingas miškas“",
+      "pradzia": "2026-12-26T00:00",
+      "pabaiga": "",
+      "kategorija": "paroda",
+      "vieta": "Elektrėnai",
+      "adresas": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2941",
+      "saltinis": "https://www.elektrenai.lt/",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš Elektrėnų savivaldybės kalendorius.",
+      "auto": false
+    },
+    {
+      "id": "teatro-komedija-teismas-2026-12-27-174be6",
+      "pavadinimas": "Teatro komedija„Teismas“",
+      "pradzia": "2026-12-27T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnai",
+      "adresas": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2936",
+      "saltinis": "https://www.elektrenai.lt/",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš Elektrėnų savivaldybės kalendorius.",
+      "auto": false
     },
     {
       "id": "kiti-renginiai-kietaviskiu-biblioteka-2026-12-30-6881c9",
