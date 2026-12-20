@@ -784,6 +784,23 @@
       "auto": false
     },
     {
+      "id": "okt-vilniaus-miesto-teatras-sventoji-r-2026-12-17-22dea1",
+      "pavadinimas": "OKT / Vilniaus miesto teatras: Šventoji (Rež. Eglė Jackaitė ir Oskaras Koršunovas) | Elektrėnai",
+      "data": "2026-12-17",
+      "tekstas": "77.lt praneša: „OKT / Vilniaus miesto teatras: Šventoji (Rež. Eglė Jackaitė ir Oskaras Koršunovas) | Elektrėnai“.\n\nOKT / Vilniaus miesto teatras: Šventoji (Rež. Eglė Jackaitė ir Oskaras Koršunovas) | Elektrėnai  77.lt\n\nVisą straipsnį skaityk originaliame šaltinyje (77.lt).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2RaSFJUaktqWjVXdkVVUmFvT0NzekZFbzNUVy1XcFBYWXlWanNNano1N1cxbVZFenY3MlBwbGNUTmxfSE1qRU5pdEtOemVhWGRoeXdOdTlBV3dNai12SUYwOWtxVUlIUnF1dXo0YThyX09SOFRwblR0ZlZpajRCeGFaZXBPeTNnUmxMWk9rTTNGX3BXd3lYUnlkdkFwWF9FazZPS293?oc=5",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (77.lt) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
       "id": "pavogto-automobilio-byloje-trys-itaria-2026-12-11-68de5b",
       "pavadinimas": "Pavogto automobilio byloje – trys įtariamieji, rasta ir galimai nusikalstamai veiklai skirta įranga (video)",
       "data": "2026-12-11",
@@ -822,6 +839,26 @@
     {
       "id": "renginiai-seimai-zebertoniu-biblioteka-2026-12-20-9b7b7d",
       "pavadinimas": "Renginiai šeimai Žebertonių biblioteka 2026 Gruodžio 20 d. 12:00 val. Kalėdinis renginys šeimoms „Žiemos magija”",
+      "pradzia": "2026-12-20T12:00",
+      "pabaiga": "",
+      "kategorija": "vaikams",
+      "vieta": "Žebertonių biblioteka",
+      "adresas": "Žebertonys, Elektrėnų sav.",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "Kalėdinis renginys šeimoms „Žiemos magija”\n\n2026 Gruodžio 20 d. 12:00 val. (pabaiga 14:00 val.)\n\nKategorija:\n Renginiai šeimai\n\nKur vyksta:\n Žebertonių biblioteka (Ne bibliotekos erdvė)\n\nMeninės dirbtuvės su Kalėdine švente. Renginys nemokamas. Žebertonių bibblioteka prisideda ruošiant programą, kuriant šventinę atmosferą.\n\nTai, pagal Vietos plėtros strategijos Elektrėnų savivaldybės VVG vietos plėtros strategijos 2024-2029 m. priemonę „Bendruomeniškumo skatinimas“, „Ateik ir tu“ projekto trečioji veikla. Projektą „Ateik ir tu“ įgyvendina Žebertonių bendruomenė su partneriais. Žebertonių bendruomenės projekto partneriai – Žebertonių biblioteka, „Aktėvystė“ ir Pakalniškių „Jorė“ bendruomenės.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/kaledinis-renginys-seimoms-ziemos-magija/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    },
+    {
+      "id": "kaledinis-renginys-seimoms-ziemos-magi-2026-12-20-1adf48",
+      "pavadinimas": "Kalėdinis renginys šeimoms „Žiemos magija”",
       "pradzia": "2026-12-20T12:00",
       "pabaiga": "",
       "kategorija": "vaikams",
@@ -920,6 +957,26 @@
       "auto": true
     },
     {
+      "id": "psichologine-gerove-judesio-ir-gongu-t-2026-12-22-cb2f92",
+      "pavadinimas": "Psichologinė gerovė „Judesio ir gongų terapija“",
+      "pradzia": "2026-12-22T12:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Pylimų biblioteka",
+      "adresas": "Pylimai, Elektrėnų sav.",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "Psichologinė gerovė „Judesio ir gongų terapija“\n\n2026 Gruodžio 22 d. 12:00 val. (pabaiga 14:00 val.)\n\nKategorija:\n Edukacijos\n\nKur vyksta:\n Pylimų biblioteka (Biblioteka)\n\nPaskutinis Sveikatinimo akademijos projekto užsiėmimas. Net tris mėnesius trukęs projektas dovanojo daug naudingų žinių, naujų patirčių ir dėmesio savo sveikatai bei gerai savijautai. Paskutinio susitikimo metu dalyvausime judesio ir gongų terapijos užsiėmimuose, kurie padės atsipalaiduoti, atgauti vidinę ramybę ir gražiai užbaigti šią prasmingą kelionę.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/psichologine-gerove-judesio-ir-gongu-terapija/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    },
+    {
       "id": "kiti-renginiai-pastrevio-biblioteka-20-2026-12-22-e0ac85",
       "pavadinimas": "Kiti renginiai Pastrėvio biblioteka 2026 Gruodžio 22 d. 15:00 val. „Šilti apsilankymai“",
       "pradzia": "2026-12-22T15:00",
@@ -940,8 +997,48 @@
       "auto": true
     },
     {
+      "id": "silti-apsilankymai-2026-12-22-4300ea",
+      "pavadinimas": "„Šilti apsilankymai“",
+      "pradzia": "2026-12-22T15:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Pastrėvio biblioteka",
+      "adresas": "Pastrėvys, Elektrėnų sav.",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "„Šilti apsilankymai“\n\n2026 Gruodžio 22 d. 15:00 val. (pabaiga 18:00 val.)\n\nKategorija:\n Kiti renginiai\n\nKur vyksta:\n Pastrėvio biblioteka (Ne bibliotekos erdvė)\n\nArtėjant gražiausioms metų šventėms, norisi dalytis tuo, kas tikra ir nuoširdu – gerumu, šiluma ir dėmesiu. Aplankysime Pastrėvio bibliotekos senjorus ir etnografinio ansamblio „Vuolasta“ nares, nešini šiltais mezginiais, jaukiais linkėjimais ir šventine nuotaika.\n\nTegul mūsų apsilankymas tampa mažu šviesos spindulėliu, nes kartais didžiausia dovana – ne tai, ką atnešame rankose, o šiluma, kurią paliekame širdyje.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/silti-apsilankymai/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    },
+    {
       "id": "kiti-renginiai-kietaviskiu-biblioteka-2026-12-30-6881c9",
       "pavadinimas": "Kiti renginiai Kietaviškių biblioteka 2026 Gruodžio 30 d. 15:00 val. Klubo veikla „Palydime senuosius metus“",
+      "pradzia": "2026-12-30T15:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Kietaviškių biblioteka",
+      "adresas": "Kietaviškės, Elektrėnų sav.",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "Klubo veikla „Palydime senuosius metus“\n\n2026 Gruodžio 30 d. 15:00 val.\n\nKategorija:\n Kiti renginiai\n\nKur vyksta:\n Kietaviškių biblioteka (Biblioteka)\n\nKviečiame jaukiai popietei prie arbatos ir saldėsių palydėti senuosius metus.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/klubo-veikla-palydime-senuosius-metus/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    },
+    {
+      "id": "klubo-veikla-palydime-senuosius-metus-2026-12-30-09ae76",
+      "pavadinimas": "Klubo veikla „Palydime senuosius metus“",
       "pradzia": "2026-12-30T15:00",
       "pabaiga": "",
       "kategorija": "kita",
