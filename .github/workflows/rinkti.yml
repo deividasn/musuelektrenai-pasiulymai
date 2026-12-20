@@ -52,7 +52,11 @@ jobs:
         run: |
           git config user.name "musuelektrenai-bot"
           git config user.email "bot@musuelektrenai.lt"
-          git add pasiulymai/ duomenys/matyti.json socialiniai-ruosiniai/ || true
+          for p in pasiulymai duomenys/matyti.json socialiniai-ruosiniai; do
+            if [ -e "$p" ]; then
+              git add "$p"
+            fi
+          done
           if git diff --cached --quiet; then
             echo "Naujų įrašų nėra."
             exit 0
