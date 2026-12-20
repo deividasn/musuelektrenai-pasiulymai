@@ -1,0 +1,964 @@
+{
+  "sukurta": "2026-12-20",
+  "naujienos": [
+    {
+      "id": "visos-naujienos-2026-12-24-6b8c09",
+      "pavadinimas": "Visos naujienos",
+      "data": "2026-12-24",
+      "tekstas": "Naujienos\n\nDėl autobusų kursavimo šventiniu laikotarpiu\n\nMieli keleiviai, informuojame, kad šventinėmis dienomis vietinio (priemiestinio) reguliaraus susisiekimo autobusų eismas bus organizuojamas: 2026.12.24…\n\n2026-12-17\n\nLapkričio 1 d. – papildomi reisai į Sabališkių kapines\n\nKELEIVIŲ DĖMESIUI Gerb. keleiviai, informuojame, kad Jūsų patogumui, lapkričio 1 dieną (sekmadienį) kursuos maršrutinis autobusas…\n\n2026-10-27\n\n„ASTRA“ stotelė link Elektrėnų centro yra perkeliama į Sabališkių g.\n\nKELEIVIŲ DĖMESIUI Gerb. keleiviai, informuojame, kad nuo 2026 m. rugsėjo 7 d. (pirmadienio) „ASTRA“ stotelė…\n\n2026-08-17\n\nMaršrutų tvarkaraščių pasikeitimai moksleivių vasaros atostogų metu nuo 2026.06.16 d. iki 2026.08.31 d.\n\nINFORMUOJAME, kad nuo 2026-06-16 d. iki 2026-08-31 d. imtinai (moksleivių vasaros atostogų metu) DARBO DIENOMIS…\n\n2026-06-26\n\nNutraukiamas maršruto 222 ELEKTRĖNAI – KAIŠIADORYS per Gilučius, Žaslius vakarinis reisas\n\nGerbiami keleiviai, informuojame, kad nuo 2025 m. lapkričio 3 d. (pirmadienio) yra nutraukiamas maršruto 222…\n\n2025-11-10\n\nNuo 2025-09-04 ELEKTRĖNAI – MIJAUGONYS – KIETAVIŠKĖS – ELEKTRĖNAI pradedama kursuoti ir ketvirtadienio dienomis\n\nGerb. keleiviai…\n\nŠaltinis: Elektrėnų autobusų parkas.",
+      "svarbu": true,
+      "galioja": "2026-12-22",
+      "vieta": "Kietaviškės",
+      "taskas": [
+        54.7492,
+        24.6114
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/",
+      "ivertinimas": 5,
+      "kodel": "Surinkta iš Elektrėnų autobusų parkas.",
+      "auto": true
+    },
+    {
+      "id": "pamatyti-daugiau-2026-12-20-8e0887",
+      "pavadinimas": "Pamatyti daugiau",
+      "data": "2026-12-20",
+      "tekstas": "Pamatyti daugiau.\n\nDaugiau informacijos ir pilną pranešimą rasi oficialiame šaltinyje (Elektrėnų komunalinis ūkis).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "UAB „Elektrėnų komunalinis ūkis“",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
+      "id": "elektrenu-savivaldybes-visuomenes-svei-2026-12-20-b71741",
+      "pavadinimas": "ELEKTRENU-SAVIVALDYBES-VISUOMENES-SVEIKATOS-STEBESENOS-2022-M-ATASKAITA-2",
+      "data": "2026-12-20",
+      "tekstas": "CMS Made Simple - Error console\n\nOops!\n\nSorry, it looks like something went wrong and an error has occurred.\n\nDon’t worry, it can happen to any of us.\n\nError: at line 69 in file /home/eluvsb/domains/elektrenuvsb.lt/public_html/lib/smarty/sysplugins/smarty_internal_resource_file.php:\n\nMessage:\n\nUnable to read config file '../../tmp/languages/elektrenu-savivaldybes-visuomenes-sveikatos-stebesenos-2022-m-ataskaita-2.conf'\n\nView Full Trace ↓\n\n#0 /home/eluvsb/domains/elektrenuvsb.lt/public_html/lib/smarty/sysplugins/smarty_config_source.php(120): Smarty_Internal_Resource_File->getContent()\n#1 /home/eluvsb/domains/elektrenuvsb.lt/public_html/lib/smarty/sysplugins/smarty_internal_config_file_compiler.php(83): Smarty_Config_Source->__get()\n#2 /home/eluvsb/domains/elektrenuvsb.lt/public_html/lib/smarty/sysplugins/smarty_internal_config.php(198): Smarty_Internal_Config_File_Compiler->compileSource()\n#3 /home/eluvsb/domains/elektrenuvsb.lt/public_html/lib/smarty/sysplugins/smarty_internal_config.php(231): Smarty_Internal_Config->compileConfigSource()\n#4 /home/eluvsb/domains/elektrenuvsb.lt/public_html/tmp/templates_c/ab4259b9f254b1194a92ce11c76041e4e7806d2d.string.php(57)…\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/elektrenu-savivaldybes-visuomenes-sveikatos-stebesenos-2022-m-ataskaita-2/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "prevencines-programos-2026-12-20-194c56",
+      "pavadinimas": "Prevencinės programos",
+      "data": "2026-12-20",
+      "tekstas": "Prevencinės programos\n\nTitulinis \n Prevencinės programos\n\nAtgal\n\nPasirinkite kategoriją:\n\nGimdos kaklelio vėžio prevencinė programa\n\nKrūties vėžio ankstyvosios diagnostikos programa\n\nStorosios žarnos vėžio prevencinė programa\n\nProstatos vėžio prevencinė programa\n\nŠirdies ir kraujagyslių ligų prevencinė programa\n\nVaikų krūminių dantų dengimas silantais\n\nŠiuo metu Lietuvoje vykdomos PSDF biudžeto lėšomis finansuojamos prevencinės programos:\n\nSvarbu: Prevencinės programos yra skirtos nustatyto amžiaus asmenims. Jeigu jaučiatės blogai, bet nepatenkate į nustatyto amžiaus asmenų grupę, kreipkitės į šeimos gydytoją. Jis atliks būtinus tyrimus ir, jei reikia, išduos siuntimą konsultuotis pas gydytoją specialistą.\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/prevencines-programos/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "gimdos-kaklelio-vezio-prevencine-progr-2026-12-20-da8d7b",
+      "pavadinimas": "Gimdos kaklelio vėžio prevencinė programa",
+      "data": "2026-12-20",
+      "tekstas": "Gimdos kaklelio vėžio prevencinė programa\n\nTitulinis \n Prevencinės programos \n Gimdos kaklelio vėžio prevencinė programa\n\nAtgal\n\nGimdos kaklelio vėžio prevencinė programa\n\nGimdos kaklelio vėžio prevencinė programa\n\nKrūties vėžio ankstyvosios diagnostikos programa\n\nStorosios žarnos vėžio prevencinė programa\n\nProstatos vėžio prevencinė programa\n\nŠirdies ir kraujagyslių ligų prevencinė programa\n\nVaikų krūminių dantų dengimas silantais\n\nGimdos kaklelio vėžio prevencinė programa skirta moterims nuo 25 iki 59 metų (imtinai). 25-34 m. (imtinai) moterims kartą per 3 metus atliekamas gimdos kaklelio citologinis tepinėlis. 35-59 m. (imtinai) moterims kartą per 5 metus atliekamas gimdos kaklelio aukštos rizikos žmogaus papilomos viruso tyrimas (AR ŽPV) ir gimdos kaklelio citologinio tepinėlio ištyrimas skystoje terpėje (jei AR ŽVP tyrimas teigiamas). Gavus tepinėlių rezultatus gali būti atliekama biopsija, leidžianti objektyviai patvirtinti arba paneigti ligos diagnozę.\n\nŠi prevencinė programa yra skirta nustatyto amžiaus pacientėms. Tačiau jeigu jaučiatės blogai, bet nepatenkate į nustatyto amžiaus grupę, kreipkitės į šeimos gydytoją. Jis atliks būtinus tyrimus ir, jei reikia, išduos…\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/gimdos-kaklelio-vezio-ankstyvosios-diagnostikos-programa/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "kruties-vezio-ankstyvosios-diagnostiko-2026-12-20-396b82",
+      "pavadinimas": "Krūties vėžio ankstyvosios diagnostikos programa",
+      "data": "2026-12-20",
+      "tekstas": "Krūties vėžio prevencinė programa\n\nTitulinis \n Prevencinės programos \n Krūties vėžio ankstyvosios diagnostikos programa\n\nAtgal\n\nKrūties vėžio ankstyvosios diagnostikos programa\n\nGimdos kaklelio vėžio prevencinė programa\n\nKrūties vėžio ankstyvosios diagnostikos programa\n\nStorosios žarnos vėžio prevencinė programa\n\nProstatos vėžio prevencinė programa\n\nŠirdies ir kraujagyslių ligų prevencinė programa\n\nVaikų krūminių dantų dengimas silantais\n\nKrūties vėžio prevencinė programa skirta moterims nuo 50 iki 69 metų (imtinai), kurioms kartą per 2 metus gali būti atliekamas mamografinis tyrimas. Gavus šeimos gydytojo siuntimą mamografiniam tyrimui atlikti, galima iš anksto užsiregistruoti (atvykus arba telefonu) mamografijos įrenginį turinčioje sveikatos priežiūros įstaigoje. Tyrimo rezultatus praneša šeimos gydytojas, gavęs juos iš mamogramas vertinančios įstaigos.\n\nŠi prevencinė programa yra skirta nustatyto amžiaus pacientėms. Tačiau jeigu jaučiatės blogai, bet nepatenkate į nustatyto amžiaus grupę, kreipkitės į šeimos gydytoją. Jis atliks būtinus tyrimus ir, jei reikia, išduos siuntimą konsultuotis pas gydytoją specialistą.\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/kruties-vezio-ankstyvosios-diagnostikos-programa/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "prostatos-vezio-prevencine-programa-2026-12-20-a1f7f8",
+      "pavadinimas": "Prostatos vėžio prevencinė programa",
+      "data": "2026-12-20",
+      "tekstas": "Prostatos vėžio prevencinė programa - Elektrėnų savivaldybės Visuomenės sveikatos biuras\n\nLT\n ELEKTRENU-SAVIVALDYBES-VISUOMENES-SVEIKATOS-STEBESENOS-2022-M-ATASKAITA-2\n\nApie mus\n\nStruktūra ir kontaktinė informacija\n\nStruktūra\n\nKontaktai\n\nPrevencinės programos\n\nGimdos kaklelio vėžio prevencinė programa\n\nKrūties vėžio ankstyvosios diagnostikos programa\n\nStorosios žarnos vėžio prevencinė programa\n\nProstatos vėžio prevencinė programa\n\nŠirdies ir kraujagyslių ligų prevencinė programa\n\nVaikų krūminių dantų dengimas silantais\n\nLeidiniai\n\nProjektai\n\nProjektas „Sveikatos priežiūros paslaugų teikimo Elektrėnų, Jurbarko ir Prienų savivaldybių mokyklose ir ikimokyklinio ugdymo įstaigose gerinimas“\n\nProjektas „Sveikatinimo akademija“\n\nRenginiai\n\nVisuomenės sveikatos stiprinimas\n\nVisuomenės sveikatos stebėsena\n\nSveikatos priežiūra ugdymo įstaigose\n\nVisuomenės psichikos sveikata\n\nJaunimui palankios sveikatos priežiūros paslaugos\n\nPrivalomieji mokymai\n\nProstatos vėžio prevencinė programa\n\nTitulinis \n Prevencinės programos \n Prostatos vėžio prevencinė programa\n\nAtgal\n\nProstatos vėžio prevencinė programa\n\nGimdos kaklelio vėžio prevencinė programa\n\nKrūties vėžio ankstyvosios diagnostikos…\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/prostatos-priesines-liaukos-vezio-ankstyvosios-diagnostikos-prevencine-programa/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "sirdies-ir-kraujagysliu-ligu-prevencin-2026-12-20-cb8080",
+      "pavadinimas": "Širdies ir kraujagyslių ligų prevencinė programa",
+      "data": "2026-12-20",
+      "tekstas": "Širdies ir kraujagyslių ligų prevencinė programa.\n\nDaugiau informacijos ir pilną pranešimą rasi oficialiame šaltinyje (Elektrėnų visuomenės sveikatos biuras).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/sirdies-ir-kraujagysliu-ligu-prevencine-programa/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "vaiku-kruminiu-dantu-dengimas-silantai-2026-12-20-e09f47",
+      "pavadinimas": "Vaikų krūminių dantų dengimas silantais",
+      "data": "2026-12-20",
+      "tekstas": "Vaikų krūminių dantų dengimas silantais.\n\nDaugiau informacijos ir pilną pranešimą rasi oficialiame šaltinyje (Elektrėnų visuomenės sveikatos biuras).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/vaiku-kruminiu-dantu-dengimas-silantais/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "projektas-sveikatos-prieziuros-paslaug-2026-12-20-49204f",
+      "pavadinimas": "Projektas „Sveikatos priežiūros paslaugų teikimo Elektrėnų, Jurbarko ir Prienų savivaldybių mokyklose ir ikimokyklinio",
+      "data": "2026-12-20",
+      "tekstas": "Projektas „Sveikatos priežiūros paslaugų teikimo Elektrėnų, Jurbarko ir Prienų savivaldybių mokyklose ir ikimokyklinio.\n\nDaugiau informacijos ir pilną pranešimą rasi oficialiame šaltinyje (Elektrėnų visuomenės sveikatos biuras).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/projektas-sveikatos-prieziuros-paslaugu-teikimo-elektrenu-jurbarko-ir-prienu-savivaldybiu-mokyklose-ir-ikimokyklinio-ugdymo-istaigose-gerinimas/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "projektas-sveikatinimo-akademija-2026-12-20-e55341",
+      "pavadinimas": "Projektas „Sveikatinimo akademija“",
+      "data": "2026-12-20",
+      "tekstas": "Projektas „Sveikatinimo akademija“.\n\nDaugiau informacijos ir pilną pranešimą rasi oficialiame šaltinyje (Elektrėnų visuomenės sveikatos biuras).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/projektas-sveikatinimo-akademija/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "visuomenes-sveikatos-stiprinimas-2026-12-20-e3dcff",
+      "pavadinimas": "Visuomenės sveikatos stiprinimas",
+      "data": "2026-12-20",
+      "tekstas": "Visuomenės sveikatos stiprinimas.\n\nDaugiau informacijos ir pilną pranešimą rasi oficialiame šaltinyje (Elektrėnų visuomenės sveikatos biuras).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/pagrindinis-meniu-visuomenes-sveikatos-stiprinimas/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "visuomenes-sveikatos-stebesena-2026-12-20-26010d",
+      "pavadinimas": "Visuomenės sveikatos stebėsena",
+      "data": "2026-12-20",
+      "tekstas": "Visuomenės sveikatos stebėsena.\n\nDaugiau informacijos ir pilną pranešimą rasi oficialiame šaltinyje (Elektrėnų visuomenės sveikatos biuras).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/pagrindinis-meniu-visuomenes-sveikatos-stebesena/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "visos-naujienos-2026-12-20-8018d7",
+      "pavadinimas": "Visos naujienos",
+      "data": "2026-12-20",
+      "tekstas": "2026 10 11\nSporto salės nuomos sąlygos\n\nKviečiame išsinuomoti moderinias sporto sales treniruotėms, renginiams ir sporto būreliams.Skaityti daugiau\n\nŠaltinis: Elektrėnų baseinas.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78415,
+        24.66695
+      ],
+      "nuoroda": "https://elektrenubaseinas.lt/naujienos-ir-aktualijos",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų baseinas.",
+      "auto": true
+    },
+    {
+      "id": "dalyvavimas-projektuose-siekiant-uztik-2026-12-20-d6d2c5",
+      "pavadinimas": "Dalyvavimas projektuose, siekiant užtikrinti pažangą",
+      "data": "2026-12-20",
+      "tekstas": "Dalyvavimas projektuose, siekiant užtikrinti pažangą.\n\nDaugiau informacijos ir pilną pranešimą rasi oficialiame šaltinyje (Elektrėnų autobusų parkas).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2023/dalyvavimas-projektuose-siekiant-uztikrinti-pazanga/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų autobusų parkas.",
+      "auto": true
+    },
+    {
+      "id": "2026-12-17-2027-metu-dideliu-gabaritu-2026-12-17-92a750",
+      "pavadinimas": "2026-12-17 2027 METŲ DIDELIŲ GABARITŲ ATLIEKŲ SURINKIMO GRAFIKAI UAB „Elektrėnų komunalinis ūkis“ skelbia 2027 metų di",
+      "data": "2026-12-17",
+      "tekstas": "2027 METŲ DIDELIŲ GABARITŲ ATLIEKŲ SURINKIMO GRAFIKAI\n\nPradžia\n\nNaujienos\n\n2027 METŲ DIDELIŲ GABARITŲ ATLIEKŲ SURINKIMO GRAFIKAI\n\n2026-12-17\n\nUAB „Elektrėnų komunalinis ūkis“ skelbia 2027 metų didelių gabaritų atliekų surinkimo grafikus, skirtus Elektrėnų savivaldybės daugiabučių ir individualių namų gyventojams.\n\nKad didelių gabaritų atliekos būtų surenkamos laiku, o prie konteinerių aikštelių būtų palaikoma tvarka, svarbu laikytis nustatytų surinkimo grafikų. Primename, kad skirtingoms gyvenamosioms vietovėms ir namų tipams taikoma skirtinga atliekų surinkimo tvarka.\n\nELEKTRĖNŲ IR VIEVIO DAUGIABUČIŲ NAMŲ GYVENTOJAMS\n\nDidelių gabaritų atliekas prie konteinerių aikštelių leidžiama palikti tik grafike nurodytais sekmadieniais, nuo 18.00 iki 24.00 val.\n\nGriežtai draudžiama atliekas palikti anksčiau nei nustatytą dieną ir valandą arba kitu, grafike nenumatytu laiku.\n\nSENIŪNIJŲ DAUGIABUČIŲ IR ATSKIRŲ VIEVIO NAMŲ GYVENTOJAMS\n\nDidelių gabaritų atliekų surinkimas vykdomas tik iš anksto užsiregistravus, ne vėliau kaip prieš 4 dienas iki grafike numatytos datos.\n\nRegistracija telefonu:\n\nElektrėnų regionas: +370 618 87197\nVievio regionas: +370 612 03049 arba +370 618 01358\nAtliekų…",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "UAB „Elektrėnų komunalinis ūkis“",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/2027-metu-dideliu-gabaritu-atlieku-surinkimo-grafikai:331",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
+      "id": "del-autobusu-kursavimo-sventiniu-laiko-2026-12-17-70f57d",
+      "pavadinimas": "Dėl autobusų kursavimo šventiniu laikotarpiu",
+      "data": "2026-12-17",
+      "tekstas": "2026-12-17\n\nMieli keleiviai, informuojame, kad šventinėmis dienomis vietinio (priemiestinio) reguliaraus susisiekimo autobusų eismas bus organizuojamas:\n\n2026.12.24 d. (ketvirtadienį) – sekmadienio tvarkaraščiu;\n2026.12.25 d. (penktadienį) – sekmadienio tvarkaraščiu;\n2026.12.26 d. (šeštadienį) – šeštadienio tvarkaraščiu;\n2027.01.01 d. (penktadienį) – sekmadienio tvarkaraščiu.\n\n« Visos naujienos\n\nŠaltinis: Elektrėnų autobusų parkas.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/del-autobusu-kursavimo-sventiniu-laikotarpiu/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų autobusų parkas.",
+      "auto": true
+    },
+    {
+      "id": "2026-12-15-informacija-del-atlieku-sur-2026-12-15-9a62b5",
+      "pavadinimas": "2026-12-15 Informacija dėl atliekų surinkimo SVARBI INFORMACIJA ELEKTRĖNŲ GYVENTOJAMS Informuojame, kad dėl techninių",
+      "data": "2026-12-15",
+      "tekstas": "Informacija dėl atliekų surinkimo\n\nPradžia\n\nNaujienos\n\nInformacija dėl atliekų surinkimo\n\n2026-12-15\n\nSVARBI INFORMACIJA ELEKTRĖNŲ GYVENTOJAMS\n\nInformuojame, kad dėl techninių kliūčių šiandien, gruodžio 15 d., nebus baigtos rinkti popieriaus ir plastiko atliekos Elektrėnuose ir aplinkinėse gyvenvietėse.\n\nAtliekų surinkimo darbai bus tęsiami ir baigti gruodžio 16–17 dienomis.\n\nPrašome gyventojų palikti konteinerius atliekų surinkimui prieinamose vietose.\n\nADRESAI, KURIAIS ATLIEKOS BUS SURENKAMOS VĖLIAU:\n\nELEKTRĖNAI IR APYLINKĖS\n\n▪️ Perkūnkiemio g. – 6, 8, 30-1, 30-2, 34A-1, 34A-2, 36, 40, 42, 44.\n▪️ Šaltinio aklg. – 2, 3, 4, 6.\n▪️ Žolynų g. – 4, 12, 13, 14.\n▪️ Orio g. – 1, 1A, 2C, 2D, 2F, 3, 4, 7.\n▪️ Alinkos g. – 1A, 1E, 1S, 2, 3, 4, 6, 10, 15, 16-1, 16-2, 17, 18, 19, 21, 21A, 23, 24, 25, 25A, 25B, 26, 27, 28, 29, 30, 31-1, 31-2, 32, 33, 34, 35, 37, 38, 38A, 41, 41A, 42, 43, 44, 46, 46A, 48, 49, 50, 52, 53, 53C, 53F, 54, 55, 56, 58, 60, 69, 71, 73, 75, 87, 91.\n▪️ Eglių g. – 2, 4, 5, 7, 8, 9.\n▪️ Aukštamiškio g. – 1, 1A, 1B, 2, 4, 6, 7, 8, 8A, 9, 10A, 11, 13, 15, 16, 34.\n▪️ Budinės g. – 1, 2, 2A, 3, 4, 6, 9, 10, 11, 12, 13, 14, 15, 16, 16A, 17, 18, 20, 22.\n▪️ Draugystės g. – 41, 43…\n\nŠaltinis: Elektrėnų komunalinis ūkis.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "UAB „Elektrėnų komunalinis ūkis“",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/informacija-del-atlieku-surinkimo:330",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
+      "id": "2026-12-08-ieskome-valytojos-o-ieskome-2026-12-08-da1efb",
+      "pavadinimas": "2026-12-08 IEŠKOME VALYTOJOS (-O) Ieškome žmogaus, kuriam patinka tvarka ir švara. Darbas tinkamas ir neturintiems pat",
+      "data": "2026-12-08",
+      "tekstas": "IEŠKOME VALYTOJOS (-O)\n\nPradžia\n\nNaujienos\n\nIEŠKOME VALYTOJOS (-O)\n\n2026-12-08\n\nIeškome žmogaus, kuriam patinka tvarka ir švara. Darbas tinkamas ir neturintiems patirties – svarbiausia atsakingumas ir noras dirbti.\n\nKĄ REIKĖS DARYTI?\n\nPrižiūrėti daugiabučių namų laiptines ir bendras erdves.\n\nValyti turėklus, palanges, duris, liftus, pašto dėžutes.\n\nŠluoti ir prižiūrėti aplinką prie namų įėjimų.\n\nPeriodiškai valyti rūsius ir atlikti kitus numatytus tvarkymo darbus.\n\nPastebėjus netvarką ar pažeidimus – pasirūpinti, kad jie būtų pašalinti.\n\nDarbas aiškus ir praktiškas – visko, ko reikės, išmokysime.\n\nKO TIKIMĖS?\n\nAtsakingumo ir tvarkingumo\n\nDarbštumo\n\nGebėjimo savarankiškai atlikti paskirtus darbus\n\nDarbo patirtis nebūtina – svarbiausia noras dirbti.\n\nKĄ SIŪLOME?\n\nAtlyginimas – 1153,00 Eur/mėn. (neatskaičius mokesčių),\n\nPapildomas priedas už darbo rezultatus – kas tris mėnesius papildomai iki 22,5% nuo atlyginimo.\n\nPriemokos už papildomą ar didesnį darbo krūvį.\n\n40 valandų darbo savaitė\n\nViena pamaina\n\nStabilų darbą ir visas socialines garantijas\n\nReikalingas darbo priemones ir darbo rūbus\n\nDarbo vieta: Elektrėnų miestas\n\nSusidomėjai? Susisiek!\n\nSkambink:  0 613 06520\n\nRašyk…\n\nŠaltinis: Elektrėnų komunalinis ūkis.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "UAB „Elektrėnų komunalinis ūkis“",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/ieskome-valytojos-o:329",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
+      "id": "2026-12-01-kvieciame-prisijungti-prie-2026-12-01-f73364",
+      "pavadinimas": "2026-12-01 Kviečiame prisijungti prie komandos UAB „Elektrėnų komunalinis ūkis“ skelbia konkursą Elektrėnų ir Vievio t",
+      "data": "2026-12-01",
+      "tekstas": "Kviečiame prisijungti prie komandos\n\nPradžia\n\nNaujienos\n\nKviečiame prisijungti prie komandos\n\n2026-12-01\n\nUAB „Elektrėnų komunalinis ūkis“ skelbia konkursą Elektrėnų ir Vievio turgaviečių administratoriaus (-ės) pareigoms užimti.\n\nDarbas Elektrėnuose ir Vievyje.\n\nDarbo aprašymas:\n\nOrganizuoti ir administruoti Elektrėnų ir Vievio turgaviečių kasdienę veiklą;\n\nOrganizuoti prekybos vietų paskirstymą ir vykdyti prekybininkų veiklos administravimą;\n\nUžtikrinti turgaviečių vidaus taisyklių laikymąsi, teritorijų švarą, tvarką ir saugumą;\n\nPlanuoti turgaviečių infrastruktūros priežiūros ir atnaujinimo darbus;\n\nAnalizuoti turgaviečių veiklos pajamas, išlaidas ir kitus ekonominius rodiklius;\n\nRengti veiklos planus, ataskaitas, pasiūlymus ir kitus administracinius dokumentus;\n\nAnalizuoti rinką, vertinti tiekėjų pasiūlymus, teikti pagrįstas rekomendacijas vadovybei bei inicijuoti veiklos gerinimo ir plėtros sprendimus;\n\nOrganizuoti ir koordinuoti bendrovės vadovybės pavestų užduočių vykdymą, bendradarbiauti su savivaldybės administracija ir kitomis suinteresuotomis institucijomis.\n\nReikalavimai kandidatui:\n\nNe žemesnis kaip aukštasis išsilavinimas (pageidautina vadybos, administravimo…",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78594,
+        24.66255
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/kvieciame-prisijungti-prie-komandos:328",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
+      "id": "2026-11-25-del-silumos-ir-karsto-vande-2026-11-25-815fcc",
+      "pavadinimas": "2026-11-25 DĖL ŠILUMOS IR KARŠTO VANDENS KAINŲ TAIKYMO 2026 M. GRUODŽIO MĖN. nformuojame, kad įvertinus iš NŠG perkamo",
+      "data": "2026-11-25",
+      "tekstas": "DĖL ŠILUMOS IR KARŠTO VANDENS KAINŲ TAIKYMO 2026 M. GRUODŽIO MĖN.\n\nPradžia\n\nNaujienos\n\nDĖL ŠILUMOS IR KARŠTO VANDENS KAINŲ TAIKYMO 2026 M. GRUODŽIO MĖN.\n\n2026-11-25\n\nDĖL ŠILUMOS IR KARŠTO VANDENS KAINŲ TAIKYMO  2026 M. GRUODŽIO  MĖN.\n\nInformuojame, kad įvertinus  iš NŠG perkamos šilumos vidutinę kainą gruodžio mėnesį – 7,88 ct/kWh, kurią sudaro iš AB „Ignitis gamyba“  perkamos šilumos  kaina  – 7,88 euro ct/kWh be PVM, iš  UAB  „Autoidėja“  –  7,09 euro ct/kWh be PVM,  iš  UAB „Intergates“  – 7,09  euro ct/kWh be PVM ir  vidutinę svertinę dujų kainą šilumos gamybos savo šaltiniuose – 88,0 Eur/MWh.,  taikyti UAB „Elektrėnų komunalinis ūkis“  tiekiamos šilumos ir karšto vandens kainas gruodžio mėn.:\n\nDedamoji\n\nDedamosios kaina\n\nEur arba euro ct be PVM\n\nDedamosios kaina\n\nEur arba euro ct su PVM\n\n1.     Šilumos kainos dedamosios iš viso\n\nIš jų:\n\n11,25 euro ct/kWh\n\n13,61 euro ct/kWh\n\n1.1. šilumos kainos pastovioji dedamoji\n\n2,01  euro ct/kWh\n\n1.2.  šilumos kainos kintamoji dedamoji\n\n9,66 euro ct/kWh\n\n1.3. papildoma dedamoji (dėl  papildomai gautų pajamų, įvertinus šilumos kiekių perskaičiavimą (-)\n\n-0,42 euro ct/kWh\n\n2.     Karšto vandens kainos dedamosios\n\ndaugiabučių gyventojams, iš…",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "UAB „Elektrėnų komunalinis ūkis“",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/del-silumos-ir-karsto-vandens-kainu-taikymo-2026-m.-gruodzio-men.:327",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
+      "id": "2026-11-24-aukciono-budu-parduodamas-n-2026-11-24-dd2639",
+      "pavadinimas": "2026-11-24 Aukciono būdu parduodamas nekilnojamasis turtas. Bendrovė aukciono būdu parduoda vieno kambario butą (kamba",
+      "data": "2026-11-24",
+      "tekstas": "Aukciono būdu parduodamas nekilnojamasis turtas.\n\nPradžia\n\nNaujienos\n\nAukciono būdu parduodamas nekilnojamasis turtas.\n\n2026-11-24\n\nBendrovė aukciono būdu parduoda vieno kambario butą (kambarys su bendro naudojimo patalpomis), esantį Elektrėnų m., Elektrinės g. 11-88, penktame aukšte.\n\nAukcionas bus vykdomas elektroninių varžytinių sistemoje (www.evarzytines.lt) nurodytu laiku.\n\nAukciono Nr.: 343655\n\nNuoroda į skelbimą: https://www.evarzytynes.lt/evs/pages/auction.do?id=342349&number=343655\n\nRegistracijos pradžia: 2026-11-30 00:00\n\nRegistracijos pabaiga: 2026-12-04 23:59\n\nPradžios data: 2026-12-09 09:00\n\nPabaigos data: 2026-12-10 13:59\n\nPradinė pardavimo kaina: 14 400 Eur\n\nDalintis\n\nSpausdinti\n\nGrįžti atgal\n\nŠaltinis: Elektrėnų komunalinis ūkis.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/aukciono-budu-parduodamas-nekilnojamasis-turtas.:326",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
+      "id": "lapkricio-1-d-papildomi-reisai-i-sabal-2026-10-27-798031",
+      "pavadinimas": "Lapkričio 1 d. – papildomi reisai į Sabališkių kapines",
+      "data": "2026-10-27",
+      "tekstas": "2026-10-27\n\nKELEIVIŲ DĖMESIUI\n\nGerb. keleiviai, informuojame, kad Jūsų patogumui, lapkričio 1 dieną (sekmadienį) kursuos maršrutinis autobusas iki Sabališkių kapinių ir atgal. Bus vykstama 7 kartus per dieną nuo 9 iki 15 val. maršrutu 210 ELEKTRĖNAI – SABALIŠKIŲ KAPINĖS – SB „KLEVAS“ – ELEKTRĖNAI. Autobusas kursuos įprastu maršrutu, pradedant nuo Elektrėnų c. ir grįžtant į Elektrėnų c. (iki SB „Klevas“ nebus vykstama), žemiau nurodytais laikais:\n\nNuo Elektrėnų c. iki Sabališkių kapinių:\n9.00 val., 10.00 val., 11.00 val., 12.00 val., 13.00 val., 14.00 val. ir 15.00 val. iš Elektrėnų c.\n\nNuo Sabališkių kapinių iki Elektrėnų c.:\n9.16 val., 10.16 val., 11.16 val., 12.16 val., 13.16 val., 14.16 val. ir 15.16 val. iš Sabališkių kapinių.\n\nMaloniai kviečiame naudotis viešojo transporto paslaugomis.\n\nUAB ELEKTRĖNŲ AUTOBUSŲ PARKAS\n2026-10-26\n\n« Visos naujienos",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/lapkricio-1-d-papildomi-reisai-i-sabaliskiu-kapines/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų autobusų parkas.",
+      "auto": true
+    },
+    {
+      "id": "astra-stotele-link-elektrenu-centro-yr-2026-08-17-5923dc",
+      "pavadinimas": "„ASTRA“ stotelė link Elektrėnų centro yra perkeliama į Sabališkių g.",
+      "data": "2026-08-17",
+      "tekstas": "2026-08-17\n\nKELEIVIŲ DĖMESIUI\n\nGerb. keleiviai, informuojame, kad nuo 2026 m. rugsėjo 7 d. (pirmadienio) „ASTRA“ stotelė link Elektrėnų centro yra perkeliama į kitoje Sabališkių g. gatvės pusėje įrengtą sustojimo vietą. Autobusai, vykstantys centro / turgaus kryptimi į dabartinę stotelę neužsuks, o keleivius įlaipins ir išlaipins kitoje gatvės pusėje esančioje stotelėje.\n\nAutobusų, vykstančių Abromiškių / Vievio kryptimi, „ASTRA“ stotelės vieta nesikeičia.\n\n« Visos naujienos\n\nŠaltinis: Elektrėnų autobusų parkas.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Abromiškių dvaro svirnas",
+      "taskas": [
+        54.77879,
+        24.71714
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/astra-stotele-link-elektrenu-centro-yra-perkeliama-i-sabaliskiu-g/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų autobusų parkas.",
+      "auto": true
+    },
+    {
+      "id": "sventinis-sveikinimas-2024-12-23-4afbe7",
+      "pavadinimas": "Šventinis sveikinimas",
+      "data": "2024-12-23",
+      "tekstas": "2024-12-23\n\nMieleji, Elektrėnų autobusų parko kolektyvas nuoširdžiai sveikinina, visus keleivius, partnerius šilčiausių metų švenčių proga ir linkime, kad naujieji 2025 metai į gyvenimus atneštų tik dar daugiau džiaugsmo ir sėkmės!\n\nInformuojame, jog šventiniu laikotarpiu maršrutai važiuos šiek tiek pakeistais maršrutais, apie tai susipažinti galite čia\n\n« Visos naujienos\n\nŠaltinis: Elektrėnų autobusų parkas.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2024/sventinis-laikotarpis/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų autobusų parkas.",
+      "auto": true
+    },
+    {
+      "id": "sutartis-su-zaliosios-energijos-tiekej-2023-12-16-e2058b",
+      "pavadinimas": "Sutartis su žaliosios energijos tiekėju",
+      "data": "2023-12-16",
+      "tekstas": "2023-12-16\n\n2023 m. gruodžio mėn. įmonė pasirašė naują žalios energijos tiekimo sutartį su viešą konkursą laimėjusiu tiekėju.\n\n« Visos naujienos\n\nŠaltinis: Elektrėnų autobusų parkas.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2023/sutartis-su-zaliosios-energijos-tiekeju/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų autobusų parkas.",
+      "auto": true
+    },
+    {
+      "id": "storosios-zarnos-vezio-prevencine-prog-2014-07-01-064375",
+      "pavadinimas": "Storosios žarnos vėžio prevencinė programa",
+      "data": "2014-07-01",
+      "tekstas": "Storosios žarnos vėžio prevencinė programa\n\nTitulinis \n Prevencinės programos \n Storosios žarnos vėžio prevencinė programa\n\nAtgal\n\nStorosios žarnos vėžio prevencinė programa\n\nGimdos kaklelio vėžio prevencinė programa\n\nKrūties vėžio ankstyvosios diagnostikos programa\n\nStorosios žarnos vėžio prevencinė programa\n\nProstatos vėžio prevencinė programa\n\nŠirdies ir kraujagyslių ligų prevencinė programa\n\nVaikų krūminių dantų dengimas silantais\n\nStorosios žarnos vėžio prevencinė programa skirta vyrams ir moterims nuo 50 iki 74 metų (imtinai), kuriems vieną kartą per 2 metus gali būti atliekamas slapto kraujavimo testas. Jei testo atsakymas neigiamas – pacientas sveikas, jei atsakymas teigiamas – šeimos gydytojas išduos siuntimą pas gydytoją specialistą. Kolonoskopija ir, jei reikia, biopsija leidžia objektyviai patvirtinti arba paneigti storosios žarnos vėžio diagnozę. Programa visoje Lietuvoje vykdoma nuo 2014 m. liepos 1 d.\n\nŠi prevencinė programa yra skirta nustatyto amžiaus pacientams. Tačiau jeigu jaučiatės blogai, bet nepatenkate į nustatyto amžiaus grupę, kreipkitės į šeimos gydytoją. Jis atliks būtinus tyrimus ir, jei reikia, išduos siuntimą konsultuotis pas gydytoją specialistą.\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/storosios-zarnos-vezio-ankstyvosios-diagnostikos-programa/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
+      "id": "vytenis-povilas-andriukaitis-lietuvos-2026-12-18-96dab2",
+      "pavadinimas": "Vytenis Povilas Andriukaitis: Lietuvos regionų ateities negalima paaukoti ES biudžeto derybose",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Vytenis Povilas Andriukaitis: Lietuvos regionų ateities negalima paaukoti ES biudžeto derybose“.\n\nSutvarkytas kelias, rekonstruotas tiltas, atnaujinta mokykla, modernizuota li­goninė, naujas stadionas ar parama vietos verslui. Daugelyje Lietuvos miestų ir rajonų tokie projektai įgyvendinti pasinaudojus Europos Sąjungos sanglaudos politikos lėšomis.Tai…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/vytenis-povilas-andriukaitis-lietuvos-regionu-ateities-negalima-paaukoti-es-biudzeto-derybose/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "skaidrumo-pranesimas-2026-12-18-f679d5",
+      "pavadinimas": "SKAIDRUMO PRANEŠIMAS",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „SKAIDRUMO PRANEŠIMAS“.\n\nPolitinės reklamos skelbimas Straipsnis „Vytenis Povilas Andriukaitis: Lietuvos regionų ateities negalima paaukoti ES biudžeto derybose“. 1. Užsakovas: Socialistų ir demokratų pažangiojo aljanso frakcija Europos Parlamente (S&D) Europos Parlamento narys…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/skaidrumo-pranesimas-29/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "elektrenu-antrosios-vidurines-mokyklos-2026-12-18-08d377",
+      "pavadinimas": "Elektrėnų antrosios vidurinės mokyklos istorija: buvo pirmoji pastatyta mokykla Elektrėnuose, liko miestą ir visą savi",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Elektrėnų antrosios vidurinės mokyklos istorija: buvo pirmoji pastatyta mokykla Elektrėnuose, liko miestą ir visą savi“.\n\nNuotrauka saugoma Lietuvos centrinio valstybės archyvo skaitmeninėje platformoje e-kinas.lt, o ja taip pat dalijosi bendruomenė Facebook paskyroje „Lietuva senose fotografijose“. Julija Kirkilienė Ten, kur prieš 63 metus (1963 m.) Elektrėnuose buvo pastatyta…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/elektrenu-antrosios-vidurines-mokyklos-istorija-buvo-pirmoji-pastatyta-mokykla-elektrenuose-liko-miesta-ir-visa-savivaldybe-reprezentuojanciu-pastatu/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "stebuklu-belaukiant-kazokiskese-2026-12-18-797154",
+      "pavadinimas": "Stebuklų belaukiant Kazokiškėse",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Stebuklų belaukiant Kazokiškėse“.\n\nArtėjant gražiausioms metų šventėms, Kazokiškėse vėl kuriama jauki Kalėdų laukimo nuotaika. Juk šventės tampa dar gražesnės, kai jomis dalijamės, susitinkame ir kartu kuriame mažus stebuklus.Kazokiškių bendruomenė kartu su Kazokiškių seniūnija įgyvendina…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Kazokiškės",
+      "taskas": [
+        54.81683,
+        24.84003
+      ],
+      "nuoroda": "https://www.kronika.lt/stebuklu-belaukiant-kazokiskese/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "siltas-susitikimas-abromiskiu-reabilit-2026-12-18-8719de",
+      "pavadinimas": "Šiltas susitikimas Abromiškių reabilitacijos ligoninėje",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Šiltas susitikimas Abromiškių reabilitacijos ligoninėje“.\n\nRamų gruodžio 7-osios vakarą vokalinis ansamb­lis „Si­dabrinė gija“ aplankė Ab­romiškių reabilitacijos ligoni­nėje besigydančius žmones. Vos tik choristams įžengus į salę, jie buvo pasitikti gausiais plojimais. Visiems malonu būti laukiamu svečiu. Meninė…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Abromiškių dvaro svirnas",
+      "taskas": [
+        54.77879,
+        24.71714
+      ],
+      "nuoroda": "https://www.kronika.lt/siltas-susitikimas-abromiskiu-reabilitacijos-ligonineje/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "jaunimo-savanoriska-tarnyba-galimybe-a-2026-12-18-e8a9f5",
+      "pavadinimas": "Jaunimo savanoriška tarnyba – galimybė augti, atrasti ir kurti pokytį",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Jaunimo savanoriška tarnyba – galimybė augti, atrasti ir kurti pokytį“.\n\nNuotr. Jaunuoliai savanoriavo tradiciniame bėgime „Aplink Elektrėnų marias“ Jaunimo savanoriška tarnyba (JST) – tai galimybė jauniems žmonėms prasmingai įsitraukti į visuomeninę veiklą, išbandyti save naujose srityse, įgyti vertingos patirties ir prisidėti…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų marios",
+      "taskas": [
+        54.75556,
+        24.67472
+      ],
+      "nuoroda": "https://www.kronika.lt/jaunimo-savanoriska-tarnyba-galimybe-augti-atrasti-ir-kurti-pokyti/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "in-memoriam-dalia-eleonora-ciziene-193-2026-12-18-74ac08",
+      "pavadinimas": "In Memoriam Dalia Eleonora Čižienė. 1937–2026",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „In Memoriam Dalia Eleonora Čižienė. 1937–2026“.\n\nGruodžio 7 d. Elektrėnai atsisveikino su ilgamete Elektrėnų ligoninės vaikų gydytoja Dalia Eleonora Čižiene. D. E. Čižienė gimė 1937 m. kovo 28 d. Kaune. 1961 m. baigė Valstybinio V. Kapsuko universiteto medicinos fakultetą, įgijo gydytojos kvalifikaciją.…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų ligoninė / poliklinika",
+      "taskas": [
+        54.7852,
+        24.6662
+      ],
+      "nuoroda": "https://www.kronika.lt/in-memoriam-dalia-eleonora-ciziene-1937-2026/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "dvieju-draugu-istorija-kaip-nedidele-i-2026-12-18-408366",
+      "pavadinimas": "Dviejų draugų istorija: kaip nedidelė investicija išaugo į nuosavą verslą",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Dviejų draugų istorija: kaip nedidelė investicija išaugo į nuosavą verslą“.\n\nNuot.: Naujųjų Kietaviškių kaime automobilių prekybos aikštelę įkūrė du draugai – Dima Grikien ir Justinas Lukoševičius Virginija Jacinavičiūtė Šiandien Naujosiose Kie­ta­­viškėse, Užupio ir Liepų gat­vių sankryžoje įsikūrusioje au­to­mobilių prekybos…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Kietaviškės",
+      "taskas": [
+        54.7492,
+        24.6114
+      ],
+      "nuoroda": "https://www.kronika.lt/dvieju-draugu-istorija-kaip-nedidele-investicija-isaugo-i-nuosava-versla/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "vieviskio-pijaus-aukstakojo-debiutas-u-2026-12-18-b8ad0c",
+      "pavadinimas": "Vieviškio Pijaus Aukštakojo debiutas UTMA ringe pažymėtas pergale",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Vieviškio Pijaus Aukštakojo debiutas UTMA ringe pažymėtas pergale“.\n\nŠeštadienį (11-28) „Žalgirio“ arenoje vykusiame kovos menų turnyre UTMA 21 metų vieviškis Pijus Aukštakojis iškovojo pergalę. Debiutinėje kikbokso ­kovoje svorio kategorijoje iki 81 kg sportininkas įveikė Mantą Stankį. Pijaus treneris, Vievyje veikiančio…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievis",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.kronika.lt/vieviskio-pijaus-aukstakojo-debiutas-utma-ringe-pazymetas-pergale/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "zemes-gelmes-zmonijos-turtas-2026-12-18-cae789",
+      "pavadinimas": "Žemės gelmės – žmonijos turtas",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Žemės gelmės – žmonijos turtas“.\n\nNuotr.: Gamtos tyrimo centro darbuotoja Indrė Satkūnienė į Geologijos sektoriaus dienas atvežė žymiausią Lietuvos iškaseną – 65 kg Vilniaus mamuto iltį, kurios amžius apie 70 tūkst. metų prieš Kristų, o iškasta Vilniuje,Antakalnyje 1957 m.   Julija…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Žemės gelmių informacijos centras",
+      "taskas": [
+        54.77454,
+        24.81549
+      ],
+      "nuoroda": "https://www.kronika.lt/zemes-gelmes-zmonijos-turtas/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "elektrenu-meno-mokyklos-jubiliejus-pra-2026-12-18-4ea975",
+      "pavadinimas": "Elektrėnų meno mokyklos jubiliejus – prasmingas jos istorijos akcentas bei gražus prisiminimas",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Elektrėnų meno mokyklos jubiliejus – prasmingas jos istorijos akcentas bei gražus prisiminimas“.\n\nJanina Girsė Tamsiojo lapkričio paskuti­niai vakarai tiesia kelią gruo­džiui. Kelias Dvaro gatve niūrus, o prisiminus vaikystėje buvusius ap­leistus Abromiškių dvaro­ pastatus, nuotaika tampa kaip ir gamtos. Tik kai nuo kalnelio nušvinta daugybė dvaro langų…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.77879,
+        24.71714
+      ],
+      "nuoroda": "https://www.kronika.lt/elektrenu-meno-mokyklos-jubiliejus-prasmingas-jos-istorijos-akcentas-bei-grazus-prisiminimas/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "etno-srove-baigesi-taciau-tradiciju-sr-2026-12-18-9822fe",
+      "pavadinimas": "„Etno srovė“ baigėsi, tačiau tradicijų srautas nesustoja",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „„Etno srovė“ baigėsi, tačiau tradicijų srautas nesustoja“.\n\nLapkritis Elektrėnuose šie­­met buvo kupinas etninės kultūros, muzikos, teatro ir kūrybos. Visą mėnesį vykusi kultūrinių renginių programa „Etno srovė“ kvietė atrasti lietuviškas tradicijas įvairiais būdais: klausantis muzikos, stebint scenos pasirodymus…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų kultūros centras",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "nuoroda": "https://www.kronika.lt/etno-srove-baigesi-taciau-tradiciju-srautas-nesustoja/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "aleksandro-lysiuko-tapybos-darbai-elek-2026-12-18-fce80c",
+      "pavadinimas": "Aleksandro Lysiuko tapybos darbai Elektrėnų bibliotekoje",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Aleksandro Lysiuko tapybos darbai Elektrėnų bibliotekoje“.\n\nElektrėnų bibliotekoje eks­ponuojama tautodailininko Aleksandro Lysiuko tapybos darbų paroda, kviečianti pasigrožėti Lietuvos gamta, miestų senamiesčiais ir architektūros paminklais. Menininko paveiksluo­se atgyja pažįstamos vietos, o kiekviename kūrinyje…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybės viešoji biblioteka",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "nuoroda": "https://www.kronika.lt/aleksandro-lysiuko-tapybos-darbai-elektrenu-bibliotekoje/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "sveikatos-apsaugos-ministras-elektrenu-2026-12-18-13b3c7",
+      "pavadinimas": "Sveikatos apsaugos ministras Elektrėnuose: apie eiles, finansavimą ir naujas galimybes",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Sveikatos apsaugos ministras Elektrėnuose: apie eiles, finansavimą ir naujas galimybes“.\n\nNuotr.: Jei ligoninė turėtų savo kompiuterinės tomografijos kabinetą, sutrumpėtų pacientų laukimo eilės, pagerėtų diagnostikos paslaugų prieinamumas, o moderni įranga didintų ligoninės patrauklumą. Virginija Jacinavičiūtė Antradienį Elektrėnų savi­valdybėje…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų kultūros centras",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "nuoroda": "https://www.kronika.lt/sveikatos-apsaugos-ministras-elektrenuose-apie-eiles-finansavima-ir-naujas-galimybes/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "del-antrojo-pasaulinio-karo-auku-palai-2026-12-18-a069e1",
+      "pavadinimas": "Dėl Antrojo pasaulinio karo aukų palaikų perlaidojimo Vievyje",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Dėl Antrojo pasaulinio karo aukų palaikų perlaidojimo Vievyje“.\n\nInformuojame, kad šių metų lapkričio 24 d. Vievio miesto stačiatikių kapinėse (Vilniaus g. 90, Vievis) buvo perlaidoti Antrojo pasaulinio karo aukų – Sovietų Sąjungos karių – palaikai, anksčiau palaidoti skvere prie Šv. Onos bažnyčios (Vilniaus g. 46…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.kronika.lt/del-antrojo-pasaulinio-karo-auku-palaiku-perlaidojimo-vievyje/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "naujienos-is-savivaldybes-tarybos-pose-2026-12-18-1e9f82",
+      "pavadinimas": "Naujienos iš savivaldybės tarybos posėdžio. Posėdis trumpas, sprendimų projektai – svarbūs",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Naujienos iš savivaldybės tarybos posėdžio. Posėdis trumpas, sprendimų projektai – svarbūs“.\n\nNuotr. Posėdyje B. Vidauskienė sėdi tarp frakcijos „Vardan Lietuvos“ narių brolių Sigito bei Modesto Važnevičių ir Tėvynės sąjungos – Lietuvos krikščionių frakcijos pirmininko Ramūno Kartenio Julija Kirkilienė Šių metų trečią ketvirtį tarybos posėdžiai labai…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų ledo rūmai",
+      "taskas": [
+        54.78447,
+        24.66948
+      ],
+      "nuoroda": "https://www.kronika.lt/naujienos-is-savivaldybes-tarybos-posedzio-posedis-trumpas-sprendimu-projektai-svarbus/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "ikvepiantys-atradimai-kietaviskiu-prog-2026-12-18-ae7ba6",
+      "pavadinimas": "Įkvepiantys atradimai Kietaviškių progimnazijoje: Karjeros diena „Profesijų pasaulyje“",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Įkvepiantys atradimai Kietaviškių progimnazijoje: Karjeros diena „Profesijų pasaulyje““.\n\nSpalio 30 dieną Kietaviškių progimnazijoje šurmuliavo ir įkvepiančiomis idėjomis dalijosi visa mokyklos bendruomenė – čia vyko tradicine tapusi Karjeros diena „Profesijų pasaulyje“. Diena buvo pilna atradimų, drąsių svajonių bei ateities planų, o įvairios…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Žemės gelmių informacijos centras",
+      "taskas": [
+        54.77454,
+        24.81549
+      ],
+      "nuoroda": "https://www.kronika.lt/ikvepiantys-atradimai-kietaviskiu-progimnazijoje-karjeros-diena-profesiju-pasaulyje/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "kiekvienas-mokinys-gali-inovatyvus-ugd-2026-12-18-49d43c",
+      "pavadinimas": "Kiekvienas mokinys gali: inovatyvus ugdymo įrankis pristatytas respublikinėje konferencijoje",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų kronika praneša: „Kiekvienas mokinys gali: inovatyvus ugdymo įrankis pristatytas respublikinėje konferencijoje“.\n\nKaip padėti kiekvienam mokiniui patirti mokymosi sėkmę? Kaip suderinti skirtingus mokinių gebėjimus, ­poreikius ir šiuolaikines technologijas? Respublikinėje konferencijoje Jonavoje pristatėme savo sukurtą skaitmeninę mokymosi platformą mokinysgali.lt ir…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievis",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.kronika.lt/kiekvienas-mokinys-gali-inovatyvus-ugdymo-irankis-pristatytas-respublikineje-konferencijoje/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "okt-vilniaus-miesto-teatras-sventoji-r-2026-12-17-425840",
+      "pavadinimas": "OKT / Vilniaus miesto teatras: Šventoji (Rež. Eglė Jackaitė ir Oskaras Koršunovas) | Elektrėnai - 77.lt",
+      "data": "2026-12-17",
+      "tekstas": "Google News (Elektrėnai) praneša: „OKT / Vilniaus miesto teatras: Šventoji (Rež. Eglė Jackaitė ir Oskaras Koršunovas) | Elektrėnai - 77.lt“.\n\nOKT / Vilniaus miesto teatras: Šventoji (Rež. Eglė Jackaitė ir Oskaras Koršunovas) | Elektrėnai  77.lt\n\nVisą straipsnį skaityk originaliame šaltinyje (Google News (Elektrėnai)).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2RaSFJUaktqWjVXdkVVUmFvT0NzekZFbzNUVy1XcFBYWXlWanNNano1N1cxbVZFenY3MlBwbGNUTmxfSE1qRU5pdEtOemVhWGRoeXdOdTlBV3dNai12SUYwOWtxVUlIUnF1dXo0YThyX09SOFRwblR0ZlZpajRCeGFaZXBPeTNnUmxMWk9rTTNGX3BXd3lYUnlkdkFwWF9FazZPS293?oc=5",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Google News (Elektrėnai)) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "pavogto-automobilio-byloje-trys-itaria-2026-12-11-68de5b",
+      "pavadinimas": "Pavogto automobilio byloje – trys įtariamieji, rasta ir galimai nusikalstamai veiklai skirta įranga (video)",
+      "data": "2026-12-11",
+      "tekstas": "Šių metų spalio pabaigoje Vilniaus apskr. vyriausiajame policijos komisariate gautas pranešimas apie Elektrėnuose, Trakų gatvėje, iš automobilių stovėjimo aikštelės pavogtą automobilį „Hyundai Tucson IX35“. Transporto priemonės vertė – 17 500 …\n\nŠaltinis: Vilniaus apskrities policija.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://vilnius.policija.lrv.lt/lt/naujienos/pavogto-automobilio-byloje-trys-itariamieji-rasta-ir-galimai-nusikalstamai-veiklai-skirta-iranga-video-RPyn/",
+      "ivertinimas": 3,
+      "kodel": "Surinkta iš Vilniaus apskrities policija.",
+      "auto": false
+    },
+    {
+      "id": "elektrenuose-pavogtas-hyundai-surastas-2026-12-11-a2f3c4",
+      "pavadinimas": "Elektrėnuose pavogtas „Hyundai“ surastas Kaune – sulaikant įtariamuosius sužalotas policininkas - 15min.lt",
+      "data": "2026-12-11",
+      "tekstas": "Google News (Elektrėnai) praneša: „Elektrėnuose pavogtas „Hyundai“ surastas Kaune – sulaikant įtariamuosius sužalotas policininkas - 15min.lt“.\n\nElektrėnuose pavogtas „Hyundai“ surastas Kaune – sulaikant įtariamuosius sužalotas policininkas  15min.lt\n\nVisą straipsnį skaityk originaliame šaltinyje (Google News (Elektrėnai)).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUHdqTnZMUHVLUkVhbmtxbmo0LVNhcHhoVHAyR2paV0Z1a21xRHF3by1lMDRUUXR5Sm1USGRBMnY0d0RjLXFJbVRYNEJndzZHalpmVXlXeXhiZGNRb3g1bl93dGc3ZXZqTVJ5UkhVeV9mTThGM1lkWHg5bkVDcXI1QVlneG45WnM5VnNVVjNIZTJrVWxBMUhKdDZvWTJRWi16c0hCNl9ldlNfUm96YVgwSWZLSDl2VkVlX0g4d3RPb3ZrRVdZT2ZsVlNIM09DbUZ6VDFubk5idVhDVGozRmI2WEl3ODkxX01JTXZNRlpLY3NjWkpaSmc?oc=5",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Google News (Elektrėnai)) – trumpa nuoroda į originalą.",
+      "auto": false
+    }
+  ],
+  "renginiai": [
+    {
+      "id": "renginiai-seimai-zebertoniu-biblioteka-2026-12-20-9b7b7d",
+      "pavadinimas": "Renginiai šeimai Žebertonių biblioteka 2026 Gruodžio 20 d. 12:00 val. Kalėdinis renginys šeimoms „Žiemos magija”",
+      "pradzia": "2026-12-20T12:00",
+      "pabaiga": "",
+      "kategorija": "vaikams",
+      "vieta": "Žebertonių biblioteka",
+      "adresas": "Žebertonys, Elektrėnų sav.",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "Kalėdinis renginys šeimoms „Žiemos magija”\n\n2026 Gruodžio 20 d. 12:00 val. (pabaiga 14:00 val.)\n\nKategorija:\n Renginiai šeimai\n\nKur vyksta:\n Žebertonių biblioteka (Ne bibliotekos erdvė)\n\nMeninės dirbtuvės su Kalėdine švente. Renginys nemokamas. Žebertonių bibblioteka prisideda ruošiant programą, kuriant šventinę atmosferą.\n\nTai, pagal Vietos plėtros strategijos Elektrėnų savivaldybės VVG vietos plėtros strategijos 2024-2029 m. priemonę „Bendruomeniškumo skatinimas“, „Ateik ir tu“ projekto trečioji veikla. Projektą „Ateik ir tu“ įgyvendina Žebertonių bendruomenė su partneriais. Žebertonių bendruomenės projekto partneriai – Žebertonių biblioteka, „Aktėvystė“ ir Pakalniškių „Jorė“ bendruomenės.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/kaledinis-renginys-seimoms-ziemos-magija/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    },
+    {
+      "id": "bilietai-2027-sausis-22-18-00-broliu-t-2026-12-20-a1c14c",
+      "pavadinimas": "bilietai  2027 Sausis 22 - 18:00 BROLIŲ TAUTKŲ RONDO švenčia 50-IES METŲ ĮKŪRIMO JUBILIEJŲ! Elektrėnai, Elektrėnų ku",
+      "pradzia": "2026-12-20T18:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnai",
+      "adresas": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras/164512-koncertas-broliu-tautku-rondo-svencia-50-ies-metu-ikurimo-jubilieju-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "kakava-2027-kovas-19-18-00-z-levicki-i-2026-12-20-f65447",
+      "pavadinimas": "kakava  2027 Kovas 19 - 18:00 Z. LEVICKI IR V. LUKOČIUS | NUO QUEEN IKI KLASIKOS GENIJŲ Elektrėnai, Elektrėnų kultūr",
+      "pradzia": "2026-12-20T18:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnai",
+      "adresas": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras/178214-koncertas-z-levicki-ir-v-lukocius-nuo-queen-iki-klasikos-geniju-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "kakava-2027-vasaris-04-19-00-romantic-2026-12-20-17b355",
+      "pavadinimas": "kakava  2027 Vasaris 04 - 19:00 „ROMANTIC SAX“ – ITALIŠKA PROGRAMA / JUOZAS KURAITIS (saksofonas) Elektrėnai, Elektr",
+      "pradzia": "2026-12-20T19:00",
+      "pabaiga": "",
+      "kategorija": "koncertas",
+      "vieta": "Elektrėnai",
+      "adresas": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras/155945-koncertas-romantic-sax-italiska-programa-juozas-kuraitis-saksofonas-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "edukacijos-pylimu-biblioteka-2026-gruo-2026-12-22-15e6d1",
+      "pavadinimas": "Edukacijos Pylimų biblioteka 2026 Gruodžio 22 d. 12:00 val. Psichologinė gerovė „Judesio ir gongų terapija“",
+      "pradzia": "2026-12-22T12:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Pylimų biblioteka",
+      "adresas": "Pylimai, Elektrėnų sav.",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "Psichologinė gerovė „Judesio ir gongų terapija“\n\n2026 Gruodžio 22 d. 12:00 val. (pabaiga 14:00 val.)\n\nKategorija:\n Edukacijos\n\nKur vyksta:\n Pylimų biblioteka (Biblioteka)\n\nPaskutinis Sveikatinimo akademijos projekto užsiėmimas. Net tris mėnesius trukęs projektas dovanojo daug naudingų žinių, naujų patirčių ir dėmesio savo sveikatai bei gerai savijautai. Paskutinio susitikimo metu dalyvausime judesio ir gongų terapijos užsiėmimuose, kurie padės atsipalaiduoti, atgauti vidinę ramybę ir gražiai užbaigti šią prasmingą kelionę.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/psichologine-gerove-judesio-ir-gongu-terapija/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    },
+    {
+      "id": "kiti-renginiai-pastrevio-biblioteka-20-2026-12-22-e0ac85",
+      "pavadinimas": "Kiti renginiai Pastrėvio biblioteka 2026 Gruodžio 22 d. 15:00 val. „Šilti apsilankymai“",
+      "pradzia": "2026-12-22T15:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Pastrėvys",
+      "adresas": "Pastrėvys, Elektrėnų sav.",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "„Šilti apsilankymai“\n\n2026 Gruodžio 22 d. 15:00 val. (pabaiga 18:00 val.)\n\nKategorija:\n Kiti renginiai\n\nKur vyksta:\n Pastrėvio biblioteka (Ne bibliotekos erdvė)\n\nArtėjant gražiausioms metų šventėms, norisi dalytis tuo, kas tikra ir nuoširdu – gerumu, šiluma ir dėmesiu. Aplankysime Pastrėvio bibliotekos senjorus ir etnografinio ansamblio „Vuolasta“ nares, nešini šiltais mezginiais, jaukiais linkėjimais ir šventine nuotaika.\n\nTegul mūsų apsilankymas tampa mažu šviesos spindulėliu, nes kartais didžiausia dovana – ne tai, ką atnešame rankose, o šiluma, kurią paliekame širdyje.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/silti-apsilankymai/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    },
+    {
+      "id": "kiti-renginiai-kietaviskiu-biblioteka-2026-12-30-6881c9",
+      "pavadinimas": "Kiti renginiai Kietaviškių biblioteka 2026 Gruodžio 30 d. 15:00 val. Klubo veikla „Palydime senuosius metus“",
+      "pradzia": "2026-12-30T15:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Kietaviškių biblioteka",
+      "adresas": "Kietaviškės, Elektrėnų sav.",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "Klubo veikla „Palydime senuosius metus“\n\n2026 Gruodžio 30 d. 15:00 val.\n\nKategorija:\n Kiti renginiai\n\nKur vyksta:\n Kietaviškių biblioteka (Biblioteka)\n\nKviečiame jaukiai popietei prie arbatos ir saldėsių palydėti senuosius metus.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/klubo-veikla-palydime-senuosius-metus/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    }
+  ],
+  "vietos": []
+}
