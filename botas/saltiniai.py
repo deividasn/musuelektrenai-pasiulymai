@@ -21,6 +21,10 @@ from typing import Dict, List, Optional, Tuple
 from .geokodas import ar_elektrenu_krastas, geokoduoti
 
 USER_AGENT = "musuelektrenai.lt-bot/1.0 (+https://musuelektrenai.lt/apie)"
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 
 # Žodžiai, reiškiantys gyventojams skubų / svarbų pranešimą (rodoma raudonoje juostoje viršuje)
 SVARBU_RAKTAZODZIAI = [
@@ -64,25 +68,33 @@ def ar_oficialus(url: str) -> bool:
 
 
 def gauti_url(url: str, timeout: int = 18) -> Optional[str]:
-    """Saugi HTTP GET užklausa su aiškiu User-Agent ir UTF-8 dekodavimu."""
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "text/html,application/xhtml+xml,application/xml,application/json;q=0.9,*/*;q=0.8",
-            "Accept-Language": "lt,en;q=0.5",
-        },
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            raw = resp.read(2_500_000)
-            charset = resp.headers.get_content_charset() or "utf-8"
-            try:
-                return raw.decode(charset, errors="replace")
-            except LookupError:
-                return raw.decode("utf-8", errors="replace")
-    except (urllib.error.URLError, TimeoutError, OSError):
-        return None
+    """Saugi HTTP GET užklausa. Jei svetainė atmeta boto User-Agent (403/406), bando įprastą naršyklės antraštę."""
+    for ua in (USER_AGENT, BROWSER_UA):
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": ua,
+                "Accept": "text/html,application/xhtml+xml,application/xml,application/json;q=0.9,*/*;q=0.8",
+                "Accept-Language": "lt-LT,lt;q=0.9,en;q=0.5",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                raw = resp.read(2_500_000)
+                charset = resp.headers.get_content_charset() or "utf-8"
+                try:
+                    return raw.decode(charset, errors="replace")
+                except LookupError:
+                    return raw.decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 406, 429) and ua == USER_AGENT:
+                continue
+            return None
+        except (urllib.error.URLError, TimeoutError, OSError):
+            if ua == USER_AGENT:
+                continue
+            return None
+    return None
 
 
 class _PaprastasTekstas(HTMLParser):
@@ -217,6 +229,38 @@ def _parse_pubdate(raw: str, siandien: dt.date) -> str:
     return siandien.isoformat()
 
 
+def isvalyti_esvb_pavadinima(pav: str) -> Tuple[str, str]:
+    """
+    Iš esvb.lt kortelės teksto:
+    'Renginiai šeimai Žebertonių biblioteka 2026 Gruodžio 20 d. 12:00 val. Kalėdinis renginys...'
+    ištraukia švarų (pavadinimą, vietą).
+    """
+    s = re.sub(r"\s+", " ", pav).strip()
+    vieta = ""
+    m_v = re.search(r"([A-ZĄČĘĖĮŠŲŪŽ][a-ząčęėįšųūž]+(?:ų|io|ių)?\s+biblioteka)", s)
+    if m_v:
+        vieta = m_v.group(1).strip()
+    # Pirmiausia kerpame po laiko („12:00 val.“), jei nėra – po datos („2026 Gruodžio 20 d.“)
+    for pat in (
+        r"\b\d{1,2}[:.]\d{2}\s*val\.?\s+(.+)$",
+        r"\b20\d{2}\s+[A-ZĄČĘĖĮŠŲŪŽa-ząčęėįšųūž]+\s+\d{1,2}\s*d\.?\s+(.+)$",
+    ):
+        m_po = re.search(pat, s)
+        if m_po and len(m_po.group(1).strip()) >= 8:
+            s = m_po.group(1).strip()
+            break
+    return s, vieta
+
+
+def isvalyti_spaudos_pavadinima(pav: str) -> Tuple[str, str]:
+    """Pašalina Google News / portalų uodegą ' - 15min.lt' arba ' | 77.lt', grąžina (švarus_pav, šaltinis)."""
+    s = re.sub(r"\s+", " ", pav).strip()
+    m = re.match(r"^(.+)\s+[-–|]\s+([A-Za-z0-9ĄČĘĖĮŠŲŪŽąčęėįšųūž. ]{2,35})$", s)
+    if m and len(m.group(1).strip()) >= 14:
+        return m.group(1).strip(), m.group(2).strip()
+    return s, ""
+
+
 def atpazinti_renginio_kategorija(pavadinimas: str, aprasas: str = "") -> str:
     """Parenka vieną iš core/turinys.php renginiuKategorijos() reikšmių."""
     t = f"{pavadinimas} {aprasas}".lower()
@@ -242,6 +286,7 @@ def parse_rss(
     tik_krastas: bool = False,
     spaudos_apzvalga: bool = False,
     max_dienu: int = 10,
+    max_irasu: int = 15,
     siandien: Optional[dt.date] = None,
 ) -> List[Dict[str, object]]:
     siandien = siandien or dt.date.today()
@@ -296,19 +341,28 @@ def parse_rss(
         except ValueError:
             pass
 
+        svarus_pav = html.unescape(title)
+        galut_saltinis = saltinio_pav
+        if spaudos_apzvalga:
+            svarus_pav, rad_salt = isvalyti_spaudos_pavadinima(svarus_pav)
+            if rad_salt and "google news" in saltinio_pav.lower():
+                galut_saltinis = rad_salt
+
         rez.append(
             {
                 "tipas": "naujienos",
-                "pavadinimas": html.unescape(title),
+                "pavadinimas": svarus_pav,
                 "data": data_iso,
                 "tekstas": tekstas,
                 "nuoroda": link,
-                "saltinio_pav": saltinio_pav,
+                "saltinio_pav": galut_saltinis,
                 "spaudos_apzvalga": spaudos_apzvalga,
-                "svarbu": (not spaudos_apzvalga) and ar_svarbu(title, tekstas),
+                "svarbu": (not spaudos_apzvalga) and ar_svarbu(svarus_pav, tekstas),
                 "oficialus": (not spaudos_apzvalga) and ar_oficialus(link),
             }
         )
+        if len(rez) >= max_irasu:
+            break
     return rez
 
 
@@ -355,6 +409,10 @@ def parse_html_sarasas(
         matyti_url.add(pilnas)
 
         data_iso = rasti_data_tekste(pav_svarus, siandien) or siandien.isoformat()
+        laikas = rasti_laika_tekste(pav_svarus)
+        vieta_is_pav = ""
+        if "esvb.lt" in pilnas.lower():
+            pav_svarus, vieta_is_pav = isvalyti_esvb_pavadinima(pav_svarus)
         irasas: Dict[str, object] = {
             "tipas": tipas,
             "pavadinimas": pav_svarus[:118],
@@ -364,8 +422,9 @@ def parse_html_sarasas(
             "spaudos_apzvalga": False,
             "oficialus": ar_oficialus(pilnas),
         }
+        if vieta_is_pav:
+            irasas["vieta"] = vieta_is_pav
         if tipas == "renginiai":
-            laikas = rasti_laika_tekste(pav_svarus)
             irasas["pradzia"] = f"{data_iso}T{laikas}"
             irasas["pabaiga"] = ""
             irasas["aprasas"] = ""
@@ -556,6 +615,7 @@ SALTINIU_KONFIG = [
         "tipas": "html",
         "turinys": "naujienos",
         "url": "https://www.elektrenai.lt/",
+        "fallback_urls": ["https://elektrenai.lt/", "https://www.elektrenai.lt/go.php/lit/Naujienos"],
         "regex": r"elektrenai\.lt/(?:go\.php|l\.php|naujienos/).*(?:article_id=|/\d+)",
         "gauti_teksta": True,
     },
@@ -643,6 +703,8 @@ SALTINIU_KONFIG = [
         "url": "https://www.kronika.lt/feed/",
         "tik_krastas": False,
         "spaudos_apzvalga": True,
+        "max_dienu": 7,
+        "max_irasu": 8,
     },
     {
         "pav": "Google News (Elektrėnai)",
@@ -650,6 +712,8 @@ SALTINIU_KONFIG = [
         "url": "https://news.google.com/rss/search?q=Elektr%C4%97nai+OR+Vievis&hl=lt&gl=LT&ceid=LT:lt",
         "tik_krastas": True,
         "spaudos_apzvalga": True,
+        "max_dienu": 5,
+        "max_irasu": 8,
     },
 ]
 
@@ -672,6 +736,11 @@ def surinkti_visus_saltinius(siandien: Optional[dt.date] = None) -> Tuple[List[D
         pav = cfg["pav"]
         raw = gauti_url(cfg["url"])
         if not raw:
+            for fb in cfg.get("fallback_urls") or []:
+                raw = gauti_url(fb)
+                if raw:
+                    break
+        if not raw:
             klaidos.append(f"{pav}: nepasiekiama ({cfg['url']})")
             continue
         t = cfg["tipas"]
@@ -682,6 +751,8 @@ def surinkti_visus_saltinius(siandien: Optional[dt.date] = None) -> Tuple[List[D
                     saltinio_pav=pav,
                     tik_krastas=bool(cfg.get("tik_krastas")),
                     spaudos_apzvalga=bool(cfg.get("spaudos_apzvalga")),
+                    max_dienu=int(cfg.get("max_dienu", 10)),
+                    max_irasu=int(cfg.get("max_irasu", 15)),
                     siandien=siandien,
                 )
             )
