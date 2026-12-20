@@ -12,6 +12,8 @@ from botas.rinkti import apdoroti_ir_issaugoti, kurti_id, paruosti_irasa
 from botas.saltiniai import (
     apibendrinti_savaitgalio_orus,
     ar_svarbu,
+    isvalyti_esvb_pavadinima,
+    isvalyti_spaudos_pavadinima,
     parse_html_sarasas,
     parse_meteo_perspejimai,
     parse_rss,
@@ -135,6 +137,19 @@ class TestParseriai(unittest.TestCase):
     def test_datos_ir_laiko_atpazinimas(self):
         self.assertEqual(rasti_data_tekste("Renginys vyks 2026 m. gruodžio 27 d."), "2026-12-27")
         self.assertEqual(rasti_laika_tekste("Pradžia 18.30 val."), "18:30")
+
+    def test_esvb_ir_spaudos_antrasciu_valymas(self):
+        pav, vieta = isvalyti_esvb_pavadinima(
+            "Renginiai šeimai Žebertonių biblioteka 2026 Gruodžio 20 d. 12:00 val. Kalėdinis renginys šeimoms „Žiemos magija“"
+        )
+        self.assertEqual(pav, "Kalėdinis renginys šeimoms „Žiemos magija“")
+        self.assertEqual(vieta, "Žebertonių biblioteka")
+
+        sp_pav, sp_salt = isvalyti_spaudos_pavadinima(
+            "OKT / Vilniaus miesto teatras: Šventoji | Elektrėnai - 77.lt"
+        )
+        self.assertEqual(sp_pav, "OKT / Vilniaus miesto teatras: Šventoji | Elektrėnai")
+        self.assertEqual(sp_salt, "77.lt")
 
 
 class TestIntegracijaIrSchema(unittest.TestCase):
