@@ -25,6 +25,10 @@ SISTEMOS_NURODYMAI = (
 )
 
 
+_DI_KVIETIMU = 0
+_DI_RIBA = int(os.environ.get("LLM_MAX_CALLS", "15") or "15")
+
+
 def isvalyti_teksta(tekstas: str, max_ilgis: int = 1800) -> str:
     """Sutvarko pastraipas, pašalina perteklinius tarpus ir sutrumpina gražiai ties sakiniu."""
     tekstas = tekstas.replace("\r\n", "\n").replace("\r", "\n")
@@ -111,10 +115,12 @@ def redaguoti_naujiena(
             "kodel": f"Krašto spaudos apžvalga ({saltinio_pav}) – trumpa nuoroda į originalą.",
         }
 
-    # Patikriname, ar konfigūruotas DI API raktas
+    # Patikriname, ar konfigūruotas DI API raktas ir neviršyta vieno paleidimo riba
+    global _DI_KVIETIMU
     gemini_raktas = os.environ.get("GEMINI_API_KEY", "").strip()
     openai_raktas = os.environ.get("OPENAI_API_KEY", "").strip()
-    if gemini_raktas or openai_raktas:
+    if (gemini_raktas or openai_raktas) and _DI_KVIETIMU < _DI_RIBA:
+        _DI_KVIETIMU += 1
         promptas = (
             f"Šaltinis: {saltinio_pav} ({nuoroda})\n"
             f"Originali antraštė: {pav}\n\n"
