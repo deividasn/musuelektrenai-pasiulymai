@@ -19,6 +19,23 @@
       "auto": true
     },
     {
+      "id": "nikotino-maiseliai-ir-snusas-ka-svarbu-2026-12-21-32c84e",
+      "pavadinimas": "Nikotino maišeliai ir snusas: ką svarbu žinoti apie jų žalą",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras primena, kad nikotino maišeliai bei snusas nėra saugi alternatyva tabakui. Viename tokiame maišelyje nikotino kiekis gali prilygti keliems cigarečių pakeliams, o tai sukelia greitą priklausomybę.\n\nVietos gyventojams ir jaunimui tai reiškia didesnę sveikatos riziką: dažnai pasitaiko padidėjęs kraujospūdis, galvos svaigimas bei burnos gleivinės pažeidimai. Ypač pažeidžiamos yra besivystančios paauglių smegenys, todėl kenčia mokymosi gebėjimai ir emocinė savijauta.\n\nDaugiau informacijos apie nikotino maišelių poveikį sveikatai galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": true,
+      "galioja": "2026-12-23",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/be-dumu-bet-ne-be-zalos-nikotino-maiseliai-snusas-ka-turi-zinoti-jaunimas/",
+      "ivertinimas": 5,
+      "kodel": "Straipsnis informuoja bendruomenę apie jaunimui aktualią sveikatos problemą remiantis VSB informacija.",
+      "auto": true
+    },
+    {
       "id": "vievio-darzelyje-eglute-vyko-edukacija-2026-12-15-0974d4",
       "pavadinimas": "Vievio darželyje „Eglutė“ vyko edukacija apie žiemos pavojus",
       "data": "2026-12-15",
@@ -118,6 +135,40 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/be-dumu-bet-ne-be-zalos-nikotino-maiseliai-snusas-ka-turi-zinoti-jaunimas/",
       "ivertinimas": 4,
       "kodel": "Straipsnis informuoja apie sveikatos biuro pranešimą dėl nikotino maišelių žalos jaunimui.",
+      "auto": true
+    },
+    {
+      "id": "svarbi-informacija-ikimokyklinio-amzia-2026-12-21-d9fb41",
+      "pavadinimas": "Svarbi informacija ikimokyklinio amžiaus vaikų tėvams",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras paskelbė svarbią informaciją, skirtą ikimokyklinio amžiaus vaikų tėvams. Pranešime pateikiami papildomi duomenys, kuriuos galima rasti peržiūrint lankstinuką.\n\nTėvai kviečiami susipažinti su pateikta medžiaga, kuri gali būti naudinga prižiūrint ir ugdant mažiausius bendruomenės narius.\n\nDaugiau informacijos ir patį lankstinuką rasi Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/svarbi-informacija-ikimokyklinio-amziaus-vaiku-tevams/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena trumpa, be konkrečių faktų ar skaičių, remiasi tik pateikta biuro nuoroda.",
+      "auto": true
+    },
+    {
+      "id": "2026-12-21-ankstyvosios-intervencijos-2026-12-21-4becc0",
+      "pavadinimas": "2026-12-21 Ankstyvosios intervencijos programa „Laisvas“ Plačiau",
+      "data": "2026-12-21",
+      "tekstas": "Ankstyvosios intervencijos programa „Laisvas“\n\nTitulinis \n Naujienos\n\nAtgal\n\nAnkstyvosios intervencijos programa „Laisvas“\n\n2026 12 21\n\nTėvų dėmesiui: pastebite pirmuosius vaikų eksperimentavimo su psichoaktyviomis medžiagomis požymius?\n\nPaauglystė yra laikotarpis, kai jaunuoliai smalsauja, ieško naujų patirčių ir kartais priima ne visada saugius sprendimus. Jei sužinojote ar įtariate, kad jūsų vaikas eksperimentuoja su alkoholiu ar kitomis psichoaktyviosiomis medžiagomis, svarbu reaguoti laiku.\n\nAnkstyvosios intervencijos programa „Laisvas“ skirta 12–18 metų jaunuoliams, kurie eksperimentuoja ar nereguliariai vartoja alkoholį ar kitas psichoaktyviąsias medžiagas (išskyrus tabaką). Programa padeda jaunam žmogui geriau suprasti savo elgesio pasekmes, stiprinti atsakomybę ir priimti sveikatai palankius sprendimus.\n\nNemokama\n\nKonfidenciali\n\nBe stigmatizavimo ir baudimo\n\nSkirta padėti laiku užkirsti kelią priklausomybių vystymuisi\n\nKartais užtenka vieno žingsnio ir tinkamos pagalbos tinkamu metu.\n\nRegistracija ir informacija: +370 659 67552\n\nPastebėjote problemą anksti? Nelaukite, kol ji taps didesnė. Pasidomėkite galimybe dalyvauti programoje „Laisvas“.\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/ankstyvosios-intervencijos-programa-laisvas/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
       "auto": true
     },
     {
@@ -291,6 +342,23 @@
       "auto": true
     },
     {
+      "id": "atviru-duru-diena-jaunimui-elektrenu-v-2026-12-16-596d77",
+      "pavadinimas": "Atvirų durų diena jaunimui Elektrėnų visuomenės sveikatos biure",
+      "data": "2026-12-16",
+      "tekstas": "Elektrėnų savivaldybės visuomenės sveikatos biure lankėsi Semeliškių gimnazijos mokiniai. Čia vyko Atvirų durų diena jaunimui, kurios metu jaunuoliai susipažino su visuomenės sveikatos specialisto darbu bei biuro veikla.\n\nApsilankymo metu mokiniai sužinojo apie sveiką gyvenseną, fizinę ir emocinę sveikatą bei žalingų įpročių prevenciją. Jie taip pat dalyvavo viktorinose, išbandė parafino voneles rankoms ir aptarė sveikatos stiprinimo svarbą.\n\nDaugiau informacijos apie biuro renginius ir veiklą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybės visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/atviru-duru-diena-jaunimui-elektrenu-savivaldybes-visuomenes-sveikatos-biure/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parengtas remiantis tik pateiktu šaltiniu, išlaikant bendruomeninį toną ir atitinkant redakcijos taisykles.",
+      "auto": true
+    },
+    {
       "id": "pokyciai-renkant-popieriaus-ir-plastik-2026-12-15-c3dc17",
       "pavadinimas": "Pokyčiai renkant popieriaus ir plastiko atliekas Elektrėnuose",
       "data": "2026-12-15",
@@ -458,6 +526,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8122",
       "ivertinimas": 4,
       "kodel": "Naujiena trumpai ir ramiai informuoja bendruomenę apie paskirtą projekto partnerį be jokių išgalvotų detalių.",
+      "auto": true
+    },
+    {
+      "id": "2026-12-11-viktorina-protu-musis-aids-2026-12-11-6efb49",
+      "pavadinimas": "2026-12-11 Viktorina–protų mūšis „AIDS – geriau žinoti“ Ąžuolyno progimnazijoje Plačiau",
+      "data": "2026-12-11",
+      "tekstas": "2026-12-11 Viktorina–protų mūšis „AIDS – geriau žinoti“ Ąžuolyno progimnazijoje Plačiau.\n\nDaugiau informacijos ir pilną pranešimą rasi oficialiame šaltinyje (Elektrėnų visuomenės sveikatos biuras).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/viktorina-protu-musis-aids-geriau-zinoti/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
       "auto": true
     },
     {
