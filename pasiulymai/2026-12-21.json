@@ -2,6 +2,23 @@
   "sukurta": "2026-12-21",
   "naujienos": [
     {
+      "id": "vievio-darzelyje-eglute-vyko-edukacija-2026-12-15-0974d4",
+      "pavadinimas": "Vievio darželyje „Eglutė“ vyko edukacija apie žiemos pavojus",
+      "data": "2026-12-15",
+      "tekstas": "Vievio lopšelyje-darželyje „Eglutė“ vyko visuomenės sveikatos specialistės Dovilės Kieravičienės organizuota edukacinė veikla „Pavojai tykantys žiemą“. Jos metu su vaikais buvo kalbama apie žiemos ypatumus bei saugų elgesį lauko inervenuose.\n\nMažieji sužinojo, kokių pavojų gali kelti slidūs šaligatviai, varvekliai, plonas ledas ar netinkama apranga. Vaikai per praktines užduotis ir žaidimus mokėsi atpažinti rizikingas situacijas.\n\nDaugiau informacijos apie Visuomenės sveikatos biuro veiklą galima rasti biuro interneto svetainėje.",
+      "svarbu": true,
+      "galioja": "2026-12-23",
+      "vieta": "Vievio lopšelis-darželis „Eglutė“",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/pavojai-tykantys-ziema/",
+      "ivertinimas": 5,
+      "kodel": "Naujiena atitinka bendruomenės portalo formatą, be išgalvotų faktų, parašyta ramiu tonu.",
+      "auto": true
+    },
+    {
       "id": "elektrenuose-vyko-kasmetiniai-jaunimo-2026-12-15-b8a9c2",
       "pavadinimas": "Elektrėnuose vyko kasmetiniai jaunimo apdovanojimai „(Gal)aktyvūs 2026“",
       "data": "2026-12-15",
@@ -118,6 +135,23 @@
       "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/del-autobusu-kursavimo-sventiniu-laikotarpiu/",
       "ivertinimas": 4,
       "kodel": "Pateikta tikra ir naudinga informacija gyventojams apie autobusų tvarkaraščius švenčių metu be jokių išgalvotų detalių.",
+      "auto": true
+    },
+    {
+      "id": "pokyciai-elektrenu-autobusu-parko-darb-2026-12-17-e5ea05",
+      "pavadinimas": "Pokyčiai Elektrėnų autobusų parko darbo tvarkoje šventinėmis dienomis",
+      "data": "2026-12-17",
+      "tekstas": "Elektrėnų autobusų parkas praneša, kaip keisis vietinio ir priemiestinio susisiekimo autobusų eismas artėjantoju šventiniu laikotarpiu. Gruodžio 24, 25 ir sausio 1 dienomis autobusai važiuos pagal sekmadienio tvarkaraštį, o gruodžio 26 dieną – pagal šeštadienio tvarkaraštį.\n\nŠie tvarkaraščių pakeitimai reikalauja atidumo planuojantiems savo keliones po Elektrėnų kraštą švenčių dienomis. Verta iš anksto pasitikrinti pasikeitusius išvykimo laikus, kad kelionė pasiektų tikslą sklandžiai.\n\nTikslesnius laikus ir išsamesnę informaciją rasi Elektrėnų autobusų parko interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/del-autobusu-kursavimo-sventiniu-laikotarpiu/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta tiksli informacija apie autobusų tvarkaraščius švenčių metu remiantis oficialiu šaltiniu.",
       "auto": true
     },
     {
@@ -288,6 +322,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8123",
       "ivertinimas": 4,
       "kodel": "Straipsnis atitinka redaktoriaus gaires, tonas yra ramus ir bendruomeniškas, nenaudojami jokie išgalvoti faktai ar skaičiai.",
+      "auto": true
+    },
+    {
+      "id": "pylimu-lopselyje-darzelyje-vyko-sveika-2026-12-10-dc2a3c",
+      "pavadinimas": "Pylimų lopšelyje-darželyje vyko sveikatos valandėlės",
+      "data": "2026-12-10",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuro specialistė Violeta Kerševičienė Pylimų lopšelyje-darželyje surengė užsiėmimus, skirtus higienos įgūdžiams lavinti. Vaikai per žaidimus, kūrybines dirbtuves ir interaktyvius eksperimentus su pipirais bei blizgučiais susipažino su asmens higiena ir sužinojo, kaip muilas padeda apsisaugoti nuo nešvarumų.\n\nŠios sveikatos valandėlės padeda mažiausiems mūsų bendruomenės gyventojams smagiai ir suprantamai išmokti kasdienorės taisyklių. Dainuodami dainelę „Virė virė košę“, vaikai pratinosi rankas plauti tiek laiko, kiek reikia švarai užtikrinti.\n\nDaugiau informacijos apie šį ir kitus visuomenės sveikatos biuro renginius galite rasti oficialioje biuro interneto svetainėje www.elektrenuvsb.lt.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Pylimų lopšelis-darželis",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/sveikatos-valandeles-higienos-igudziu-lavinimui-pylimu-lopselyje-darzelyje/",
+      "ivertinimas": 4,
+      "kodel": "Trumpai ir aiškiai aprašyta darželyje vyusi visuomenės sveikatos specialistės pamokėlė vaikams.",
       "auto": true
     },
     {
