@@ -1,0 +1,58 @@
+{
+  "sukurta": "2026-12-22",
+  "naujienos": [
+    {
+      "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-21-622769",
+      "pavadinimas": "Elektrėnų visuomenės sveikatos biuras primena apie energinių gėrimų poveikį jaunimui",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatai biuras dalijasi svarbia informacija apie energinius gėrimus ir jų sudėtyje esančias medžiagas. Nors šie gėrimai reklamuojami kaip priemonė žvalumui didinti, trumpalaikis efektas neprilygsta tikrajai energijai.\n\nKofeinas, cukrus ir kitos sudedamosios dalys veikia besivystantį jaunuolio organizmą. Reguliarus vartojimas gali sukelti širdies ritmo sutrikimus, nerimą, miego problemas bei padidinti dantų ėduonies ir antsvorio riziką.\n\nDaugiau informacijos apie energinių gėrimų poveikį sveikatai gyventojai gali rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": true,
+      "galioja": "2026-12-24",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78447,
+        24.66948
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/energiniai-gerimai-ir-ju-poveikis-jaunimo-sveikatai/",
+      "ivertinimas": 5,
+      "kodel": "Straipsnis parengtas remiantis Elektrėnų visuomenės sveikatos biuro informacija be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "visuomenes-sveikatos-biure-lankesi-sem-2026-12-16-dd5baa",
+      "pavadinimas": "Visuomenės sveikatos biure lankėsi Semeliškių gimnazijos mokiniai",
+      "data": "2026-12-16",
+      "tekstas": "Elektrėnų savivaldybės visuomenės sveikatos biure lankėsi Semeliškių gimnazijos septintų–dešimtų klasių mokiniai. Atvirų durų dienos metu moksleiviai susipažino su biuro veikla, sveikatos stiprinimo programomis bei visuomenės sveikatos specialisto profesija.\n\nSusitikimo metu jaunuoliai kalbėjosi apie sveiką gyvenseną, emocinę sveikatą ir žalingų įpročių prevenciją. Jie dalyvavo viktorinose, išbandė parafino voneles rankoms ir sužinojo daugiau apie kasdienį sveikatos specialistų darbą.\n\nDaugiau informacijos apie biuro veiklą ir būsimus renginius galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybės visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/atviru-duru-diena-jaunimui-elektrenu-savivaldybes-visuomenes-sveikatos-biure/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena pateikta laikantis redakcinių reikalavimų, išlaikant ramų ir bendruomenišką toną.",
+      "auto": true
+    },
+    {
+      "id": "semeliskiu-gimnazijos-priesmokyklinuku-2026-12-15-db96b3",
+      "pavadinimas": "Semeliškių gimnazijos priešmokyklinukuose vyko pamokėlė apie higieną",
+      "data": "2026-12-15",
+      "tekstas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko edukacinė pamokėlė apie užkrečiamųjų ligų prevenciją ir rankų higieną. Vaikai sužinojo, kodėl svarbu plauti rankas, mokėsi taisyklingai jas plauti su muilu bei vandeniu ir atliko papildomas užduotis.\n\nŠios pamokėlės padeda mūsų krašto vaikams ugdyti sveikatai palankius įpročius, įtvirtina asmens higienos įgūdžius ir primena kosėjimo bei čiaudėjimo etiketo svarbą kasdienybėje.\n\nDaugiau informacijos apie šią veiklą ir kitus renginius galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškių gimnazija",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena paremta tik pateiktu šaltiniu, be išgalvotų faktų, laikantis portalo tono.",
+      "auto": true
+    }
+  ],
+  "renginiai": [],
+  "vietos": []
+}
