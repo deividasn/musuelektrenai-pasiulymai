@@ -221,6 +221,7 @@ class TestParseriai(unittest.TestCase):
         <body>
           <nav><ul><li>Meniu</li><li>Gyventojams</li><li>Klausimai-atsakymai</li></ul></nav>
           <div class="article_a_text">
+            <p>Pradžia Naujienos</p>
             <p>2026-12-16</p>
             <p>Pateikta UAB „VAATC“ Vilniaus regioninio sąvartyno patikslinta paraiška TIPK leidimui pakeisti.</p>
           </div>
@@ -229,7 +230,27 @@ class TestParseriai(unittest.TestCase):
         txt = istraukti_straipsnio_teksta(html_doc)
         self.assertIn("Pateikta UAB", txt)
         self.assertNotIn("Klausimai-atsakymai", txt)
+        self.assertNotIn("Pradžia Naujienos", txt)
         self.assertNotIn("Elektrėnų savivaldybė - straipsniai", txt)
+
+    def test_vsb_pavadinimas_ir_klaidingi_svarbu_filtrai(self):
+        html_vsb = """<html><body>
+          <a href="/naujienos/vievio-lopselyje-egle-edukacija">
+            2026-12-15 Vievio lopšelyje-darželyje „Eglutė“ vyko edukacinė veikla Plačiau
+          </a>
+        </body></html>"""
+        res = parse_html_sarasas(
+            html_vsb,
+            "https://www.elektrenuvsb.lt/naujienos/",
+            "Elektrėnų visuomenės sveikatos biuras",
+            r"elektrenuvsb\.lt/naujienos/[a-z0-9-]+",
+            siandien=dt.date(2026, 12, 20),
+        )
+        self.assertEqual(len(res), 1)
+        self.assertEqual(res[0]["pavadinimas"], "Vievio lopšelyje-darželyje „Eglutė“ vyko edukacinė veikla")
+        self.assertEqual(res[0]["data"], "2026-12-15")
+        self.assertFalse(ar_svarbu("Vievio lopšelyje-darželyje „Eglutė“ vyko edukacinė veikla", "pavojingi varvekliai"))
+        self.assertFalse(ar_svarbu("Dėl UAB VAATC nepavojingų atliekų sąvartyno TIPK leidimo", "nepavojingų atliekų sąvartynas"))
 
 
 class TestIntegracijaIrSchema(unittest.TestCase):

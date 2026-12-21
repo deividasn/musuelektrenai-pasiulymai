@@ -30,9 +30,14 @@ BROWSER_UA = (
 SVARBU_RAKTAZODZIAI = [
     "sutrikim", "avarij", "nutraukiam", "atjungiam", "nebus vandens",
     "nebus šilumos", "nebus elektros", "vandens tiekim", "šilumos tiekim",
-    "uždaroma gatv", "eismo ribojim", "eismas uždar", "pavojing", "perspėjim",
-    "audr", "plikled", "ekstremal", "grafiko pakeitim",
+    "uždaroma gatv", "eismo ribojim", "eismas uždar", "pavojingas reiškin",
+    "orų perspėjim", "smarki audr", "audros perspėjim", "plikled",
+    "ekstremal", "grafiko pakeitim",
 ]
+
+NE_SVARBU_KONTEKSTAS = (
+    "edukacin", "pamokėl", "lopšelyje", "darželyje", "nepavojingų atliekų",
+)
 
 # Kurių šaltinių įrašai laikomi A lygio (oficialūs Elektrėnų šaltiniai -> ateityje auto=True)
 OFICIALUS_DOMENAI = {
@@ -92,6 +97,8 @@ LT_MENESIAI = {
 
 def ar_svarbu(pavadinimas: str, tekstas: str = "") -> bool:
     t = f"{pavadinimas} {tekstas}".lower()
+    if any(n in t for n in NE_SVARBU_KONTEKSTAS):
+        return False
     return any(z in t for z in SVARBU_RAKTAZODZIAI)
 
 
@@ -213,6 +220,16 @@ def _istraukti_div_klase(html_str: str, klases_regex: str) -> str:
     return html_str[pradzia : pradzia + 8000]
 
 
+def _isvalyti_navigacijos_likucius(tekstas: str) -> str:
+    """Pašalina dažnus CMS kelio (breadcrumb) ir atgal-nuorodų likučius iš straipsnio teksto."""
+    s = tekstas or ""
+    s = re.sub(r"^(?:Pradžia|Titulinis)\s+Naujienos(?:\s+Atgal)?\s*", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"«\s*Visos naujienos\s*", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\b\[email&#160;protected\]|\b\[email\s+protected\]", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\n{3,}", "\n\n", s)
+    return s.strip()
+
+
 def istraukti_straipsnio_teksta(html_str: str) -> str:
     """Bando rasti pagrindinį straipsnio bloką (be svetainės meniu/header/footer) ir grąžina švarų tekstą."""
     # 1. Konkretūs straipsnių blokai (pvz., elektrenai.lt „article_a_text“, WP „entry-content“ ir kt.)
@@ -221,7 +238,7 @@ def istraukti_straipsnio_teksta(html_str: str) -> str:
         r"article_a_text|entry-content|article-body|post-content|news-content|content-text|article_text|news-view",
     )
     if bloko_html:
-        txt = html_i_teksta(bloko_html, praleisti_nav=True)
+        txt = _isvalyti_navigacijos_likucius(html_i_teksta(bloko_html, praleisti_nav=True))
         if len(txt) >= 60:
             return txt
     # 2. Semantiniai <article> arba <main> blokai
@@ -231,7 +248,7 @@ def istraukti_straipsnio_teksta(html_str: str) -> str:
     ):
         m = re.search(pat, html_str or "", flags=re.IGNORECASE | re.DOTALL)
         if m:
-            txt = html_i_teksta(m.group(1), praleisti_nav=True)
+            txt = _isvalyti_navigacijos_likucius(html_i_teksta(m.group(1), praleisti_nav=True))
             if len(txt) >= 80:
                 return txt
     # 3. Atsarginis kelias: tik <p> pastraipos (išvengia šoninių <ul>/<li> meniu sąrašų!)
@@ -239,7 +256,7 @@ def istraukti_straipsnio_teksta(html_str: str) -> str:
     ps = [html_i_teksta(x) for x in re.findall(r"<p\b[^>]*>(.*?)</p>", be_nav, flags=re.IGNORECASE | re.DOTALL)]
     ps = [x for x in ps if len(x) >= 35 and "slapuk" not in x.lower() and "cookie" not in x.lower()]
     if ps:
-        return "\n\n".join(ps[:12])
+        return _isvalyti_navigacijos_likucius("\n\n".join(ps[:12]))
     return ""
 
 
@@ -541,6 +558,9 @@ def parse_html_sarasas(
         elif "elektrenai.lt" in pilnas.lower():
             pav_svarus = re.sub(r"^\s*20\d{2}-\d{2}-\d{2}\s+", "", pav_svarus).strip()
             pav_svarus = re.sub(r"\s*20\d{2}-\d{2}-\d{2}\s*[-–]\s*20\d{2}-\d{2}-\d{2}\s*$", "", pav_svarus).strip()
+        elif "elektrenuvsb.lt" in pilnas.lower():
+            pav_svarus = re.sub(r"^\s*20\d{2}[-./]\d{2}[-./]\d{2}\s+", "", pav_svarus).strip()
+            pav_svarus = re.sub(r"\s+(?:Plačiau|Skaityti daugiau)\s*$", "", pav_svarus, flags=re.IGNORECASE).strip()
         irasas: Dict[str, object] = {
             "tipas": tipas,
             "pavadinimas": pav_svarus[:118],
