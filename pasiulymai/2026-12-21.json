@@ -36,6 +36,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-21-e4397b",
+      "pavadinimas": "Elektrėnų visuomenės sveikatos biuras primena apie energinių gėrimų poveikį jaunuolių sveikatai",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras dalijasi informacija apie energinius gėrimus ir jų sudedamąsias dalis. Šiuose gaiviuose gėrimuose yra kofeino, taurino, cukraus bei kitų stimuliuojančių medžiagų, kurios trumpam padidina žvalumą, bet neprideda tikrosios energijos.\n\nJaunimo organizmas dar vystosi, todėl vaikai ir paaugliai yra kur kas jautresni kofeiniui. Reguliarus šių gėrimų vartojimas gali neigiamai paveikti miego kokybę, širdies veiklą, emocinę savijautą bei gebėjimą susikaupti mokykloje.\n\nDaugiau informacijos apie energinių gėrimų poveikį sveikatai gyventojai gali rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje adresu www.elektrenuvsb.lt.",
+      "svarbu": true,
+      "galioja": "2026-12-23",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/energiniai-gerimai-ir-ju-poveikis-jaunimo-sveikatai/",
+      "ivertinimas": 5,
+      "kodel": "Pateiktas trumpas, bendruomeniškas pranešimas apie sveikatos biuro informaciją be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "vievio-darzelyje-eglute-vyko-edukacija-2026-12-15-0974d4",
       "pavadinimas": "Vievio darželyje „Eglutė“ vyko edukacija apie žiemos pavojus",
       "data": "2026-12-15",
@@ -84,6 +101,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8125",
       "ivertinimas": 5,
       "kodel": "Tekstas parengtas remiantis tik pateiktu šaltiniu, išlaikant bendruomenišką toną ir nepridedant jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "elektrenuose-vyko-jaunimo-apdovanojima-2026-12-15-c6dbae",
+      "pavadinimas": "Elektrėnuose vyko jaunimo apdovanojimai „(Gal)aktyvūs 2026“",
+      "data": "2026-12-15",
+      "tekstas": "Elektrėnų „Versmės“ gimnazijoje susirinko bendruomenės nariai ir jaunimas į kasmetinius apdovanojimus „(Gal)aktyvūs 2026“. Šių metų tema „Sutemų perlai“ skirta pagerbti žmones bei organizacijas, kurie savo darbais prisideda prie aktyvesnio gyvenimo krašte.\n\nRenginio metu buvo paskelbti dešimties nominacijų laimėtojai, apdovanoti už savanorystę, kūrybiškumą, atkaklumą bei pasiekimus sporto, mokslo ar menų srityse. Šie įvertinimai parodo, kiek daug prasmingų veiklų kuria mūsų krašto jaunimas ir juos palaikantys bendruomenės nariai.\n\nDaugiau informacijos apie visus apdovanojimų laimėtojus ir renginio akimirkas galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų „Versmės“ gimnazija",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8125",
+      "ivertinimas": 5,
+      "kodel": "Tekstas parengtas remiantis savivaldybės informacija, išlaikant ramų ir bendruomenišką toną bei nepridedant jokių išgalvotų faktų.",
       "auto": true
     },
     {
@@ -444,6 +478,23 @@
       "auto": true
     },
     {
+      "id": "atviru-duru-diena-jaunimui-visuomenes-2026-12-16-652922",
+      "pavadinimas": "Atvirų durų diena jaunimui Visuomenės sveikatos biure",
+      "data": "2026-12-16",
+      "tekstas": "Elektrėnų savivaldybės visuomenės sveikatos biure lankėsi Semeliškių gimnazijos 7–10 klasių mokiniai. Čia vyko Atvirų durų diena jaunimui, kurios metu mokiniai susipažino su visuomenės sveikatos specialisto darbu bei biuro veikla.\n\nApsilankymo metu jaunuoliai sužinojo apie sveiką gyvenseną, fizinę ir emocinę sveikatą bei žalingų įpročių prevenciją. Mokiniai dalyvavo viktorinose, išbandė parafino voneles rankoms ir aptarė sveikatos stiprinimo svarbą.\n\nDaugiau informacijos apie biuro veiklas ir ateityje planuojamus renginius galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybės visuomenės sveikatos biuras",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/atviru-duru-diena-jaunimui-elektrenu-savivaldybes-visuomenes-sveikatos-biure/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parašytas ramiu bendruomenišku tonu, laikantis visų instrukcijų ir nenaudojant išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "pokyciai-renkant-popieriaus-ir-plastik-2026-12-15-c3dc17",
       "pavadinimas": "Pokyčiai renkant popieriaus ir plastiko atliekas Elektrėnuose",
       "data": "2026-12-15",
@@ -628,6 +679,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8122",
       "ivertinimas": 4,
       "kodel": "Naujiena trumpai ir ramiai informuoja bendruomenę apie paskirtą projekto partnerį be jokių išgalvotų detalių.",
+      "auto": true
+    },
+    {
+      "id": "socialinio-darbo-kasdienybeje-demesys-2026-12-14-2a63c5",
+      "pavadinimas": "Socialinio darbo kasdienybėje – dėmesys kiekvienam žmogui",
+      "data": "2026-12-14",
+      "tekstas": "Gruodis yra metas, kai dažniau pagalvojame apie artumą, supratimą ir buvimą kartu. Visgi ne kiekvienam šis laikotarpis yra lengvas, o socialiniams darbuotojams tenka susidurti su įvairiomis žmonių istorijomis bei sunkumais.\n\nElektrėnų krašto gyventojui tai priminimas, kad pagalbos stokojantys asmenys nelieka vieni. Socialinio darbo organizatoriaus kasdienybė apima ne tik dokumentų pildymą, bet ir paslaugų organizavimą bei bendradarbiavimą su bendruomene.\n\nDaugiau informacijos apie socialines paslaugas ir pagalbą Elektrėnų savivaldybėje galima rasti savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8123",
+      "ivertinimas": 4,
+      "kodel": "Straipsnis atitinka portalo toną ir apibendrina socialinio darbo kasdienybę be išgalvotų faktų.",
       "auto": true
     },
     {
