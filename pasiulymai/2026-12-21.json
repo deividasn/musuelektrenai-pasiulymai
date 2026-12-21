@@ -19,6 +19,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-versmes-gimnazijoje-vyko-kas-2026-12-15-1e8d92",
+      "pavadinimas": "Elektrėnų „Versmės“ gimnazijoje vyko kasmetiniai jaunimo apdovanojimai „(Gal)aktyvūs 2026“",
+      "data": "2026-12-15",
+      "tekstas": "Elektrėnų „Versmės“ gimnazijoje susirinko bendruomenės nariai, organizacijų atstovai ir jaunimas, kur vyko kasmetiniai jaunimo apdovanojimai „(Gal)aktyvūs 2026“. Šių metų renginio tema „Sutemų perlai“ pabrėžė kiekvieno žmogaus spindesį, o vakaro metu buvo apdovanoti dešimties nominacijų laimėtojai už atkaklumą, savanorystę bei kūrybiškumą.\n\nŠis renginys yra svarbus mūsų krašto bendruomenei, nes juo pastebimi ir įvertinami tie žmonės bei organizacijos, kurie savo darbu kuria geresnę aplinką jauniems gyventojams. Apdovanojimai atkreipia dėmesį į aktyvius darbdavius, mokytojus, sportininkus ir kultūros puoselėtojus, prisidedančius prie Elektrėnų savivaldybės gyvenimo.\n\nDaugiau informacijos apie visus apdovanojimų laimėtojus ir renginio akimirkas galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų „Versmės“ gimnazija",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8125",
+      "ivertinimas": 5,
+      "kodel": "Tekstas parengtas remiantis tik pateiktu šaltiniu, išlaikant bendruomenišką toną ir nepridedant jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "sveikatos-valandeles-higienos-igudziam-2026-12-10-c8599f",
       "pavadinimas": "Sveikatos valandėlės higienos įgūdžiams Pylimų lopšelyje-darželyje",
       "data": "2026-12-10",
@@ -206,6 +223,23 @@
       "auto": true
     },
     {
+      "id": "pamokele-semeliskiu-gimnazijos-priesmo-2026-12-15-6d786e",
+      "pavadinimas": "Pamokėlė Semeliškių gimnazijos priešmokyklinukams",
+      "data": "2026-12-15",
+      "tekstas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko edukacinė pamokėlė apie užkrečiamųjų ligų prevenciją ir rankų higieną. Vaikai sužinojo, kodėl svarbu plauti rankas, bei praktiškai mokėsi tai daryti su muilu ir vandeniu.\n\nPer užsiėmimą mažiausieji krašto gyventojai prisiminė kosėjimo bei čiaudėjimo etiketą ir kalbėjosi apie tai, kaip saugoti savo bei draugų sveikatą.\n\nDaugiau informacijos apie vykusį užsiėmimą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškių gimnazija",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena trumpai ir ramiai pristato visuomenės sveikatos specialistės veiklą su vaikais be jokių papildomų išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "socialinio-darbo-kasdienybe-elektrenu-2026-12-14-ce662c",
       "pavadinimas": "Socialinio darbo kasdienybė Elektrėnų krašte",
       "data": "2026-12-14",
@@ -240,6 +274,23 @@
       "auto": true
     },
     {
+      "id": "rupinimasis-zmogumi-socialinio-darbo-k-2026-12-14-cf9bba",
+      "pavadinimas": "Rūpinimasis žmogumi socialinio darbo kasdienybėje",
+      "data": "2026-12-14",
+      "tekstas": "Gruodis yra metas, kai dažniau sustojame ir pagalvojame apie artumą bei pagalbą vieni kitiems. Ne kiekvienam šis laikas yra lengvas, o socialinio darbo kasdienybė atveria įvairias žmonių gyvenimo istorijas ir sunkumus.\n\nElektrėnų krašto gyventojams šis priminimas svarbus tam, kad pastebėtume šalia esančius vienišus ar sunkumų patiriančius žmones. Socialinio darbo organizatoriaus darbas reikalauja kantrybės, jautrumo ir bendradarbiavimo su įvairiomis įstaigomis bei bendruomene.\n\nDaugiau informacijos apie teikiamas socialines paslaugas ir pagalbą galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8123",
+      "ivertinimas": 4,
+      "kodel": "Straipsnis atitinka redaktoriaus gaires, tonas yra ramus ir bendruomeniškas, nenaudojami jokie išgalvoti faktai ar skaičiai.",
+      "auto": true
+    },
+    {
       "id": "elektrenu-komunalinis-ukis-iesko-valyt-2026-12-08-0312d3",
       "pavadinimas": "Elektrėnų komunalinis ūkis ieško valytojo ar valytojos",
       "data": "2026-12-08",
@@ -271,6 +322,23 @@
       "nuoroda": "https://vilnius.policija.lrv.lt/lt/naujienos/pavogto-automobilio-byloje-trys-itariamieji-rasta-ir-galimai-nusikalstamai-veiklai-skirta-iranga-video-RPyn/",
       "ivertinimas": 3,
       "kodel": "Pateikta informacija tiksliai atitinka šaltinio duomenis be jokių išgalvotų faktų.",
+      "auto": false
+    },
+    {
+      "id": "policija-atskleide-pavogto-automobilio-2026-12-11-eb4152",
+      "pavadinimas": "Policija atskleidė pavogto automobilio Elektrėnuose tyrimo detales",
+      "data": "2026-12-11",
+      "tekstas": "Vilniaus apskrities policija pranešė apie baigiamą tyrimą dėl spalio pabaigoje Elektrėnuose, Trakų gatvėje, iš aikštelės pavogto automobilio „Hyundai Tucson IX35“. Pareigūnai nustatė tris įtariamuosius, pas kuriuos kratų metu rasta ir galimai nusikalstamai veiklai skirta įranga.\n\nTokie įvykiai primena apie būtincą saugoti savo turtą ir atidžiau rinktis automobilių saugojimo vietas Elektrėnų mieste.\n\nDaugiau informacijos apie šį įvykį ir tyrimo eigą galima rasti oficialioje Vilniaus apskrities vyriausiojo policijos komisariato interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://vilnius.policija.lrv.lt/lt/naujienos/pavogto-automobilio-byloje-trys-itariamieji-rasta-ir-galimai-nusikalstamai-veiklai-skirta-iranga-video-RPyn/",
+      "ivertinimas": 3,
+      "kodel": "Straipsnis parengtas remiantis tik pateiktu Vilniaus apskrities policijos pranešimu be išgalvotų detalių.",
       "auto": false
     }
   ],
