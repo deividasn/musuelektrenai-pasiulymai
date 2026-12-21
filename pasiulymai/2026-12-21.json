@@ -189,6 +189,23 @@
       "auto": true
     },
     {
+      "id": "patikslinta-paraiska-vilniaus-regionin-2026-12-16-800dc9",
+      "pavadinimas": "Patikslinta paraiška Vilniaus regioninio nepavojingų atliekų sąvartyno TIPK leidimui pakeisti",
+      "data": "2026-12-16",
+      "tekstas": "Elektrėnų savivaldybėje, Vidugirio kaimo teritorijoje, eksploatuojamam Vilniaus regioninio nepavojingų atliekų sąvartynui pateikta patikslinta paraiška taršos integruotos prevencijos ir kontrolės leidimui pakeisti.\n\nGyventojai, norintys susipažinti su pateiktais dokumentais ar teikti savo pasiūlymus bei pastabas, tai gali padaryti kreipdamiesi į Aplinkos apsaugos agentūrą.\n\nDaugiau informacijos ir visą paraiškos tekstą galima rasti Aplinkos apsaugos agentūros interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vidugirio k., Vievio sen., Elektrėnų sav.",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8126",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija yra oficialus pranešimas apie gautą paraišką leidimui pakeisti be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "pokyciai-renkant-popieriaus-ir-plastik-2026-12-15-c3dc17",
       "pavadinimas": "Pokyčiai renkant popieriaus ir plastiko atliekas Elektrėnuose",
       "data": "2026-12-15",
@@ -325,6 +342,23 @@
       "auto": true
     },
     {
+      "id": "paskirtas-projekto-partneris-grupinio-2026-12-14-3a27f4",
+      "pavadinimas": "Paskirtas projekto partneris grupinio gyvenimo namų plėtrai",
+      "data": "2026-12-14",
+      "tekstas": "Elektrėnų savivaldybės administracijos direktorės įsakymu paskirtas projekto partneris, kuris vykdys veiklą, susijusią su grupinio gyvenimo namų ir dienos užimtumo paslaugų plėtra asmenims su intelekto ir psichikos negalia. Partneriu tapo sutrikusio intelekto žmonių globos bendrija „Elektrėnų Viltis“, sėkmingai dalyvavusi partnerių atrankoje.\n\nŠis sprendimas reiškia, kad bendrija kartu su savivaldybe prisidės prie bendruomeninių paslaugų kūrimo ir plėtros mūsų krašto gyventojams, turintiems negalią. Tai padės užtikrinti reikalingą pagalbą ir paslaugų prieinamumą Elektrėnų savivaldybėje.\n\nDaugiau informacijos apie šį projektą ir vykdomas veiklas galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78594,
+        24.66255
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8122",
+      "ivertinimas": 4,
+      "kodel": "Naujiena trumpai ir ramiai informuoja bendruomenę apie paskirtą projekto partnerį be jokių išgalvotų detalių.",
+      "auto": true
+    },
+    {
       "id": "pylimu-lopselyje-darzelyje-vyko-sveika-2026-12-10-dc2a3c",
       "pavadinimas": "Pylimų lopšelyje-darželyje vyko sveikatos valandėlės",
       "data": "2026-12-10",
@@ -390,6 +424,23 @@
       "nuoroda": "https://vilnius.policija.lrv.lt/lt/naujienos/pavogto-automobilio-byloje-trys-itariamieji-rasta-ir-galimai-nusikalstamai-veiklai-skirta-iranga-video-RPyn/",
       "ivertinimas": 3,
       "kodel": "Straipsnis parengtas remiantis tik pateiktu Vilniaus apskrities policijos pranešimu be išgalvotų detalių.",
+      "auto": false
+    },
+    {
+      "id": "policija-atskleide-pavogto-automobilio-2026-12-11-81ce6d",
+      "pavadinimas": "Policija atskleidė pavogto automobilio Elektrėnuose aplinkybes",
+      "data": "2026-12-11",
+      "tekstas": "Vilniaus apskrities policija pranešė apie baigtą tyrimą dėl Elektrėnuose, Trakų gatvėje, iš stovėjimo aikštelės pavogto automobilio „Hyundai Tucson IX35“. Pareigūnai nustatė tris įtariamuosius, o kratų metu radę ir galimai nusikalstamai veiklai skirtos įrangos.\n\nTokie įvykiai primena apie būtinybę saugoti savo turtą bei atidžiau rinktis automobilių parkavimo vietas Elektrėnų mieste.\n\nIšsamesnę informaciją ir vaizdo medžiagą apie šį įvykį galima rasti oficialioje Vilniaus apskrities vyriausiojo policijos komisariato interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://vilnius.policija.lrv.lt/lt/naujienos/pavogto-automobilio-byloje-trys-itariamieji-rasta-ir-galimai-nusikalstamai-veiklai-skirta-iranga-video-RPyn/",
+      "ivertinimas": 3,
+      "kodel": "Straipsnis trumpai ir ramiai informuoja bendruomenę apie policijos tyrimą be išgalvotų detalių.",
       "auto": false
     }
   ],
