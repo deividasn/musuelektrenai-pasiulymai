@@ -70,6 +70,23 @@
       "auto": true
     },
     {
+      "id": "ankstyvosios-intervencijos-programa-la-2026-12-21-5047ce",
+      "pavadinimas": "Ankstyvosios intervencijos programa „Laisvas“ Elektrėnų krašto gyventojams",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras primena apie galimybę dalyvauti ankstyvosios intervencijos programoje „Laisvas“. Ji skirta 12–18 metų jaunuoliams, kurie eksperimentuoja ar nereguliariai vartoja alkoholį ar kitas psichoaktyviąsias medžiagas, išskyrus tabaką.\n\nŠi programa tėvams ir vaikams yra nemokama bei konfidenciali, orientuota į pagalbą be baudimo ar stigmatizavimo. Ji padeda jaunuoliams suprasti savo elgesio pasekmes ir laiku užkirsti kelią priklausomybių vystymuisi.\n\nDaugiau informacijos ir registracija vyksta telefonu +370 659 67552. Išsamesnę informaciją galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/ankstyvosios-intervencijos-programa-laisvas/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena informuoja bendruomenę apie svarbią sveikatos prevencijos paslaugą be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "elektrenu-savivaldybe-susidure-su-pasa-2026-12-18-83ec70",
       "pavadinimas": "Elektrėnų savivaldybė susidūrė su pasauliniu „Microsoft“ pažeidžiamumu",
       "data": "2026-12-18",
@@ -101,6 +118,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8127",
       "ivertinimas": 4,
       "kodel": "Naujiena paremta tik pateiktu šaltiniu be išgalvotų faktų ir atitinka portalo redagavimo taisykles.",
+      "auto": true
+    },
+    {
+      "id": "elektrenu-savivaldybes-sistema-sulauke-2026-12-18-97c327",
+      "pavadinimas": "Elektrėnų savivaldybės sistema sulaukė kibernetinės atakos",
+      "data": "2026-12-18",
+      "tekstas": "Pasaulyje ir Lietuvoje fiksuojami kibernetiniai incidentai, susiję su „Microsoft“ pažeidžiamumu. Ataka buvo nukreipta ir į Elektrėnų savivaldybės informacinę sistemą.\n\nPatikrinus padarinius, nenustatyta jokių duomenų nutekinimų, panaikinimų ar pakeitimų. Savivaldybė ėmėsi papildomų saugumo priemonių.\n\nDaugiau informacijos galima ieškoti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8127",
+      "ivertinimas": 4,
+      "kodel": "Naujiena paremta tik pateiktu šaltiniu be išgalvotų detalių.",
       "auto": true
     },
     {
@@ -291,6 +325,23 @@
       "auto": true
     },
     {
+      "id": "semeliskiu-gimnazijos-priesmokyklinio-2026-12-15-1c6367",
+      "pavadinimas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko edukacinė pamokėlė",
+      "data": "2026-12-15",
+      "tekstas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko edukacinė pamokėlė\n\nTitulinis \n Naujienos\n\nAtgal\n\nSemeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko edukacinė pamokėlė\n\n2026 12 15\n\nPriešmokyklinukų grupėje kovojome su piktosiomis bakterijomis.\n\nSemeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko edukacinė pamokėlė apie užkrečiamųjų ligų prevenciją ir rankų higienos svarbą. Vaikai sužinojo, kodėl ir kada plauname rankytes ir kaip taisyklingai pasirūpinti jų švara. Praktinės veiklos metu mokėsi tinkamai plauti rankas su muilu ir vandeniu. Pamokėlės tikslas – priminti ir įtvirtinti asmens higienos įgūdžius, ugdyti sveikatai palankius įpročius bei skatinti saugoti savo ir kitų sveikatą. Atlikdami papildomas užduotėles vaikai pasikartojo, kodėl pavojingi virusai, bakterijos, kaip laikytis kosėjimo ir čiaudėjimo etiketo.\n\nVisuomenės sveikatos specialistė Aurelija Kuzmičienė\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškės",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
       "id": "socialinio-darbo-kasdienybe-elektrenu-2026-12-14-ce662c",
       "pavadinimas": "Socialinio darbo kasdienybė Elektrėnų krašte",
       "data": "2026-12-14",
@@ -376,6 +427,23 @@
       "auto": true
     },
     {
+      "id": "sveikatos-valandeles-higienos-igudziu-2026-12-10-f0d6a3",
+      "pavadinimas": "Sveikatos valandėlės higienos įgūdžių lavinimui Pylimų lopšelyje-darželyje",
+      "data": "2026-12-10",
+      "tekstas": "Pylimų lopšelyje-darželyje vyko sveikatos valandėlės, kuriomis vaikai buvo supažindinti su asmens higiena. Naudojant eksperimentus ir žaidimus, mažiesiems buvo rodoma, kaip plinta mikrobai ir kodėl svarbu naudoti muilą.\n\nŠios pamokėlės padeda vaikams geriau suprasti švaros taisykles ir rankų plovimo svarbą kasdienybėje. Per kūrybines veiklas ir daineles higienos įgūdžiai įgyti lengvai bei žaismingai.\n\nDaugiau informacijos apie šį ir kitus renginius galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Pylimų lopšelis-darželis",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/sveikatos-valandeles-higienos-igudziu-lavinimui-pylimu-lopselyje-darzelyje/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas trumpai ir ramiai apibendrina visuomenės sveikatos specialistės veiklą darželyje be išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "elektrenu-komunalinis-ukis-iesko-valyt-2026-12-08-0312d3",
       "pavadinimas": "Elektrėnų komunalinis ūkis ieško valytojo ar valytojos",
       "data": "2026-12-08",
@@ -391,6 +459,108 @@
       "ivertinimas": 4,
       "kodel": "Pateikta informacija apie darbo vietą bendruomenės nariams remiantis tik pirliniu šaltiniu.",
       "auto": true
+    },
+    {
+      "id": "savivaldybeje-suzibo-kaledu-egles-svie-2026-12-21-6a1eff",
+      "pavadinimas": "Savivaldybėje sužibo Kalėdų eglės: šviesa ir muzika sujungia miestus",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų kronika praneša: „Savivaldybėje sužibo Kalėdų eglės: šviesa ir muzika sujungia miestus“.\n\nElektrėnuose ir Vievyje sužibusios Kalėdų eglės paskelbė gražiausių metų švenčių laukimo pradžią. Šventiniai žiburiai, muzika, nuoširdūs sveikinimai ir artumo akimirkos su­būrė gyventojus pasidžiaugti artėjančiomis šventėmis. Šiemet abiejų miestų kalėdinės…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievis",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.kronika.lt/savivaldybeje-suzibo-kaledu-egles-sviesa-ir-muzika-sujungia-miestus/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "kaip-dirbtinio-ne-intelekto-laikais-su-2026-12-21-22a880",
+      "pavadinimas": "Kaip Dirbtinio (ne)intelekto laikais suderinti žinias ir meilę",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų kronika praneša: „Kaip Dirbtinio (ne)intelekto laikais suderinti žinias ir meilę“.\n\nNuotr.: Susitikime dalyvavo žiniasklaidos darbuotojai iš 39 leidinių. Dominyko Lizdenio nuotr. Šiandien per kelias sekundes galime gauti tekstą beveik bet kokia tema: straipsnį, komentarą, pamokslą, maldą, net užuojautą mirus artimam žmogui. Galime sukurti…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/kaip-dirbtinio-neintelekto-laikais-suderinti-zinias-ir-meile/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "traukiniu-pasitikti-kaledu-veikiam-kar-2026-12-21-7063fd",
+      "pavadinimas": "Traukiniu pasitikti Kalėdų: „Veikiam kartu“ keliautojų nuotykiai Saulės mieste",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų kronika praneša: „Traukiniu pasitikti Kalėdų: „Veikiam kartu“ keliautojų nuotykiai Saulės mieste“.\n\nNuotr.: Bendruomenės „Veikiam kartu“ keliautojai antrus metus iš eilės leidosi į adventinę išvyką traukiniu Gruodžio 5-ąją patys aktyviausi, nepailstantys ir jokio žiemos oro nepabūgstantys bendruomenės „Veikiam kartu“ keliautojai Neringa ir Edmundas, Irena…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/traukiniu-pasitikti-kaledu-veikiam-kartu-keliautoju-nuotykiai-saules-mieste/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "biciulyste-be-sienu-vievio-treciojo-am-2026-12-21-ef7135",
+      "pavadinimas": "Bičiulystė be sienų: Vievio trečiojo amžiaus universitetas pagerbtas kaimynų kaišiadoriečių šventėje",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų kronika praneša: „Bičiulystė be sienų: Vievio trečiojo amžiaus universitetas pagerbtas kaimynų kaišiadoriečių šventėje“.\n\nGruodžio 4-ąją Kaišiadorių trečiojo amžiaus universiteto (TAU) bendruomenė sukvietė bičiulius į jaukią ir pakilią padėkos bei apdovanojimų popietę „Dėkokime vieni kitiems“. Šventėje viešėjo ir Vievio TAU atstovės – rektorė Audronė Davidavičienė bei tarybos…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievis",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.kronika.lt/biciulyste-be-sienu-vievio-treciojo-amziaus-universitetas-pagerbtas-kaimynu-kaisiadorieciu-sventeje/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "pylimuose-pirma-karta-nuaidejo-sambari-2026-12-21-190ee7",
+      "pavadinimas": "Pylimuose pirmą kartą nuaidėjo „Sambario“ dainos ir juokas",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų kronika praneša: „Pylimuose pirmą kartą nuaidėjo „Sambario“ dainos ir juokas“.\n\nNuotr.: Pirmą kartą Pylimuose inicijuotą „Sambario“ tradiciją tikimasi paversti kasmetine Nuo seno Lietuvoje gyvavo graži tradicija – „Sambaris“. Tai ne šiaip pasisėdėjimas ar pasilinksminimas, o tikra darbų užbaigtuvių šventė. Iki advento žmonės susiburdavo…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Pylimų biblioteka",
+      "taskas": [
+        54.7289,
+        24.7568
+      ],
+      "nuoroda": "https://www.kronika.lt/pylimuose-pirma-karta-nuaidejo-sambario-dainos-ir-juokas/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "eso-pozeminiai-kabeliai-jau-duoda-naud-2026-12-21-c68499",
+      "pavadinimas": "ESO požeminiai kabeliai jau duoda naudos tūkstančiams gyventojų",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų kronika praneša: „ESO požeminiai kabeliai jau duoda naudos tūkstančiams gyventojų“.\n\nPer 2025 ir 2026 m. „Energijos skirstymo operatorius“ (ESO) miškuose požeminiais kabeliais pakeitė 892 km oro linijų. Šie darbai sumažino elektros tiekimo sutrikimų riziką 185,4 tūkst. klientų. Vien po 2026 m. rugpjūčio 22 d. audros atnaujinti ruožai, ESO…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/eso-pozeminiai-kabeliai-jau-duoda-naudos-tukstanciams-gyventoju/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
     },
     {
       "id": "elektrenuose-pavogto-automobilio-byla-2026-12-11-932a9f",
