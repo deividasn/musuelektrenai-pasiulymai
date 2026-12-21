@@ -2,6 +2,23 @@
   "sukurta": "2026-12-21",
   "naujienos": [
     {
+      "id": "energiniai-gerimai-ir-ju-poveikis-jaun-2026-12-21-a34b86",
+      "pavadinimas": "ENERGINIAI GĖRIMAI IR JŲ POVEIKIS JAUNIMO SVEIKATAI",
+      "data": "2026-12-21",
+      "tekstas": "ENERGINIAI GĖRIMAI IR JŲ POVEIKIS JAUNIMO SVEIKATAI\n\nTitulinis \n Naujienos\n\nAtgal\n\nENERGINIAI GĖRIMAI IR JŲ POVEIKIS JAUNIMO SVEIKATAI\n\n2026 12 21\n\nEnerginiai gėrimai – tai gaivieji gėrimai, kurių sudėtyje yra stimuliuojančių medžiagų, dažniausiai kofeino, taurino, cukraus, guaranos ekstrakto ir įvairių vitaminų.\n\nJie reklamuojami kaip priemonė energijai, budrumui ir fiziniam bei protiniam aktyvumui didinti. Tačiau trumpalaikis žvalumo pojūtis nereiškia, kad organizmas gauna daugiau tikrosios energijos.\n\nKAS SLEPIASI ENERGINIŲ GĖRIMŲ SUDĖTYJE?\n\n- Kofeinas – stimuliuoja centrinę nervų sistemą, laikinai mažina mieguistumą, tačiau gali sukelti širdies plakimą, nerimą ir miego sutrikimus.\n\n- Taurinas – organizme natūraliai randama medžiaga, kurios poveikis kartu su didelėmis kofeino dozėmis nėra iki galo ištirtas.\n\n- Cukrus – suteikia kalorijų, tačiau didelis jo kiekis skatina dantų ėduonies ir antsvorio riziką.\n\n- Guarana – augalinis ekstraktas, kurio sudėtyje taip pat yra kofeino.\n\n- B grupės vitaminai – dalyvauja energijos apykaitoje, tačiau papildomas jų kiekis nesuteikia daugiau energijos, jei organizmui jų netrūksta.\n\nKAIP ENERGINIAI GĖRIMAI VEIKIA ORGANIZMĄ?\n\nŠirdis ir…\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": true,
+      "galioja": "2026-12-23",
+      "vieta": "Elektrėnų ledo rūmai",
+      "taskas": [
+        54.78447,
+        24.66948
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/energiniai-gerimai-ir-ju-poveikis-jaunimo-sveikatai/",
+      "ivertinimas": 5,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
       "id": "vievio-darzelyje-eglute-vyko-edukacija-2026-12-15-0974d4",
       "pavadinimas": "Vievio darželyje „Eglutė“ vyko edukacija apie žiemos pavojus",
       "data": "2026-12-15",
@@ -84,6 +101,23 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/ankstyvosios-intervencijos-programa-laisvas/",
       "ivertinimas": 4,
       "kodel": "Naujiena informuoja bendruomenę apie svarbią sveikatos prevencijos paslaugą be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "nikotino-maiseliai-ir-snusas-ka-svarbu-2026-12-21-97d8b9",
+      "pavadinimas": "Nikotino maišeliai ir snusas: ką svarbu žinoti jaunimui",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras atkreipia dėmesį į nikotino maišelių ir snuso vartojimo paplitimą bei jų keliamą pavojų sveikatai. Primenama, kad tokie gaminiai nėra saugi alternatyva įprastoms cigaretėms, o viename maišelyje gali būti labai didelis nikotino kiekis.\n\nVietos gyventojams ir moksleiviams tai priminimas apie galimas pasekmes sveikatai, tokias kaip padidėjęs kraujospūdis, galvos svaigimas, dantenų pažeidimai bei greitai atsirandanti priklausomybė. Ypač paaugliams nikotinas kenkia besivystančioms smegenims, dėmesiui bei emocinei sveikatai.\n\nDaugiau informacijos apie nikotino maišelių žalą ir patarimus gyventojams galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/be-dumu-bet-ne-be-zalos-nikotino-maiseliai-snusas-ka-turi-zinoti-jaunimas/",
+      "ivertinimas": 4,
+      "kodel": "Straipsnis informuoja apie sveikatos biuro pranešimą dėl nikotino maišelių žalos jaunimui.",
       "auto": true
     },
     {
@@ -237,6 +271,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8126",
       "ivertinimas": 4,
       "kodel": "Pateikta informacija yra oficialus pranešimas apie gautą paraišką leidimui pakeisti be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "patikslinta-paraiska-uab-vaatc-savarty-2026-12-16-bebac8",
+      "pavadinimas": "Patikslinta paraiška UAB „VAATC“ sąvartyno leidimui pakeisti",
+      "data": "2026-12-16",
+      "tekstas": "Elektrėnų savivaldybėje, Vidugirio kaimo teritorijoje, veikiančio UAB „VAATC“ Vilniaus regioninio nepavojingų atliekų sąvartyno valdytojai pateikė patikslintą paraišką taršos integruotos prevencijos ir kontrolės (TIPK) leidimui pakeisti.\n\nGyventojai bei vietos bendruomenė kviečiami susipažinti su šiuo dokumentu ir teikti savo pastabas ar pasiūlymus, jei jų turi, atsakingoms valstybės institucijoms.\n\nDaugiau informacijos ir visą paraiškos tekstą galima rasti Aplinkos apsaugos agentūros interneto svetainėje. Pasiūlymus ir pastabas agentūrai galima teikti iki gruodžio mėnesio pabaigos.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vidugirio k., Vievio sen., Elektrėnų sav.",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8126",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie savivaldybės teritorijoje veikiančio sąvartyno TIPK leidimo keitimą be jokių išgalvotų faktų.",
       "auto": true
     },
     {
