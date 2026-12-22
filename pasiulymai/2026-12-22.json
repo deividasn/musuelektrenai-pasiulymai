@@ -36,6 +36,57 @@
       "auto": true
     },
     {
+      "id": "kaip-gauti-medicinos-pagalba-ilguju-sv-2026-12-22-4241fd",
+      "pavadinimas": "Kaip gauti medicinos pagalbą ilgųjų šventinių savaitgalių metu",
+      "data": "2026-12-22",
+      "tekstas": "Artėjant ilgesniems šventiniams savaitgaliams, Valstybinės ligonių kasos primena gyventojams apie būtinąją medicinos pagalbą. Ligos ar traumos gali ištikti bet kuriuo metu, todėl svarbu iš anksto žinoti, kur kreiptis sunegalavus.\n\nŠi informacija padės Elektrėnų krašto gyventojams greitai rasti reikiamą pagalbą ir atskirti, kada pakanka šeimos gydytojo konsultacijos, o kada jau reikia vykti į ligoninę arba skambinti skubios pagalbos numeriu.\n\nIšsamesnę informaciją gyventojai gali rasti Elektrėnų savivaldybės interneto svetainėje paskelbtame pranešime.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8128",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa ir naudinga informacija gyventojams apie sveikatos priežiūrą švenčių metu, nepridedant jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "pamokeles-vievio-pradinukams-apie-ziem-2026-12-22-70cbf1",
+      "pavadinimas": "Pamokėlės Vievio pradinukams apie žiemos pavojus",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje pradinių klasių mokiniams vyko edukacinės pamokėlės apie žiemos pavojus, galimas traumas ir jų prevenciją. Užsiėmimus vedė visuomenės sveikatos specialistė Dovilė Kieravičienė.\n\nMokiniai su specialistė aptarė, kaip saugiai elgtis ant slidžių šaligatvių, čiuožinėjant nuo kalniukų ar būnant prie užšalusių vandens telkinių. Vaikai sužinojo, kaip taisyklingai rengtis šaltuoju metu, kaip išvengti nušalimų ir ką daryti susižeidus bei pastebėjus nelaimę ištiktą žmogų.\n\nDaugiau informacijos apie Visuomenės sveikatos biuro veiklą ir organizuojamas pamokėles galima rasti įstaigos interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija tiksliai atitinka šaltinį be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "semeliskiu-vaiku-darzelio-gandriukas-s-2026-12-22-a4ab22",
+      "pavadinimas": "Semeliškių vaikų darželio „Gandriukas“ sveikos mitybos valandėlė",
+      "data": "2026-12-22",
+      "tekstas": "Semeliškių vaikų darželio „Gandriukas“ sveikos mitybos valandėlė\n\nTitulinis \n Naujienos\n\nAtgal\n\nSemeliškių vaikų darželio „Gandriukas“ sveikos mitybos valandėlė\n\n2026 12 22\n\nUžsiėmimo su visuomenės sveikatos specialiste metu, Semeliškių vaikų darželio „Gandriukas“ vaikai susipažino su sveikais maisto produktais ir sužinojo, kokią naudą pasirenkami produktai teikia augančiam organizmui. Aptarėme, kad vaisiai ir daržovės aprūpina organizmą vitaminais, padeda stiprinti imunitetą, grūdiniai produktai suteikia energijos ir padeda augti, o pieno produktai svarbūs stipriems kaulams ir dantukams. Mažieji taip pat sužinojo, kodėl svarbu valgyti įvairų maistą, gerti pakankamai vandens ir rinktis sveikesnius užkandžius.\n\nPraktinės veiklos metu vaikai dėliojo sveikos mitybos piramidę, mokėsi atpažinti skirtingas maisto produktų grupes ir suprasti, kodėl kiekviena iš jų svarbi mūsų organizmui, o kurių produktų reiktų vartoti saikingiau ir rečiau.\n\nParengė visuomenės sveikatos specialistė Aurelija Kuzmičienė\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškės",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-vaiku-darzelio-gandriukas-sveikos-mitybos-valandele/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
       "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-21-da31c8",
       "pavadinimas": "Elektrėnų visuomenės sveikatos biuras primena apie nikotino maišelių žalą jaunimui",
       "data": "2026-12-21",
