@@ -36,6 +36,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-21-da31c8",
+      "pavadinimas": "Elektrėnų visuomenės sveikatos biuras primena apie nikotino maišelių žalą jaunimui",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras atkreipia dėmesį į nikotino maišelių ir snuso populiarumą bei jų keliamą pavojų sveikatai. Primenama, kad viename tokiame maišelyje gali būti labai didelis nikotino kiekis, o pats produktas nėra saugi tradicinių gaminių alternatyva.\n\nVietos gyventojams, ypač paaugliams ir jų tėvams, svarbu žinoti galimas pasekmes. Vartojimas gali sukelti priklausomybę, padidėjusį širdies ritmą, dantenų pažeidimus bei neigiamai paveikti besivystančias smegenis ir emocinę sveikatą.\n\nDaugiau informacijos apie nikotino maišelių poveikį sveikatai galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/be-dumu-bet-ne-be-zalos-nikotino-maiseliai-snusas-ka-turi-zinoti-jaunimas/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie visuomenės sveikatą remiantis oficialiu biuro pranešimu be išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "elektrenu-savivaldybe-sureagavo-i-pasa-2026-12-18-cafed0",
       "pavadinimas": "Elektrėnų savivaldybė sureagavo į pasaulinį „Microsoft“ sistemų pažeidžiamumą",
       "data": "2026-12-18",
@@ -136,8 +153,63 @@
       "ivertinimas": 4,
       "kodel": "Naujiena paremta tik pateiktu šaltiniu be jokių išgalvotų faktų.",
       "auto": true
+    },
+    {
+      "id": "eso-ka-ismanieji-skaitikliai-pasakoja-2026-12-22-1e9e74",
+      "pavadinimas": "ESO: ką išmanieji skaitikliai pasakoja apie lietuvių Kūčias?",
+      "data": "2026-12-22",
+      "tekstas": "Elektrėnų kronika praneša: „ESO: ką išmanieji skaitikliai pasakoja apie lietuvių Kūčias?“.\n\n2025 m. per Kūčias Lietuvos namuose elektros suvartota beveik trečdaliu daugiau nei gruodžio 17-ąją, trečiadienį prieš savaitę. Per Kūčias elektros vartojimo pikas užfiksuotas 16.30 val., o gruodžio 17-ąją – 19.15 val. „Energijos skirstymo operatorius“ (ESO)…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/eso-ka-ismanieji-skaitikliai-pasakoja-apie-lietuviu-kucias/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "kaip-issirinkti-zaidimu-ausines-7-daly-2026-12-21-4a9cab",
+      "pavadinimas": "Kaip išsirinkti žaidimų ausines: 7 dalykai, kuriuos būtina žinoti prieš perkant",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų kronika praneša: „Kaip išsirinkti žaidimų ausines: 7 dalykai, kuriuos būtina žinoti prieš perkant“.\n\nŽaidžiant kiekvienas garsas gali turėti reikšmės: priešo žingsniai už kampo, komandos draugo perspėjimas ar vos girdimas šūvis tolumoje. Todėl geros ausinės žaidimams yra ne mažiau svarbios nei pelė ar monitorius – kokybiškas garsas padeda greičiau reaguoti…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/kaip-issirinkti-zaidimu-ausines-7-dalykai-kuriuos-butina-zinoti-pries-perkant/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
     }
   ],
-  "renginiai": [],
+  "renginiai": [
+    {
+      "id": "laives-gyneju-diena-dokumentinis-muzik-2027-01-13-8714a1",
+      "pavadinimas": "Laivės gynėjų diena. Dokumentinis muzikinis performansas „Ryšys nenutrūko“",
+      "pradzia": "2027-01-13T00:00",
+      "pabaiga": "",
+      "kategorija": "koncertas",
+      "vieta": "Elektrėnai",
+      "adresas": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2946",
+      "saltinis": "https://www.elektrenai.lt/",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš Elektrėnų savivaldybės kalendorius.",
+      "auto": false
+    }
+  ],
   "vietos": []
 }
