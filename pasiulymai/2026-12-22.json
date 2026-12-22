@@ -36,6 +36,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-savivaldybe-sureagavo-i-pasa-2026-12-18-cafed0",
+      "pavadinimas": "Elektrėnų savivaldybė sureagavo į pasaulinį „Microsoft“ sistemų pažeidžiamumą",
+      "data": "2026-12-18",
+      "tekstas": "Elektrėnų savivaldybės informacinė sistema patyrė su pasauliniu mastu išnaudojamu „Microsoft“ pažeidžiamumu susijusią ataką. Specialistai detaliai patikrino incidento padarinius ir nustatė, kad duomenų nutekinimų, panaikinimų ar pakeitimų nebuvo.\n\nGyventojams dėl šio įvykio nereikia nerimauti, nes savivaldybė jau ėmėsi papildomų saugumo priemonių sistemoms apsaugoti ir veiklai užtikrinti.\n\nDaugiau informacijos apie saugumo rekomendacijas galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8127",
+      "ivertinimas": 4,
+      "kodel": "Naujiena paremta tik savivaldybės pranešimo faktais be jokių išgalvotų detalių.",
+      "auto": true
+    },
+    {
       "id": "visuomenes-sveikatos-biure-lankesi-sem-2026-12-16-dd5baa",
       "pavadinimas": "Visuomenės sveikatos biure lankėsi Semeliškių gimnazijos mokiniai",
       "data": "2026-12-16",
