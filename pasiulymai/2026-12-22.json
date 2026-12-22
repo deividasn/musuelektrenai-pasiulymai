@@ -87,6 +87,57 @@
       "auto": true
     },
     {
+      "id": "elektrenu-savivaldybeje-pleciamas-soci-2026-12-22-a984d6",
+      "pavadinimas": "Elektrėnų savivaldybėje plečiamas socialinio būsto fondas",
+      "data": "2026-12-22",
+      "tekstas": "Elektrėnų savivaldybėje įgyvendinamas projektas, kuriuo siekiama plėsti socialinio būsto fondą. Savivaldybėje pastebimas socialinių būstų trūkumas, o laukiančiųjų sąrašuose yra gyventojų, kuriems reikalinga parama būstui išsinuomoti.\n\nĮgyvendinant projektą planuojama įsigyti naujų butų Elektrėnų, Vievio bei Kietaviškių vietovėse. Tai padės pagerinti sąlygas asmenims su negalia ir gausioms šeimoms, kurioms reikalingas pritaikytas būstas.\n\nDaugiau informacijos apie projekto eigą ir laukimo eiles galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8129",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parašytas ramiu bendruomenišku tonu, be išgalvotų skaičių ar kainų, remiantis tik pateiktu šaltiniu.",
+      "auto": true
+    },
+    {
+      "id": "kur-kreiptis-medicinines-pagalbos-ilgu-2026-12-22-c7eb02",
+      "pavadinimas": "Kur kreiptis medicininės pagalbos ilgųjų šventinių savaitgalių metu",
+      "data": "2026-12-22",
+      "tekstas": "Artėjant ilgiesiems Kalėdų ir Naujųjų metų savaitgaliams, Valstybinės ligonių kasos specialistai primena gyventojams apie būtinąją medicinos pagalbą. Ligos bei traumos nepasirenka kalendorinių dienų, todėl svarbu iš anksto žinoti, kur kreiptis staiga sunegalavus.\n\nPriklausomai nuo sveikatos būklės, pagalbos galima kreiptis į savo šeimos gydytoją, vykti į ligoninę arba skambinti skubios pagalbos numeriu. Tinkamas kreipimasis padeda gauti paslaugas laiku ir išvengti nereikalingų rūpesčių.\n\nDaugiau informacijos apie medikų pagalbą švenčių dienomis galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8128",
+      "ivertinimas": 4,
+      "kodel": "Informacija pateikta ramiai ir aiškiai, remiantis tik šaltinio duomenimis be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "apie-ziemos-pavojus-vievio-jurgio-mila-2026-12-22-c9af11",
+      "pavadinimas": "Apie žiemos pavojus Vievio Jurgio Milančiaus pradinėje mokykloje",
+      "data": "2026-12-22",
+      "tekstas": "Apie žiemos pavojus Vievio Jurgio Milančiaus pradinėje mokykloje\n\nTitulinis \n Naujienos\n\nAtgal\n\nApie žiemos pavojus Vievio Jurgio Milančiaus pradinėje mokykloje\n\n2026 12 22\n\nVievio Jurgio Milančiaus pradinėje mokykloje, pradinių klasių mokiniams, vyko edukacinės pamokėlės apie žiemos pavojus, galimas traumas ir jų prevenciją. Jų metu kalbėjome apie tai, kokie pavojai tyko žiemą ir kaip elgtis, kad išvengtume nelaimingų atsitikimų.\n\nMokiniai aptarė, kodėl svarbu būti atsargiems einant slidžiais šaligatviais, žaidžiant lauke, čiuožinėjant nuo kalniukų ar lipant ant užšalusių vandens telkinių. Taip pat kalbėjome apie nušalimus, kūno sušalimą, griuvimus ir jų metu patiriamas traumas.\n\nMokiniai sužinojo, kaip tinkamai apsirengti šaltuoju metų laiku, kaip pasirūpinti savo saugumu ir kaip elgtis susižeidus ar pastebėjus nelaimės ištiktą žmogų. Aptarėme ir tai, kaip svarbu laiku kreiptis pagalbos į suaugusiuosius bei prireikus skambinti skubiosios pagalbos numeriu 112.\n\nPamokėlės metu netruko diskusijų, klausimų ir praktinių patarimų. Tikimės, kad įgytos žinios padės mokiniams saugiai džiaugtis žiemos pramogomis ir atsakingai rūpintis savo bei aplinkinių sveikata.\n\nVisuomenės sveikatos…\n\nŠaltinis: Elektrėnų visuomenės sveikatos biuras.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievis",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų visuomenės sveikatos biuras.",
+      "auto": true
+    },
+    {
       "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-21-da31c8",
       "pavadinimas": "Elektrėnų visuomenės sveikatos biuras primena apie nikotino maišelių žalą jaunimui",
       "data": "2026-12-21",
@@ -241,6 +292,46 @@
     }
   ],
   "renginiai": [
+    {
+      "id": "keramikos-studija-vaikams-2026-12-22-110b3f",
+      "pavadinimas": "Keramikos studija vaikams",
+      "pradzia": "2026-12-22T12:00",
+      "pabaiga": "",
+      "kategorija": "vaikams",
+      "vieta": "Elektrėnai",
+      "adresas": "Elektrėnai",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "Šioje keramikos edukacijoje vaikai susipažins su keramika, lipdys iš molio, dekoruos savo darbus įvairiais raštais ir glazūruos juos, paversdami tikrais meno kūriniais. Tai smagi, kūrybiška ir lavinanti veikla, kuri suteiks daug džiaugsmo ir naujų įgūdžių. Be to raminantis ir malonus darbas, ugdantis savarankiškumą, vaizduotę, bendravimą, lavina motoriką.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/keramikos-studija-vaikams-4/keramikos-studija-vaikams-2/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    },
+    {
+      "id": "keramikos-studija-2026-12-22-bdcb5b",
+      "pavadinimas": "Keramikos studija",
+      "pradzia": "2026-12-22T13:30",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnai",
+      "adresas": "Elektrėnai",
+      "taskas": [
+        54.78295,
+        24.66045
+      ],
+      "aprasas": "Užsiėmimo metu vaikai lipdys iš molio, dekoruos savo darbus subtiliais raštais ir spalvomis, o vėliau glazūruos, suteikdami kūriniams išskirtinį grožį. Tai ne tik praktinė veikla – čia jie susipažins su lietuvių liaudies keramikos tradicijomis, ornamentika ir simbolika. Vaikai sužinos, ką reiškia senoviniai raštai, kaip jie buvo naudojami buityje. Šios pamokėlės lavins kūrybiškumą, kantrybę ir estetinį suvokimą, o kartu padės atrasti kultūros paveldą per meną. Tai puiki proga pažinti molio paslaptis, kurti savitus darbus ir pasijusti tikrais tradicijų puoselėtojais.",
+      "kaina": "",
+      "nuoroda": "https://www.esvb.lt/renginiai/keramikos-studija-4/keramikos-studija-2/",
+      "saltinis": "https://www.esvb.lt/visi-renginiai/",
+      "ivertinimas": 4,
+      "kodel": "Renginys iš Elektrėnų viešoji biblioteka.",
+      "auto": true
+    },
     {
       "id": "laives-gyneju-diena-dokumentinis-muzik-2027-01-13-8714a1",
       "pavadinimas": "Laivės gynėjų diena. Dokumentinis muzikinis performansas „Ryšys nenutrūko“",
