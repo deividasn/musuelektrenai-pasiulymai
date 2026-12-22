@@ -19,6 +19,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-21-02027a",
+      "pavadinimas": "Elektrėnų visuomenės sveikatos biuras primena apie energinių gėrimų poveikį",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras atkreipia dėmesį į energinių gėrimų sudėtį ir jų poveikį organizmui. Šiuose gėrimuose esančios medžiagos, tokios kaip kofeinas ir cukrus, laikinai didina budrumą, tačiau nesuteikia tikrosios energijos.\n\nJaunimui šie gėrimai yra ypač pavojingi, nes besivystantis organizmas jautriau reaguoja į kofeiną. Reguliarus vartojimas gali sukelti miego sutrikimus, širdies permušimus, nerimą bei neigiamai paveikti gebėjimą susikaupti mokykloje.\n\nDaugiau informacijos apie energinių gėrimų poveikį sveikatai galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": true,
+      "galioja": "2026-12-24",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/energiniai-gerimai-ir-ju-poveikis-jaunimo-sveikatai/",
+      "ivertinimas": 5,
+      "kodel": "Pateikta informacija apie energinių gėrimų poveikį jaunimui remiantis tik biuro skelbtais duomenimis.",
+      "auto": true
+    },
+    {
       "id": "visuomenes-sveikatos-biure-lankesi-sem-2026-12-16-dd5baa",
       "pavadinimas": "Visuomenės sveikatos biure lankėsi Semeliškių gimnazijos mokiniai",
       "data": "2026-12-16",
@@ -50,6 +67,57 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
       "ivertinimas": 4,
       "kodel": "Naujiena paremta tik pateiktu šaltiniu, be išgalvotų faktų, laikantis portalo tono.",
+      "auto": true
+    },
+    {
+      "id": "semeliskiu-gimnazijos-priesmokyklinuke-2026-12-15-a47a63",
+      "pavadinimas": "Semeliškių gimnazijos priešmokyklinukei vyko edukacinė pamokėlė",
+      "data": "2026-12-15",
+      "tekstas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko visuomenės sveikatos specialistės Aurelijos Kuzmičienės organizuota edukacinė pamokėlė. Jos metu vaikai mokėsi apie užkrečiamųjų ligų prevenciją, rankų higienos svarbą ir praktiškai išbandė taisyklingą rankų plovimą su muilu bei vandeniu.\n\nAtlikdami papildomas užduotėles, mažiausieji krašto gyventojai prisiminė, kodėl yra pavojingi virusai ir bakterijos bei kaip taisyklingai laikytis kosėjimo ir čiaudėjimo etiketo. Ši veikla padeda ugdyti sveikatai palankius įpročius ir saugoti bei savo, ir aplinkinių sveikatą.\n\nDaugiau informacijos apie šią ir kitas visuomenės sveikatos biuro veiklas galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškių gimnazija",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parašytas ramiu bendruomenišku tonu, remiantis tik pateiktu šaltiniu be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "edukacine-veikla-vievio-lopselyje-darz-2026-12-15-92961e",
+      "pavadinimas": "Edukacinė veikla Vievio lopšelyje-darželyje „Eglutė“",
+      "data": "2026-12-15",
+      "tekstas": "Vievio lopšelyje-darželyje „Eglutė“ vyko edukacinė veikla „Pavojai tykantys žiemą“. Jos metu vaikams buvo pasakojama apie saugų elgesį šaltuoju metų lauku.\n\nŠi veikla padeda mažiausiems mūsų krašto gyventojams sužinoti apie saugumą lauke, kad žiemos pramogos būtų tik džiaugsmingos.\n\nDaugiau informacijos apie įstaigos veiklą ir renginius galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio lopšelis-darželis „Eglutė“",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/pavojai-tykantys-ziema/",
+      "ivertinimas": 4,
+      "kodel": "Aprašomas bendruomenei svarbus edukacinis renginys vaikams be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "viktorina-protu-musis-aids-geriau-zino-2026-12-11-84d152",
+      "pavadinimas": "Viktorina-protų mūšis „AIDS – geriau žinoti“ Ąžuolyno progimnazijoje",
+      "data": "2026-12-11",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras organizavo protų mūšį „AIDS – geriau žinoti“, kuris vyko Ąžuolyno progimnazijoje. Renginio metu moksleiviai galėjo pasitikrinti bei pagilinti savo žinias apie šią ligą, jos prevenciją ir svarbą žinoti.\n\nTokie renginiai padeda jaunimui geriau suprasti sveikos gyvensenos ir atsakingo požiūrio į sveikatą svarbą. Moksleiviai turėjo progą ne tik sužinoti naujų dalykų, bet ir aktyviai diskutuoti komandose.\n\nDaugiau informacijos apie praėjusį renginį ir būsimas visuomenės sveikatos biuro veiklą galima rasti oficialioje Elektrėnų visuomenės sveikatos biuro svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/viktorina-protu-musis-aids-geriau-zinoti/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena paremta tik pateiktu šaltiniu be jokių išgalvotų faktų.",
       "auto": true
     }
   ],
