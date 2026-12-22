@@ -1,0 +1,41 @@
+{
+  "sukurta": "2026-12-23",
+  "naujienos": [
+    {
+      "id": "elektrenu-komunalinis-ukis-siuncia-sve-2026-12-23-8c2176",
+      "pavadinimas": "Elektrėnų komunalinis ūkis siunčia šventinius sveikinimus gyventojams",
+      "data": "2026-12-23",
+      "tekstas": "Artėjant gražiausioms metų šventėms, UAB „Elektrėnų komunalinis ūkis“ kolektyvas skiria nuoširdžius sveikinimus visiems rajono gyventojams, klientams bei partneriams.\n\nŠis sveikinimas primena apie bendrystę ir artėjančių švenčių ramybę bei linki šilumos kiekvienam namui ir sėkmės ateinančiais metais.\n\nDaugiau informacijos ir bendrovės žinių gali ieškoti oficialioje UAB „Elektrėnų komunalinis ūkis“ interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/jaukiu-sv.-kaledu-ir-laimingu-naujuju-metu:332",
+      "ivertinimas": 4,
+      "kodel": "Tekstas yra tik šventinis sveikinimas be jokių konkrečių faktų ar pasikeitimų.",
+      "auto": true
+    },
+    {
+      "id": "semeliskiu-vaiku-darzelio-gandriukas-u-2026-12-22-2f48dc",
+      "pavadinimas": "Semeliškių vaikų darželio „Gandriukas“ ugdytiniams vyko sveikos mitybos valandėlė",
+      "data": "2026-12-22",
+      "tekstas": "Semeliškių vaikų darželio „Gandriukas“ vaikai susitiko su visuomenės sveikatos specialiste Aurelija Kuzmičiene. Užsiėmimo metu mažieji susipažino su sveikais maisto produktais ir sužinojo, kokią naudą jie teikia augančiam organizmui. Vaikai aptarė vaisių, daržovių, grūdinių bei pieno produktų svarbą, taip pat aiškinosi vandens gėrimo ir sveikų užkandžių pasirinkimo reikšmę.\n\nPraktinės dalies metu darželio auklėtiniai dėliojo sveikos mitybos piramidę. Jie mokėsi atpažinti skirtingas maisto grupes, suprasti jų paskirtį bei sužinojo, kurių produktų reikėtų vartoti saikingiau ir rečiau.\n\nDaugiau informacijos apie šį užsiėmimą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškių vaikų darželis „Gandriukas“",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-vaiku-darzelio-gandriukas-sveikos-mitybos-valandele/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena trumpai ir ramiai pristato darželyje vykusį sveikatos ugdymo užsiėmimą be jokių išgalvotų detalių.",
+      "auto": true
+    }
+  ],
+  "renginiai": [],
+  "vietos": []
+}
