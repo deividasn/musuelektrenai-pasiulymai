@@ -121,6 +121,40 @@
       "auto": true
     },
     {
+      "id": "kur-kreiptis-medicinos-pagalbos-per-sv-2026-12-22-d0f9df",
+      "pavadinimas": "Kur kreiptis medicinos pagalbos per šventes",
+      "data": "2026-12-22",
+      "tekstas": "Artėjant ilgiesiems šventiniams savaitgaliams, Valstybinės ligonių kasos specialistai primena gyventojams, kaip elgtis staiga sunegalavus ar patyrus traumą. Svarbu žinoti, kada pakanka kreiptis į šeimos gydytoją, o kada jau reikia vykti į ligoninę arba kviesti greitąją pagalbą.\n\nŠi informacija padės mūsų krašto gyventojams pasirmoje situacijoje gauti reikiamą pagalbą laiku ir išvengti nereikalingų rūpesčių ar išlaidų.\n\nDaugiau informacijos apie medicinos pagalbos prieinamumą švenčių dienomis galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8128",
+      "ivertinimas": 4,
+      "kodel": "Trumpa ir naudinga informacija gyventojams apie sveikatos priežiūrą švenčių metu be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "pamokeles-apie-ziemos-pavojus-vievio-j-2026-12-22-3d6ee5",
+      "pavadinimas": "Pamokėlės apie žiemos pavojus Vievio Jurgio Milančiaus pradinėje mokykloje",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje vyko edukacinės pamokėlės pradinukams, skirtos žiemos pavojams ir jų prevencijai. Visuomenės sveikatos specialistė su vaikais aptarė saugų elgesį ant slidžių šaligatvių, ledo bei čiuožinėjant nuo kalniukų.\n\nMokiniai sužinojo, kaip apsisaugoti nuo nušalimų ir traumų, kaip tinkamai rengtis šaltuoju metu laiku. Vaikai taip pat mokėsi, kaip elgtis susižeidus ir kada kreiptis skubios pagalbos numeriu 112.\n\nDaugiau informacijos apie Visuomenės sveikatos biuro veiklą ir organizuojamas pamokėles galima rasti biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena trumpai ir ramiai informuoja apie bendruomenei naudingas sveikatos pamokėles mokykloje.",
+      "auto": true
+    },
+    {
       "id": "pokyciai-elektrenu-autobusu-parko-tvar-2026-12-17-d3d91a",
       "pavadinimas": "Pokyčiai Elektrėnų autobusų parko tvarkaraščiuose šventiniu laikotarpiu",
       "data": "2026-12-17",
