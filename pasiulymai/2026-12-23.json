@@ -87,6 +87,40 @@
       "auto": true
     },
     {
+      "id": "vievio-pradineje-mokykloje-vyko-pamoke-2026-12-22-eb8de4",
+      "pavadinimas": "Vievio pradinėje mokykloje vyko pamokėlės apie žiemos pavojus",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje pradinių klasių mokiniams vyko edukacinės pamokėlės apie žiemos pavojus, galimas traumas bei jų prevenciją. Vaikai aptarė saugų elgesį ant slidžių šaligatvių, užšalusių vandens telkinių ir čiuožinėjant nuo kalniukų, taip pat kalbėjosi apie tinkamą aprangą bei pagalbą susižeidus.\n\nŠios pamokėlės padeda Elektrėnų krašto moksleiviams geriau pasiruošti šaltajam sezonui, atpažinti rizikas lauke ir sužinoti, kaip elgtis nelaimės atveju, skambinant skubiosios pagalbos numeriu.\n\nDaugiau informacijos apie Visuomenės sveikatos biuro veiklą ir organizuojamas pamokėles galima rasti biuro interneto svetainėje www.elektrenuvsb.lt.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena parengta remiantis tik pateiktu šaltiniu, išlaikant bendruomeninį toną ir nepridedant jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "semeliskiu-vaiku-darzelio-gandriukas-a-2026-12-22-85ead1",
+      "pavadinimas": "Semeliškių vaikų darželio „Gandriukas“ auklėtiniai dalyvavo sveikos mitybos valandėlėje",
+      "data": "2026-12-22",
+      "tekstas": "Semeliškių vaikų darželio „Gandriukas“ vaikai susitiko su visuomenės sveikatos specialiste Aurelija Kuzmičiene. Užsiėmimo metu mažieji aiškinosi, kokią naudą organizmui teikia vaisiai, daržovės, grūdiniai ir pieno produktai, taip pat kalbėta apie vandens gėrimą bei sveikesnius užkandžius.\n\nPraktinės dalies metu darželio auklėtiniai dėliojo sveikos mitybos piramidę. Vaikai mokėsi atpažinti skirtingas maisto grupes ir sužinojo, kuriuos produktus verta rinktis kasdien, o kuriuos vartoti saikingiau.\n\nDaugiau informacijos apie šį ir kitus visuomenės sveikatos biuro renginius galima rasti interneto svetainėje www.elektrenuvsb.lt.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškių vaikų darželis „Gandriukas“",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-vaiku-darzelio-gandriukas-sveikos-mitybos-valandele/",
+      "ivertinimas": 4,
+      "kodel": "Pateiktas ramus ir bendruomeniškas pranešimas apie darželyje vykusį sveikatingumo užsiėmimą, griežtai remiantis tik šaltinio duomenimis.",
+      "auto": true
+    },
+    {
       "id": "pokyciai-elektrenu-autobusu-parko-tvar-2026-12-17-d3d91a",
       "pavadinimas": "Pokyčiai Elektrėnų autobusų parko tvarkaraščiuose šventiniu laikotarpiu",
       "data": "2026-12-17",
