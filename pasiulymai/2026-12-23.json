@@ -274,6 +274,23 @@
       "auto": true
     },
     {
+      "id": "sveikatos-nykstuku-manksta-darzelyje-z-2026-12-22-4aeddc",
+      "pavadinimas": "Sveikatos nykštukų mankšta darželyje „Žiogelis“",
+      "data": "2026-12-22",
+      "tekstas": "Elektrėnų mokykloje-darželyje „Žiogelis“ įstaigos psichologas ir visuomenės sveikatos specialistė pakvietė vaikus į šventinę sveikatos nykštukų mankštą.\n\nSusirinkę į salę vaikai kartu pajudėjo, atliko pratimus, žaidė ir prisiminė svarbiausias sveikatos stiprinimo taisykles. Veiklos pabaigoje jie gavo priminimus, kurie padės nepamiršti sveikesnių kasdienių įpročių.\n\nDaugiau informacijos apie šią veiklą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų mokykla-darželis „Žiogelis“",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/sveikatos-nykstuku-manksta-elektrenu-mokykloje-darzelyje-ziogelis/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena atitinka bendruomenės portalo stilistiką ir yra paremta tik pateiktu šaltiniu.",
+      "auto": true
+    },
+    {
       "id": "ankstyvosios-intervencijos-programa-la-2026-12-21-3ba360",
       "pavadinimas": "Ankstyvosios intervencijos programa „Laisvas“ Elektrėnuose",
       "data": "2026-12-21",
@@ -288,6 +305,23 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/ankstyvosios-intervencijos-programa-laisvas/",
       "ivertinimas": 4,
       "kodel": "Pateikta informacija apie visuomenės sveikatos biuro veiklą be išgalvotų duomenų.",
+      "auto": true
+    },
+    {
+      "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-21-db3a19",
+      "pavadinimas": "Elektrėnų visuomenės sveikatos biuras kviečia į programą „Laisvas“",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras organizuoja ankstyvosios intervencijos programą „Laisvas“. Ji skirta jaunuoliams, kurie eksperimentuoja su psychoaktyviomis medžiagomis arba jomis piktnaudžiauja, tačiau dar nėra priklausomi.\n\nŠi programa reiškia galimybę jaunuoliams gauti specialistų konsultacijas, pasikalbėti rūpimomis temomis bei gauti palaikymą saugioje aplinkoje be išankstinio teismo.\n\nDaugiau informacijos apie programos eigą ir registraciją gyventojai gali rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/ankstyvosios-intervencijos-programa-laisvas/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie visuomenės sveikatos biuro programą be išgalvotų faktų ar skaičių.",
       "auto": true
     },
     {
@@ -356,6 +390,23 @@
       "nuoroda": "https://www.eku.lt/naujienos/536/informacija-del-atlieku-surinkimo:330",
       "ivertinimas": 4,
       "kodel": "Pateikta svarbi praktinė informacija gyventojams apie atliekų surinkimo grafiką.",
+      "auto": true
+    },
+    {
+      "id": "semeliskiu-gimnazijoje-vyko-sveikatos-2026-12-15-1639ad",
+      "pavadinimas": "Semeliškių gimnazijoje vyko sveikatos edukacija priešmokyklinukams",
+      "data": "2026-12-15",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras praneša, kad Semeliškių gimnazijos priešmokyklinio ugdymo grupėje surengta specialioji edukacinė pamokėlė. Jos metu mažiausieji ugdytiniai susipažino su sveikatos priežiūros specialistų paruoštomis temomis.\n\nTokie užsiėmimai padeda vaikams nuo mažens ugdyti naudingus kasdienius įpročius, susijusius su sveikatos priežiūra ir asmens higiena. Elektrėnų krašto tėvams tai yra proga pasidomėti, kokiomis sveikatos ugdymo veiklomis praturtinama jų vaikų diena darželyje ar mokykloje.\n\nDaugiau informacijos apie praėjusią pamokėlę ir kitas Visuomenės sveikatos biuro veiklas galima rasti biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškių gimnazija",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parašytas ramiu tonu, remiantis tik pateikta šaltinio nuoroda be išgalvotų faktų.",
       "auto": true
     },
     {
