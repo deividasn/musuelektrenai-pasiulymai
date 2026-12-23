@@ -19,6 +19,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-komunalinis-ukis-sveikina-gy-2026-12-23-3cb112",
+      "pavadinimas": "Elektrėnų komunalinis ūkis sveikina gyventojus su šventėmis",
+      "data": "2026-12-23",
+      "tekstas": "Artėjant šv. Kalėdoms, UAB „Elektrėnų komunalinis ūkis“ kolektyvas siunčia nuoširdų sveikinimą visiems krašto gyventojams, klientams bei partneriams.\n\nKomunalininkai linki visiems jaukumo, šilumos namuose ir sėkmingų ateinančių metų.\n\nDaugiau informacijos apie bendrovės veiklą ir pranešimus galima rasti oficialioje „Elektrėnų komunalinio ūkio“ interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/jaukiu-sv.-kaledu-ir-laimingu-naujuju-metu:332",
+      "ivertinimas": 4,
+      "kodel": "Šaltinyje pateiktas tik šventinis sveikinimas be jokių konkrečių naujienų ar pasikeitimų gyventojams.",
+      "auto": true
+    },
+    {
       "id": "semeliskiu-vaiku-darzelio-gandriukas-u-2026-12-22-2f48dc",
       "pavadinimas": "Semeliškių vaikų darželio „Gandriukas“ ugdytiniams vyko sveikos mitybos valandėlė",
       "data": "2026-12-22",
@@ -34,6 +51,23 @@
       "ivertinimas": 4,
       "kodel": "Naujiena trumpai ir ramiai pristato darželyje vykusį sveikatos ugdymo užsiėmimą be jokių išgalvotų detalių.",
       "auto": true
+    },
+    {
+      "id": "okt-vilniaus-miesto-teatras-sventoji-r-2026-12-18-1a7f97",
+      "pavadinimas": "OKT / Vilniaus miesto teatras: Šventoji (Rež. Eglė Jackaitė ir Oskaras Koršunovas) | Elektrėnai",
+      "data": "2026-12-18",
+      "tekstas": "77.lt praneša: „OKT / Vilniaus miesto teatras: Šventoji (Rež. Eglė Jackaitė ir Oskaras Koršunovas) | Elektrėnai“.\n\nOKT / Vilniaus miesto teatras: Šventoji (Rež. Eglė Jackaitė ir Oskaras Koršunovas) | Elektrėnai  77.lt\n\nVisą straipsnį skaityk originaliame šaltinyje (77.lt).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2RaSFJUaktqWjVXdkVVUmFvT0NzekZFbzNUVy1XcFBYWXlWanNNano1N1cxbVZFenY3MlBwbGNUTmxfSE1qRU5pdEtOemVhWGRoeXdOdTlBV3dNai12SUYwOWtxVUlIUnF1dXo0YThyX09SOFRwblR0ZlZpajRCeGFaZXBPeTNnUmxMWk9rTTNGX3BXd3lYUnlkdkFwWF9FazZPS293?oc=5",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (77.lt) – trumpa nuoroda į originalą.",
+      "auto": false
     }
   ],
   "renginiai": [],
