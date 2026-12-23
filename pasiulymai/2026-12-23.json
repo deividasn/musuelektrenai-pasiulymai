@@ -87,6 +87,57 @@
       "auto": true
     },
     {
+      "id": "viesinamas-melioruotos-zemes-specialiu-2026-12-23-7a541f",
+      "pavadinimas": "Viešinamas melioruotos žemės specialiųjų žemės naudojimo sąlygų žemėlapio projektas",
+      "data": "2026-12-23",
+      "tekstas": "2026-12-23\n\nŽemės ūkio duomenų centras (ŽŪDC), kaip Žemės išteklių stebėsenos informacinės sistemos (ŽISIS) tvarkytojas, parengė melioruotos žemės specialiųjų žemės naudojimo sąlygų (SŽNS) žemėlapio projektą. Jis apima 52 savivaldybių teritorijas.\n\nNuo 2026 m. gruodžio 23 d. iki 2027 m. sausio 25 d. (imtinai) kviečiame žemės savininkus, valdytojus, naudotojus ir kitus suinteresuotus asmenis patikrinti žemėlapio projekte pateiktus duomenis ir pranešti apie pastebėtus netikslumus.\n\nKą galite patikrinti žemėlapyje?\n\nŽemėlapyje galite pasitikrinti, ar visas Jūsų žemės sklypas arba jo dalis patenka į teritoriją, kurioje, patvirtinus žemėlapį, būtų taikomos specialiosios žemės naudojimo sąlygos. Projekte pažymėtos melioruotos žemės SŽNS teritorijos, melioracijos grioviai, polderių pylimai, bendrojo naudojimo drenažo rinktuvai ir su šiais statiniais susijusios SŽNS teritorijos.\n\nŽemėlapio projektas\n\nŽemės sklypų ribos pateikiamos kaip papildoma informacija. Šio viešinimo metu sklypų kadastro ribos nekeičiamos.\n\nKodėl svarbu patikrinti duomenis?\n\nŠi informacija svarbi planuojant statybos, kasimo, melioracijos sistemų priežiūros ar kitus darbus, taip pat priimant sprendimus dėl…\n\nŠaltinis: Elektrėnų savivaldybė.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Pylimų biblioteka",
+      "taskas": [
+        54.7289,
+        24.7568
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8131",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų savivaldybė.",
+      "auto": true
+    },
+    {
+      "id": "mero-sveikinimas-sv-kaledu-ir-naujuju-2026-12-23-a921d0",
+      "pavadinimas": "Mero sveikinimas šv. Kalėdų ir Naujųjų metų proga",
+      "data": "2026-12-23",
+      "tekstas": "Elektrėnų savivaldybės meras paskelbė sveikinimą artėjančių šv. Kalėdų ir Naujųjų metų proga.\n\nGyventojai kviečiami susipažinti su šiuo sveikinimu bei pasitikti šventes bendruomeniškai.\n\nDaugiau informacijos ir visą sveikinimo tekstą galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8130",
+      "ivertinimas": 4,
+      "kodel": "Pateiktas tik trumpos žinutės šaltinis apie mero sveikinimą, be jokios papildomos informacijos ar faktų.",
+      "auto": true
+    },
+    {
+      "id": "del-silumos-ir-karsto-vandens-kainu-ta-2026-12-23-898983",
+      "pavadinimas": "Dėl šilumos ir karšto vandens kainų taikymo sausio mėnesį",
+      "data": "2026-12-23",
+      "tekstas": "UAB „Elektrėnų komunalinis ūkis“ paskelbė informaciją apie šilumos ir karšto vandens kainų taikymą sausio mėnesį. Šie dydžiai apskaičiuoti įvertinus gruodžio mėnesį iš nepriklausomų šilumos gamintojų perkamos šilumos bei dujų kainas.\n\nGyventojams tai reiškia naujų šilumos ir karšto vandens tarifų taikymą už pastarąjį laikotarpį. Sąskaitose šie pokyčiai atsispandės pagal pateiktas pastovias bei kintamąsias dedamąsias.\n\nIšsamesnę informaciją apie konkrečias kainų dedamąsias ir skaičiavimus gali rasti bendrovės interneto svetainėje eku.lt.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/del-silumos-ir-karsto-vandens-kainu-taikymo-2027-m.-sausio-men.:333",
+      "ivertinimas": 4,
+      "kodel": "Pateikta sausio mėnesio šilumos ir karšto vandens kainų informacija be išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "semeliskiu-vaiku-darzelio-gandriukas-u-2026-12-22-2f48dc",
       "pavadinimas": "Semeliškių vaikų darželio „Gandriukas“ ugdytiniams vyko sveikos mitybos valandėlė",
       "data": "2026-12-22",
@@ -206,6 +257,23 @@
       "auto": true
     },
     {
+      "id": "semeliskiu-vaiku-darzelio-gandriukas-u-2026-12-22-ab7a08",
+      "pavadinimas": "Semeliškių vaikų darželio „Gandriukas“ ugdytiniai dalyvavo sveikos mitybos valandėlėje",
+      "data": "2026-12-22",
+      "tekstas": "Semeliškių vaikų darželio „Gandriukas“ vaikai susitiko su visuomenės sveikatos specialiste. Užsiėmimo metu mažieji susipažino su sveikais maisto produktais ir sužinojo, kokią naudą jie teikia augančiam organizmui.\n\nVaikai sužinojo, kodėl svarbu valgyti įvairų maistą, gerti pakankamai vandens bei rinktis sveikesnius užkandžius. Praktinės veiklos metu jie dėliojo sveikos mitybos piramidę ir mokėsi atpažinti skirtingas maisto grupes.\n\nDaugiau informacijos apie šį užsiėmimą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškės",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-vaiku-darzelio-gandriukas-sveikos-mitybos-valandele/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parengtas remiantis tik pateiktu šaltiniu, išlaikant ramų bendruomenišką toną ir nenaudojant išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "ankstyvosios-intervencijos-programa-la-2026-12-21-3ba360",
       "pavadinimas": "Ankstyvosios intervencijos programa „Laisvas“ Elektrėnuose",
       "data": "2026-12-21",
@@ -320,6 +388,23 @@
         24.663
       ],
       "nuoroda": "https://www.kronika.lt/ignitis-gamyba-tesia-parama-vietos-bendruomenems-finansavimas-skirtas-dar-dviem-projektams/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "elektrenu-gimnastes-sekmingai-pasirode-2026-12-23-34e341",
+      "pavadinimas": "Elektrėnų gimnastės sėkmingai pasirodė tarptautiniame turnyre Serbijoje",
+      "data": "2026-12-23",
+      "tekstas": "Elektrėnų kronika praneša: „Elektrėnų gimnastės sėkmingai pasirodė tarptautiniame turnyre Serbijoje“.\n\nGruodžio 3–6 dienomis Serbijos mieste Novajame Sade vyko tarptautinis memorialinis sportinės gimnastikos turnyras „Laza Krstić i Marica Dželatović“, kuriame varžėsi sportininkai iš 14 šalių. Elektrėnų savivaldybės sporto centrui atstovavo dvi sportininkės –…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/elektrenu-gimnastes-sekmingai-pasirode-tarptautiniame-turnyre-serbijoje/",
       "ivertinimas": 3,
       "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
       "auto": false
