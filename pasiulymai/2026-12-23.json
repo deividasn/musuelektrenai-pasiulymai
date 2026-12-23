@@ -2,6 +2,23 @@
   "sukurta": "2026-12-23",
   "naujienos": [
     {
+      "id": "kaip-energiniai-gerimai-veikia-jaunimo-2026-12-21-e0eed6",
+      "pavadinimas": "Kaip energiniai gėrimai veikia jaunimo sveikatą",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras primena apie energinių gėrimų poveikį organizmui. Šiuose gaiviuosiuose gėrimuose yra kofeino, taurino, cukraus, guaranos ir vitaminų, kurie laikinai didina budrumą, bet nesuteikia tikrosios energijos.\n\nJaunimui šie gėrimai ypač pavojingi, nes besivystantis organizmas jautriau reaguoja į kofeiną. Reguliarus vartojimas gali sutrikdyti miegą, pabloginti emocinę savijautą, padidinti širdies ritmą bei sukelti pripratimą.\n\nDaugiau informacijos apie energinių gėrimų sudėtį ir poveikį sveikatai galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": true,
+      "galioja": "2026-12-25",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/energiniai-gerimai-ir-ju-poveikis-jaunimo-sveikatai/",
+      "ivertinimas": 5,
+      "kodel": "Tekstas parengtas remiantis tik pateiktu visuomenės sveikatos biuro pranešimu, laikantis bendruomeniško tono ir nurodytų ilgio bei turinio ribojimų.",
+      "auto": true
+    },
+    {
       "id": "elektrenu-komunalinis-ukis-siuncia-sve-2026-12-23-8c2176",
       "pavadinimas": "Elektrėnų komunalinis ūkis siunčia šventinius sveikinimus gyventojams",
       "data": "2026-12-23",
@@ -50,6 +67,57 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-vaiku-darzelio-gandriukas-sveikos-mitybos-valandele/",
       "ivertinimas": 4,
       "kodel": "Naujiena trumpai ir ramiai pristato darželyje vykusį sveikatos ugdymo užsiėmimą be jokių išgalvotų detalių.",
+      "auto": true
+    },
+    {
+      "id": "vievio-pradinukams-vyko-pamokeles-apie-2026-12-22-8c2d58",
+      "pavadinimas": "Vievio pradinukams vyko pamokėlės apie žiemos pavojus ir saugumą",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje pradinių klasių mokiniams vyko edukacinės pamokėlės apie žiemos pavojus, galimas traumas bei jų prevenciją. Užsiėmimus vedė visuomenės sveikatos specialistė Dovilė Kieravičienė.\n\nMokiniai aptarė, kaip saugiai elgtis ant slidžių šaligatvių, ledo ar čiuožinėjant nuo kalniukų, taip pat kalbėjosi apie nušalimus bei griuvimus. Vaikai sužinojo, kaip tinkamai rengtis, ką daryti susižeidus ir kaip svarbu nelaimės atveju kreiptis į suaugusiuosius ar skambinti numeriu 112.\n\nDaugiau informacijos apie šias ir kitas Visuomenės sveikatos biuro organizuojamas veiklas galima rasti įstaigos interneto svetainėje elektrenuvsb.lt.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija iš oficialaus šaltinio apie Vievio pradinukams surengtas pamokėles be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "pokyciai-elektrenu-autobusu-parko-tvar-2026-12-17-d3d91a",
+      "pavadinimas": "Pokyčiai Elektrėnų autobusų parko tvarkaraščiuose šventiniu laikotarpiu",
+      "data": "2026-12-17",
+      "tekstas": "Elektrėnų autobusų parkas praneša, kaip šventinėmis dienomis bus organizuojamas vietinio ir priemiestinio reguliaraus susisiekimo autobusų eismas. Keleiviai raginami atkreipti dėmesį į tvarkaraščių pasikeitimus gruodžio ir sausio mėnesiais.\n\nGruodžio 24, 25 ir sausio 1 dienomis autobusai važiuos pagal sekmadienio tvarkaraštį, o gruodžio 26 dieną – pagal šeštadienio tvarkaraštį. Šie pokyčiai padės suplanuoti keliones švenčių dienomis.\n\nDaugiau informacijos apie konkrečių maršrutų laikus galima rasti Elektrėnų autobusų parko interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/del-autobusu-kursavimo-sventiniu-laikotarpiu/",
+      "ivertinimas": 4,
+      "kodel": "Pateikiama tiksli ir naudinga informacija apie viešojo transporto darbo laiku švenčių metu be išgalvotų detalių.",
+      "auto": true
+    },
+    {
+      "id": "edukacine-pamokele-semeliskiu-gimnazij-2026-12-15-e47c66",
+      "pavadinimas": "Edukacinė pamokėlė Semeliškių gimnazijos priešmokyklinukai",
+      "data": "2026-12-15",
+      "tekstas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje vyko visuomenės sveikatos biuro organizuota edukacinė pamokėlė. Jos metu mažiausieji krašto gyventojai susipažino su sveikatos priežiūros temomis jiems pritaikytu būdu.\n\nTokie užsiėmimai padeda vaikams nuo mažens ugdyti naudingus sveikatos įpročius, kuriuos lengva pritaikyti kasdienėje veikloje namuose ir darželyje.\n\nDaugiau informacijos apie praėjusias pamokėles bei kitas biuro iniciatyvas galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškių gimnazija",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa žinutė apie ugdymo įstaigoje vykusį sveikatos biuro užsiėmimą be išgalvotų detalių.",
       "auto": true
     },
     {
