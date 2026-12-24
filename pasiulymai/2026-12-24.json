@@ -34,6 +34,57 @@
       "ivertinimas": 4,
       "kodel": "Pateiktas tik šventinis sveikinimas be specifinių naujienų ar renginių.",
       "auto": true
+    },
+    {
+      "id": "kur-kreiptis-staiga-sunegalavus-kada-p-2026-12-22-0964b3",
+      "pavadinimas": "Kur kreiptis staiga sunegalavus, kada pakanka šeimos gydytojo pagalbos, o kada būtina vykti į ligoninę ar kviesti grei",
+      "data": "2026-12-22",
+      "tekstas": "2026-12-22\n\nŠiemet Kalėdos ir Naujieji metai dovanos net du ilguosius savaitgalius, tačiau ligos ir traumos šventinių dienų nepaiso. Kur kreiptis staiga sunegalavus, kada pakanka šeimos gydytojo pagalbos, o kada būtina vykti į ligoninę ar kviesti greitąją? Valstybinės ligonių kasos (VLK) specialistai primena, ką svarbu žinoti, kad prireikus medicinos pagalba būtų suteikta laiku ir netektų patirti nereikalingų išlaidų.\n\nDaugiau informacijos – pranešime.\n\nŠaltinis: Elektrėnų savivaldybė.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8128",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų savivaldybė.",
+      "auto": true
+    },
+    {
+      "id": "pamokeles-vievio-pradineje-mokykloje-a-2026-12-22-43edc8",
+      "pavadinimas": "Pamokėlės Vievio pradinėje mokykloje – apie saugias žiemos pramogas",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje vyko edukacinės pamokėlės pradinukams. Visuomenės sveikatos specialistė mokiniams priminė apie žiemos pavojus, galimas traumas bei nelaimingų atsitikimų prevenciją šaltuoju metu laiku.\n\nSusitikimo metu vaikai aptarė saugaus elgesio taisykles ant slidžių šaligatvių, ledo bei čiuožinėjant nuo kalniukų. Mokiniai sužinojo, kaip svarbu tinkamai rengtis, kaip atpažinti nušalimus ir kaip elgtis susižeidus arba pastebėjus nelaimę, todėl šios žinios padeda saugiau džiaugtis žiemos pramogomis.\n\nDaugiau informacijos apie sveikatą ir vykdomas veiklas galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Informacija pateikta tiksliai remiantis šaltiniu, be išgalvotų faktų ir atitinka portalo toną.",
+      "auto": true
+    },
+    {
+      "id": "pateikta-patikslinta-vievio-seniunijoj-2026-12-16-59cd44",
+      "pavadinimas": "Pateikta patikslinta Vievio seniūnijoje esančio sąvartyno TIPK leidimo paraiška",
+      "data": "2026-12-16",
+      "tekstas": "Elektrėnų savivaldybėje gauta UAB „VAATC“ Vilniaus regioninio nepavojingų atliekų sąvartyno, esančio Vidugirio kaimo teritorijoje, patikslinta paraiška, kuria siekiama pakeisti taršos integruotos prevencijos ir kontrolės (TIPK) leidimą.\n\nGyventojai, norintys susipažinti su teikiamais dokumentais ar pateikti savo pastabas bei pasiūlymus, tai gali padaryti kreipdamiesi į Aplinkos apsaugos agentūrą.\n\nDaugiau informacijos ir visą paraiškos tekstą galima rasti Aplinkos apsaugos agentūros interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vidugirio k., Vievio sen., Elektrėnų sav.",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8126",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie savivaldybės teritorijoje esančio sąvartyno TIPK leidimo keitimą ir galimybę teikti pastabas.",
+      "auto": true
     }
   ],
   "renginiai": [],
