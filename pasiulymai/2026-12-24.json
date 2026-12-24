@@ -36,6 +36,23 @@
       "auto": true
     },
     {
+      "id": "del-silumos-ir-karsto-vandens-kainu-ta-2026-12-23-7d419a",
+      "pavadinimas": "Dėl šilumos ir karšto vandens kainų taikymo 2027 metų sausį",
+      "data": "2026-12-23",
+      "tekstas": "UAB „Elektrėnų komunalinis ūkis“ paskelbė informaciją apie šilumos ir karšto vandens kainų taikymą ateinančių metų sausio mėnesį. Šie dydžiai apskaičiuoti įvertinus gruodžio mėnesį iš nepriklausomų šilumos gamintojų perkamos šilumos bei svertinę dujų kainą.\n\nGyventojams tai reiškia, kad sausį už šilumą ir karštą vandenį bus atsiskaityta pagal naujai paskelbtas dedamąsias. Kiekvieno namo sąskaita priklausys ir nuo faktiškai suvartoto šilumos kiekio.\n\nTikslias kainų dedamąsias bei papildomą informaciją gali rasti bendrovės „Elektrėnų komunalinis ūkis“ interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/del-silumos-ir-karsto-vandens-kainu-taikymo-2027-m.-sausio-men.:333",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija tiksliai atitinka šaltinio duomenis be išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "kur-kreiptis-staiga-sunegalavus-kada-p-2026-12-22-0964b3",
       "pavadinimas": "Kur kreiptis staiga sunegalavus, kada pakanka šeimos gydytojo pagalbos, o kada būtina vykti į ligoninę ar kviesti grei",
       "data": "2026-12-22",
