@@ -53,6 +53,23 @@
       "auto": true
     },
     {
+      "id": "viesinamas-melioruotos-zemes-zemelapio-2026-12-23-2d4c4b",
+      "pavadinimas": "Viešinamas melioruotos žemės žemėlapio projektas",
+      "data": "2026-12-23",
+      "tekstas": "Žemės ūkio duomenų centras parengė melioruotos žemės specialiųjų žemės naudojimo sąlygų žemėlapio projektą. Jis apima ir Elektrėnų savivaldybės teritoriją. Gyventojai kviečiami patikrinti pateiktus duomenis iki sausio 25 dienos.\n\nŠis žemėlapis svarbus planuojant statybas, kasimo ar melioracijos darbus. Jame galima pamatyti, ar sklypas patenka į melioruotą teritoriją, kur taikomos specialios sąlygos. Patvirtinus žemėlapį, šie duomenys bus įtraukti į Nekilnojamojo turto registrą.\n\nJei pastebėsi netikslumų ar pasenusių duomenų, gali pateikti pranešimą. Reikia užpildyti formą ir ją atsiųsti nurodytais elektroninio pašto adresais. Daugiau informacijos rasi Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8131",
+      "ivertinimas": 4,
+      "kodel": "Pateiktas trumpas ir aiškus pranešimas apie vietos gyventojams svarbų melioracijos žemėlapio viešinimą.",
+      "auto": true
+    },
+    {
       "id": "kur-kreiptis-staiga-sunegalavus-kada-p-2026-12-22-0964b3",
       "pavadinimas": "Kur kreiptis staiga sunegalavus, kada pakanka šeimos gydytojo pagalbos, o kada būtina vykti į ligoninę ar kviesti grei",
       "data": "2026-12-22",
@@ -101,6 +118,23 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/sveikatos-nykstuku-manksta-elektrenu-mokykloje-darzelyje-ziogelis/",
       "ivertinimas": 4,
       "kodel": "Pateikta informacija tiksliai atitinka šaltinį ir bendruomeninio portalo toną.",
+      "auto": true
+    },
+    {
+      "id": "kaip-gauti-mediku-pagalba-sventinemis-2026-12-22-f5402c",
+      "pavadinimas": "Kaip gauti medikų pagalbą šventinėmis dienomis",
+      "data": "2026-12-22",
+      "tekstas": "Artėjant ilgaisiais šventiniais savaitgaliams, Valstybinės ligonių kasos specialistai primena gyventojams, kur kreiptis staiga sunegalavus. Svarbu žinoti, kada pakanka šeimos gydytojo konsultacijos, o kada jau reikia vykti į ligoninę arba kviesti greitąją pagalbą.\n\nŠi informacija padės Elektrėnų krašto gyventojams tikslingai kreiptis medikų pagalbos ir prireikus gauti ją laiku.\n\nIšsamesnę informaciją ir patarimus gyventojai gali rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8128",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parengtas pagal pateiktą šaltinį be jokių išgalvotų faktų.",
       "auto": true
     },
     {
