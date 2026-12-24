@@ -70,6 +70,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-krasto-gyventojai-kvieciami-2026-12-23-7b35f3",
+      "pavadinimas": "Elektrėnų krašto gyventojai kviečiami tikrinti melioruotos žemės žemėlapio projektą",
+      "data": "2026-12-23",
+      "tekstas": "Žemės ūkio duomenų centras parengė melioruotos žemės specialiųjų žemės naudojimo sąlygų žemėlapio projektą. Jame galima peržiūrėti melioracijos griovius, pylimus bei drenažo rinktuvus. Gyventojai raginami patikrinti duomenis iki sausio mėnesio pabaigos.\n\nŠi informacija aktualėja planuojant statybas, kasimo darbus ar tvarkant nekilnojamąjį turtą. Jei pastebėsi netikslumų ar pasenusių duomenų, gali pateikti pranešimą užpildydamas specialią formą.\n\nDaugiau informacijos ir dokumentų formas rasi Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.7289,
+        24.7568
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8131",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parengtas tiksliai pagal šaltinį, laikantis bendruomeniško tono ir nurodytų apribojimų.",
+      "auto": true
+    },
+    {
       "id": "kur-kreiptis-staiga-sunegalavus-kada-p-2026-12-22-0964b3",
       "pavadinimas": "Kur kreiptis staiga sunegalavus, kada pakanka šeimos gydytojo pagalbos, o kada būtina vykti į ligoninę ar kviesti grei",
       "data": "2026-12-22",
@@ -170,6 +187,23 @@
       "ivertinimas": 4,
       "kodel": "Naujiena paremta tik pateiktu šaltiniu be išgalvotų detalių.",
       "auto": true
+    },
+    {
+      "id": "vyskupas-algirdas-jurevicius-kuo-daugi-2026-12-24-3585a9",
+      "pavadinimas": "Vyskupas Algirdas Jurevičius: kuo daugiau esame žlugdomi, tuo didesnė Dievo pagalba",
+      "data": "2026-12-24",
+      "tekstas": "Elektrėnų kronika praneša: „Vyskupas Algirdas Jurevičius: kuo daugiau esame žlugdomi, tuo didesnė Dievo pagalba“.\n\nDominyko Lizdenio nuotr.   Vievis pagrįstai didžiuojasi čia užaugusiais Lietuvą garsinančiais žmonėmis. Vienas iš jų – dabartinis Telšių vyskupas, J.E. Algirdas Jurevičius. Lenkiškai kalbančiame krašte užaugęs Algirdas, tarnaudamas Telšiuose, išmoko…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio meno mokykla",
+      "taskas": [
+        54.7739,
+        24.8142
+      ],
+      "nuoroda": "https://www.kronika.lt/vyskupas-algirdas-jurevicius-kuo-daugiau-esame-zlugdomi-tuo-didesne-dievo-pagalba/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
     }
   ],
   "renginiai": [],
