@@ -87,6 +87,23 @@
       "auto": true
     },
     {
+      "id": "jaukiu-sv-kaledu-ir-laimingu-naujuju-m-2026-12-23-b8eb9d",
+      "pavadinimas": "Jaukių šv. Kalėdų ir laimingų Naujųjų metų! Artėjant gražiausioms metų šventėms,",
+      "data": "2026-12-23",
+      "tekstas": "Jaukių šv. Kalėdų ir laimingų Naujųjų metų!\n\nPradžia\n\nNaujienos\n\nJaukių šv. Kalėdų ir laimingų Naujųjų metų!\n\n2026-12-23\n\nArtėjant gražiausioms metų šventėms, UAB „Elektrėnų komunalinis ūkis“ kolektyvas nuoširdžiai sveikina visus gyventojus, klientus ir partnerius.\n\nLinkime jaukių švenčių, šilumos Jūsų namams ir sėkmingų ateinančių metų!\n\nDalintis\n\nSpausdinti\n\nGrįžti atgal",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "UAB „Elektrėnų komunalinis ūkis“",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/jaukiu-sv.-kaledu-ir-laimingu-naujuju-metu:332",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
       "id": "kur-kreiptis-staiga-sunegalavus-kada-p-2026-12-22-0964b3",
       "pavadinimas": "Kur kreiptis staiga sunegalavus, kada pakanka šeimos gydytojo pagalbos, o kada būtina vykti į ligoninę ar kviesti grei",
       "data": "2026-12-22",
@@ -203,6 +220,23 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/atviru-duru-diena-jaunimui-elektrenu-savivaldybes-visuomenes-sveikatos-biure/",
       "ivertinimas": 4,
       "kodel": "Naujiena paremta tik pateiktu šaltiniu be išgalvotų detalių.",
+      "auto": true
+    },
+    {
+      "id": "patikslinta-paraiska-uab-vaatc-savarty-2026-12-16-edcf63",
+      "pavadinimas": "Patikslinta paraiška UAB „VAATC“ sąvartyno TIPK leidimui pakeisti",
+      "data": "2026-12-16",
+      "tekstas": "Elektrėnų savivaldybėje, Vidugirio kaimo teritorijoje, eksploatuojamo Vilniaus regioninio nepavojingų atliekų sąvartyno operatorius pateikė patikslintą paraišką taršos integruotos prevencijos ir kontrolės (TIPK) leidimui pakeisti.\n\nŠis pokytis susijęs su sąvartyno veiklos dokumentacija, o gyventojai gali susipažinti su pateiktais duomenimis ir teikti savo pasiūlymus bei pastabas atsakingoms institucijoms.\n\nDaugiau informacijos ir visą paraišką galima rasti Aplinkos apsaugos agentūros interneto svetainėje. Pasiūlymus ir pastabas galima teikti Aplinkos apsaugos agentūrai iki šių metų gruodžio 31 dienos.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vidugirio k., Vievio sen., Elektrėnų sav.",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8126",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie savivaldybės teritorijoje esančio sąvartyno TIPK leidimo paraišką be jokių išgalvotų faktų.",
       "auto": true
     },
     {
