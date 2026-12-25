@@ -19,6 +19,23 @@
       "auto": true
     },
     {
+      "id": "del-silumos-ir-karsto-vandens-kainu-ta-2026-12-23-5569aa",
+      "pavadinimas": "Dėl šilumos ir karšto vandens kainų taikymo",
+      "data": "2026-12-23",
+      "tekstas": "UAB „Elektrėnų komunalinis ūkis“ paskelbė šilumos ir karšto vandens kainų dedamąsias, kurios bus taikomos ateinantį sausio mėnesį. Šie skaičiavimai atlikti įvertinus iš nepriklausomų šilumos gamintojų perkamos šilumos bei gamtinių dujų vidutines kainas.\n\nGyventojams tai reiškia aiškumą dėl būsimų sąskaitų už šildymą ir karštą vandenį. Kiekvieno namo galutinė suma priklausys ir nuo suvartotos energijos kiekio.\n\nIšsamią lentelę su visomis kainų dedamosistis bei papildoma informacija gali rasti UAB „Elektrėnų komunalinio ūkio“ interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/del-silumos-ir-karsto-vandens-kainu-taikymo-2027-m.-sausio-men.:333",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie šilumos ir karšto vandens kainas be išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "kur-kreiptis-medicinos-pagalbos-sventi-2026-12-22-d1cb4d",
       "pavadinimas": "Kur kreiptis medicinos pagalbos šventinis laikotarpis",
       "data": "2026-12-22",
@@ -33,6 +50,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8128",
       "ivertinimas": 4,
       "kodel": "Informacija naudinga gyventojams šventiniu laikotarpiu, pateikta be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-21-f2b3f1",
+      "pavadinimas": "Elektrėnų visuomenės sveikatos biuras kviečia į ankstyvosios intervencijos programą „Laisvas“",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras organizuoja ankstyvosios intervencijos programą „Laisvas“. Ji skirta jaunuoliams, kuriems reikia pagalbos ar konsultacijų sveikatos bei gyvensenos klausimais.\n\nŠi programa suteikia galimybę saugioje aplinkoje pasikalbėti su specialistais ir gauti naudingų žinių. Tai proga geriau suprasti savo pasirinkimus ir jų poveikį kasdieniam gyvenimui.\n\nDaugiau informacijos apie registraciją ir programos eigą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/ankstyvosios-intervencijos-programa-laisvas/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie visuomenės sveikatos biuro veiklą be išgalvotų faktų ar skaičių.",
       "auto": true
     },
     {
