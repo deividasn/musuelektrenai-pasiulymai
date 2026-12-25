@@ -170,6 +170,40 @@
       "ivertinimas": 4,
       "kodel": "Sukurta naujiena apie pateiktą paraišką TIPK leidimui pakeisti be jokių išgalvotų faktų.",
       "auto": true
+    },
+    {
+      "id": "edukacine-pamokele-semeliskiu-gimnazij-2026-12-15-b07abd",
+      "pavadinimas": "Edukacinė pamokėlė Semeliškių gimnazijos priešmokyklinukams",
+      "data": "2026-12-15",
+      "tekstas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje lankėsi Elektrėnų visuomenės sveikatos biuro specialistai. Jie su vaikais vedė edukacinę pamokėlę, kurios metu buvo kalbama apie sveikatą bei sveikus įpročius.\n\nTokie užsiėmimai padeda mažiausiems mūsų krašto gyventojams jau nuo mažų dienų suprasti asmens higienos ir sveikos gyvensenos svarbą kasdienėje veikloje.\n\nDaugiau informacijos apie šią pamokėlę ir kitas visuomenės sveikatos biuro veiklas galima rasti įstaigos interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškės",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa vietos bendruomenės naujiena be išgalvotų detalių.",
+      "auto": true
+    },
+    {
+      "id": "vievio-lopselyje-darzelyje-eglute-vyko-2026-12-15-169e09",
+      "pavadinimas": "Vievio lopšelyje-darželyje „Eglutė“ vyko edukacinė veikla",
+      "data": "2026-12-15",
+      "tekstas": "Vievio lopšelyje-darželyje „Eglutė“ organizuota edukacinė veikla, skirta aptarti saugumą šaltuoju metų laiku. Vaikai kartu su specialistais kalbėjosi apie tai, kokie pavojai gali tykoti žiemą lauke ir namuose.\n\nTokie užsiėmimai padeda mažiausiems mūsų krašto gyventojams geriau suprasti, kaip saugiai elgtis snieguotoje aplinkoje, ant ledo ar užsiimant žiemos pramogomis.\n\nDaugiau informacijos apie praėjusias ar būsimas visuomenės sveikatos biuro veiklas galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio lopšelis-darželis „Eglutė“",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/pavojai-tykantys-ziema/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena trumpai informuoja bendruomenę apie Vievio darželyje vykusį sveikatos specialistų užsiėmimą.",
+      "auto": true
     }
   ],
   "renginiai": [],
