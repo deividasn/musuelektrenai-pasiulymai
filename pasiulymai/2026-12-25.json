@@ -36,6 +36,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-krasto-gyventojams-kvietimas-2026-12-23-e34efc",
+      "pavadinimas": "Elektrėnų krašto gyventojams – kvietimas tikrinti melioruotos žemės žemėlapio projektą",
+      "data": "2026-12-23",
+      "tekstas": "Žemės ūkio duomenų centras parengė melioruotos žemės specialiųjų žemės naudojimo sąlygų žemėlapio projektą. Jis apima ir Elektrėnų savivaldybės teritoriją. Žemės savininkai bei naudotojai kviečiami patikrinti pateiktus duomenis.\n\nŠis žemėlapis parodo, ar tavo žemės sklypas patenka į teritoriją, kurioje taikomos melioruotų žemių sąlygos. Informacija svarbi planuojant statybas, kasimo darbus ar tvarkant nekilnojamąjį turtą. Jei pastebėsi netikslumų, gali pateikti pranešimą.\n\nDuomenis tikrinti ir pranešimus apie klaidas teikti galima iki nurodyto termino. Daugiau informacijos, žemėlapio projektą bei pranešimo formą rasi Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8131",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parengtas tiksliai pagal šaltinį, laikantis redaktoriaus tono ir taisyklių.",
+      "auto": true
+    },
+    {
       "id": "kur-kreiptis-medicinos-pagalbos-sventi-2026-12-22-d1cb4d",
       "pavadinimas": "Kur kreiptis medicinos pagalbos šventinis laikotarpis",
       "data": "2026-12-22",
@@ -50,6 +67,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8128",
       "ivertinimas": 4,
       "kodel": "Informacija naudinga gyventojams šventiniu laikotarpiu, pateikta be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "kur-kreiptis-medicinos-pagalbos-sventi-2026-12-22-8f4fd1",
+      "pavadinimas": "Kur kreiptis medicinos pagalbos šventinėmis dienomis",
+      "data": "2026-12-22",
+      "tekstas": "Artėjant ilgiesiems šventiniams savaitgaliams, Valstybinės ligonių kasos specialistai primena gyventojams, kur kreiptis staiga sunegalavus ar patyrus traumą.\n\nSvarbu žinoti, kada pakanka kreiptis į savo šeimos gydytoją, o kada jau reikia vykti į ligoninę arba skambinti skubios pagalbos numeriu.\n\nDaugiau informacijos ir patarimų gyventojai gali rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8128",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa, rami ir naudinga informacija gyventojams apie medikų pagalbą švenčių metu be išgalvotų faktų.",
       "auto": true
     },
     {
@@ -118,6 +152,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8126",
       "ivertinimas": 4,
       "kodel": "Pateikta informacija apie savivaldybės teritorijoje esančio sąvartyno TIPK leidimo keitimą ir gyventojų galimybę teikti pastabas.",
+      "auto": true
+    },
+    {
+      "id": "patikslinta-paraiska-vilniaus-regionin-2026-12-16-01b36a",
+      "pavadinimas": "Patikslinta paraiška Vilniaus regioninio nepavojingų atliekų sąvartyno TIPK leidimui",
+      "data": "2026-12-16",
+      "tekstas": "Elektrėnų savivaldybėje, Vidugirio kaimo teritorijoje veikiančiam UAB „VAATC“ sąvartynui pateikta patikslinta paraiška taršos integruotos prevencijos ir kontrolės (TIPK) leidimui pakeisti.\n\nGyventojai kviečiami susipažinti su šia paraiška ir teikti savo pasiūlymus bei pastabas iki šių metų gruodžio 31 dienos.\n\nDaugiau informacijos ir visus dokumentus rasi Aplinkos apsaugos agentūros interneto svetainėje, kur nurodyti ir oficialūs kontaktai atsiliepimams teikti.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vidugirio k., Vievio sen., Elektrėnų sav.",
+      "taskas": [
+        54.7735,
+        24.8155
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8126",
+      "ivertinimas": 4,
+      "kodel": "Sukurta naujiena apie pateiktą paraišką TIPK leidimui pakeisti be jokių išgalvotų faktų.",
       "auto": true
     }
   ],
