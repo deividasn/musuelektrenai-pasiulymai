@@ -36,6 +36,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-savivaldybe-sureagavo-i-pasa-2026-12-18-3597c7",
+      "pavadinimas": "Elektrėnų savivaldybė sureagavo į pasaulinį „Microsoft“ pažeidžiamumą",
+      "data": "2026-12-18",
+      "tekstas": "Visame pasaulyje ir Lietuvoje fiksuojami kibernetiniai incidentai, susiję su „Microsoft“ pažeidžiamumu. Ši ataka buvo nukreipta ir į Elektrėnų savivaldybės informacinę sistemą.\n\nAtlikus patikrinimą paaiškėjo, kad jokie duomenys nenutekėjo, nebuvo panaikinti ar pakeisti. Savivaldybė iškart ėmėsi papildomų saugumo priemonių.\n\nDaugiau informacijos galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8127",
+      "ivertinimas": 4,
+      "kodel": "Straipsnis informuoja bendruomenę apie saugumo incidentą savivaldybėje remiantis tik taisyklingais faktais iš šaltinio.",
+      "auto": true
+    },
+    {
       "id": "pateikta-patikslinta-paraiska-vilniaus-2026-12-16-f88414",
       "pavadinimas": "Pateikta patikslinta paraiška Vilniaus regioninio sąvartyno leidimui pakeisti",
       "data": "2026-12-16",
