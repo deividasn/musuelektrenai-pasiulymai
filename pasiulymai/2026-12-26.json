@@ -87,6 +87,40 @@
       "auto": true
     },
     {
+      "id": "kur-kreiptis-medicinines-pagalbos-sven-2026-12-22-151809",
+      "pavadinimas": "Kur kreiptis medicininės pagalbos šventinėmis dienomis",
+      "data": "2026-12-22",
+      "tekstas": "Artėjant ilgiesiems šventiniams savaitgaliams, Valstybinės ligonių kasos specialistai primena gyventojams, kaip elgtis staiga sunegalavus ar patyrus traumą. Svarbu žinoti, kada pakanka kreiptis į šeimos gydytoją, o kada jau reikia vykti į ligoninę ar kviesti greitąją pagalbą.\n\nŠi informacija padeda mūsų krašto gyventojams pasiruošti galimiems sveikatos netikėtumams ir užtikrinti, kad pagalba būtų suteikta laiku bei be nereikalingų rūpesčių.\n\nIšsamesnę informaciją ir patarimus gyventojai gali rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8128",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa, bendruomeniška informacija be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "pamokeles-vievio-jurgio-milanciaus-pra-2026-12-22-d31e1b",
+      "pavadinimas": "Pamokėlės Vievio Jurgio Milančiaus pradinėje mokykloje apie žiemos pavojus",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje pradinių klasių mokiniams vyko edukacinės pamokėlės. Jų metu visuomenės sveikatos specialistė Dovilė Kieravičienė priminė apie žiemos pavojus, galimas traumas ir nelaimingų atsitikimų prevenciją.\n\nMokiniai aptarė elgesį ant slidžių šaligatvių, ledo bei čiuožinėjant nuo kalniukų. Kalbėta apie nušalimus, tinkamą aprangą šaltuoju metu ir būdus, kaip elgtis susižeidus bei prireikus šauktis pagalbos numeriu 112.\n\nDaugiau informacijos apie šias ir kitas visuomenės sveikatos biuro veiklas galima rasti interneto svetainėje www.elektrenuvsb.lt.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parengtas tik remiantis šaltinio informacija be išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "elektrenu-savivaldybes-sistema-atlaike-2026-12-18-f9be6c",
       "pavadinimas": "Elektrėnų savivaldybės sistema atlaikė pasaulinę „Microsoft“ kibernetinę ataką",
       "data": "2026-12-18",
