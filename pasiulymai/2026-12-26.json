@@ -70,6 +70,40 @@
       "auto": true
     },
     {
+      "id": "pamokeles-vievio-pradineje-mokykloje-a-2026-12-22-604af0",
+      "pavadinimas": "Pamokėlės Vievio pradinėje mokykloje apie saugų elgesį žiemą",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje pradinių klasių mokiniams vyko edukacinės pamokėlės apie žiemos pavojus ir traumų prevenciją. Užsiėmimus vedė visuomenės sveikatos specialistė Dovilė Kieravičienė.\n\nSusitikimų metu mokiniai aptarė saugų elgesį ant slidžių šaligatvių, užšalusių vandens telkinių bei čiuožinėjant nuo kalniukų. Vaikai sužinojo, kaip taisyklingai rengtis šaltuoju metu, kaip išvengti nušalimų ir ką daryti susižeidus ar pastebėjus nelaimę.\n\nDaugiau informacijos apie Visuomenės sveikatos biuro organizuojamas veiklas galima rasti įstaigos interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa ir faktjškai tiksli informacija apie Vievio pradinėje mokykloje vykusias visuomenės sveikatos pamokėles.",
+      "auto": true
+    },
+    {
+      "id": "elektrenu-savivaldybes-sistema-atlaike-2026-12-18-f9be6c",
+      "pavadinimas": "Elektrėnų savivaldybės sistema atlaikė pasaulinę „Microsoft“ kibernetinę ataką",
+      "data": "2026-12-18",
+      "tekstas": "Pasaulyje ir Lietuvoje fiksuojami kibernetiniai incidentai, susiję su „Microsoft“ pažeidžiamumu. Ši ataka buvo nukreipta ir į Elektrėnų savivaldybės informacinę sistemą.\n\nAtlikus patikrinimą paaiškėjo, kad jokie duomenys nenutekėjo, nebuvo panaikinti ar pakeisti. Savivaldybė po šio įvykio ėmėsi papildomų saugumo priemonių.\n\nDaugiau informacijos apie saugumo situaciją galima ieškoti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8127",
+      "ivertinimas": 4,
+      "kodel": "Straipsnis informuoja bendruomenę apie savivaldybės sistemų saugumą be išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "svarbi-informacija-del-popieriaus-ir-p-2026-12-15-35d5e2",
       "pavadinimas": "Svarbi informacija dėl popieriaus ir plastiko atliekų surinkimo",
       "data": "2026-12-15",
