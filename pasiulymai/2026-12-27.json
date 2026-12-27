@@ -1,0 +1,24 @@
+{
+  "sukurta": "2026-12-27",
+  "naujienos": [
+    {
+      "id": "oru-perspejimas-elektrenuose-arteja-sm-2026-12-27-27e516",
+      "pavadinimas": "Orų perspėjimas Elektrėnuose: artėja smarkus lietus",
+      "data": "2026-12-27",
+      "tekstas": "Artimiausiomis dienomis Elektrėnų krašte prognozuojami nepalankūs orai, o meteorologai įspėja apie artėjantį smarkų lietų.\n\nPlanuodamas darbus lauke, keliones ar poilsį prie Elektrėnų marių, atkreipk dėmesį į šiuos pokyčius ir pasirūpink savo saugumu.\n\nNaujausią orų prognozę bei išsamesnę informaciją rasi Lietuvos hidrometeorologijos tarnybos interneto svetainėje meteo.lt.",
+      "svarbu": true,
+      "galioja": "2026-12-29",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.75556,
+        24.67472
+      ],
+      "nuoroda": "https://www.meteo.lt/prognozes/vietoves/elektrenai/",
+      "ivertinimas": 5,
+      "kodel": "Naujiena paremta oficialiu LHMT pranešimu apie orų pokyčius be jokių išgalvotų faktų.",
+      "auto": true
+    }
+  ],
+  "renginiai": [],
+  "vietos": []
+}
