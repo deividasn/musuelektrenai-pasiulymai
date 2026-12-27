@@ -34,6 +34,23 @@
       "ivertinimas": 4,
       "kodel": "Pateiktas trumpas pranešimas apie medikų pagalbą šventėmis be išgalvotų faktų.",
       "auto": true
+    },
+    {
+      "id": "semeliskiu-gimnazijoje-vyko-edukacine-2026-12-15-3e4e51",
+      "pavadinimas": "Semeliškių gimnazijoje vyko edukacinė pamokėlė priešmokyklinukams",
+      "data": "2026-12-15",
+      "tekstas": "Semeliškių gimnazijos priešmokyklinio ugdymo grupėje lankėsi Elektrėnų visuomenės sveikatos biuro specialistai. Vaikams organizuota naudinga edukacinė pamokėlė, skirta sveikatos temoms.\n\nTokie užsiėmimai padeda mažiausiems mūsų krašto gyventojams nuo mažumės susipažinti su sveikais įpročiais, higienos taisyklėmis ir priežiūra kasdienėje aplinkoje.\n\nDaugiau informacijos apie praėjusią pamokėlę ir kitas biuro veiklą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškių gimnazija",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-gimnazijos-priesmokyklinio-ugdymo-grupeje-vyko-edukacine-pamokele/",
+      "ivertinimas": 4,
+      "kodel": "Informacija pateikta remiantis tik biuro pranešimu be jokių išgalvotų faktų.",
+      "auto": true
     }
   ],
   "renginiai": [],
