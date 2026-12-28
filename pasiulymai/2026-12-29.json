@@ -17,6 +17,57 @@
       "ivertinimas": 5,
       "kodel": "Pateikta trumpa ir naudinga informacija gyventojams apie LHMT perspėjimą dėl smarkaus lietaus Elektrėnuose.",
       "auto": true
+    },
+    {
+      "id": "oru-perspejimas-elektrenuose-smarkus-l-2026-12-29-1750ea",
+      "pavadinimas": "Orų perspėjimas Elektrėnuose: smarkus lietus",
+      "data": "2026-12-29",
+      "tekstas": "Artimiausiomis dienomis Elektrėnų krašte prognozuojami nepalankūs orai ir smarkus lietus.\n\nPlanuodamas keliones, laiką prie Elektrėnų marių ar darbus lauke, būk atidus ir pasitikrink naujausią orų prognozę.\n\nDaugiau informacijos apie oro sąlygas galite rasti Lietuvos hidrometeorologijos tarnybos interneto svetainėje meteo.lt.",
+      "svarbu": true,
+      "galioja": "2026-12-31",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.75556,
+        24.67472
+      ],
+      "nuoroda": "https://www.meteo.lt/prognozes/vietoves/elektrenai/",
+      "ivertinimas": 5,
+      "kodel": "Pateikta tiksli informacija apie orų perspėjimą be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "be-dumu-bet-ne-be-zalos-ka-svarbu-zino-2026-12-21-972dba",
+      "pavadinimas": "Be dūmų, bet ne be žalos: ką svarbu žinoti apie nikotino maišelius",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras atkreipia dėmesį į nikotino maišelių ir snuso vartojimo riziką jaunimui. Primenama, kad tokie gaminiai nėra saugi alternatyva, o viename maišelyje gali būti labai didelis nikotino kiekis.\n\nVietos gyventojams ir moksleiviams tai priminimas apie galimas pasekmes sveikatai, tokias kaip priklausomybė, padidėjęs kraujospūdis, dantenų pažeidimai bei neigiamas poveikis besivystančioms smegenimis.\n\nDaugiau informacijos ir patarimų gyventi be nikotino galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/be-dumu-bet-ne-be-zalos-nikotino-maiseliai-snusas-ka-turi-zinoti-jaunimas/",
+      "ivertinimas": 4,
+      "kodel": "Straipsnis informuoja apie sveikatos rizikas be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "pokyciai-elektrenu-autobusu-parko-tvar-2026-12-17-e04aa5",
+      "pavadinimas": "Pokyčiai Elektrėnų autobusu parko tvarkaraščiuose švenčių dienomis",
+      "data": "2026-12-17",
+      "tekstas": "Elektrėnų autobusų parkas praneša, kaip bus organizuojamas vietinio ir priemiestinio reguliaraus susisiekimo autobusų eismas artėjantį šventinį laikotarpį. Gruodžio 24, 25 dienomis bei sausio 1 dieną autobusai kursuos pagal sekmadienio tvarkaraštį, o gruodžio 26 dieną – pagal šeštadienio tvarkaraštį.\n\nŠie tvarkaraščių pakeitimai yra svarbūs visiems krašto gyventojams, kurie švenčių dienomis planuoja keliones autobusais po rajoną. Verta iš anksto pasitikslinti laikus, kad kelionė vyktų sklandžiai.\n\nDaugiau informacijos ir tikslius tvarkaraščius galima rasti Elektrėnų autobusų parko interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/del-autobusu-kursavimo-sventiniu-laikotarpiu/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie realius pokyčius autobusų eisme švenčių laikotarpiu be jokių išgalvotų faktų.",
+      "auto": true
     }
   ],
   "renginiai": [],
