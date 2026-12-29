@@ -36,6 +36,23 @@
       "auto": true
     },
     {
+      "id": "visuomenes-sveikatos-biuro-sveikinimas-2026-12-23-93176a",
+      "pavadinimas": "Visuomenės sveikatos biuro sveikinimas",
+      "data": "2026-12-23",
+      "tekstas": "Elektrėnų savivaldybės visuomenės sveikatos biuras siunčia šventinį sveikinimą visiems krašto gyventojams.\n\nLinkima ramių, šiltų ir sveikų švenčių bei raginama branginti sveikatą, artimuosius ir buvimą kartu.\n\nDaugiau informacijos ir biuro sveikinimą galima rasti jų interneto svetainėje arba „Facebook“ paskyroje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/jaukiu-sviesiu-ir-sveiku-sv-kaledu/",
+      "ivertinimas": 4,
+      "kodel": "Pateiktas trumpas biuro sveikinimas gyventojams be konkrečių naujienų ar faktų.",
+      "auto": true
+    },
+    {
       "id": "be-dumu-bet-ne-be-zalos-ka-svarbu-zino-2026-12-21-972dba",
       "pavadinimas": "Be dūmų, bet ne be žalos: ką svarbu žinoti apie nikotino maišelius",
       "data": "2026-12-21",
