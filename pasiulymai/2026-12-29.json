@@ -104,6 +104,23 @@
       "auto": true
     },
     {
+      "id": "isvykai-be-europos-sveikatos-draudimo-2026-12-29-2dbbab",
+      "pavadinimas": "Išvykai be Europos sveikatos draudimo kortelės? Pagelbės nemokamas sertifikatas",
+      "data": "2026-12-29",
+      "tekstas": "Valstybinė ligonių kasa primena, kad išvykus į užsienį be Europos sveikatos draudimo kortelės, ją galima lengvai pakeisti nemokamu sertifikatu. Šį dokumentą galima savarankiškai susiformuoti internetu per kelias minutes, net ir būnant svetur, prisijungus prie ligonių kasos informacinės sistemos per Elektroninių valdžios vartus.\n\nŠis sertifikatas suteikia teisę gauti būtinąją medicinos pagalbą Europos Sąjungos šalyse ir kitose nurodytose valstybėse. Tai rami žinia mūsų krašto gyventojams, planuojantiems keliones, nes dokumentą galima atsisiųsti tiesiai į telefoną sau ar savo nepilnamečiams vaikams.\n\nDaugiau informacijos apie tai, kaip susiformuoti sertifikatą, galima rasti Valstybinės ligonių kasos interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8132",
+      "ivertinimas": 5,
+      "kodel": "Naujiena trumpai ir aiškiai informuoja gyventojus apie aktualią sveikatos draudimo galimybę kelionėse.",
+      "auto": true
+    },
+    {
       "id": "paskelbti-nauji-atlieku-isvezimo-grafi-2026-12-29-548d6a",
       "pavadinimas": "Paskelbti nauji atliekų išvežimo grafikai",
       "data": "2026-12-29",
@@ -339,6 +356,23 @@
       "nuoroda": "https://www.kronika.lt/anglu-kalbos-kursai-suaugusiems-kaip-pasirinkti-tinkama-lygi-ir-mokymosi-formata/",
       "ivertinimas": 3,
       "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "orai-elektrenai-2026-12-28-288420",
+      "pavadinimas": "Orai: Elektrėnai",
+      "data": "2026-12-28",
+      "tekstas": "Radviliškio Kraštas praneša: „Orai: Elektrėnai“.\n\nOrai: Elektrėnai  Radviliškio Kraštas\n\nVisą straipsnį skaityk originaliame šaltinyje (Radviliškio Kraštas).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iS0gySm9BSlJKZ3l5T3loZFlkWUN0MVI5OUVTOTBTcHJwQzRXUkRSMWk2OF9nVE1wMVVIRTFjclQtU0VOcm1XalQwNmlSemJWcFFzSlRIeDR1eVpMNDJ4aUpqUzU4NHdv?oc=5",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Radviliškio Kraštas) – trumpa nuoroda į originalą.",
       "auto": false
     }
   ],
