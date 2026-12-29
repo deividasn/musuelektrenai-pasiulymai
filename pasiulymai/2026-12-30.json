@@ -17,6 +17,23 @@
       "ivertinimas": 5,
       "kodel": "Naujiena parengta tiksliai pagal šaltinį, laikantis nustatyto tono ir taisyklių.",
       "auto": true
+    },
+    {
+      "id": "pamokeles-apie-ziemos-pavojus-vievio-m-2026-12-22-8d727e",
+      "pavadinimas": "Pamokėlės apie žiemos pavojus Vievio mokykloje",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje vyko edukacinės pamokėlės pradinių klasių mokiniams. Visuomenės sveikatos specialistė Dovilė Kieravičienė vaikams priminė apie žiemos pavojus, galimas traumas ir jų prevenciją.\n\nMokiniai aptarė elgesį ant slidžių šaligatvių, ledo bei kalniukų, kalbėjosi apie nušalimus ir tinkamą aprangą šaltuoju metu. Vaikai sužinojo, kaip pasirūpinti savo saugumu, kaip elgtis susižeidus ir kada skambinti skubiosios pagalbos numeriu 112.\n\nDaugiau informacijos apie šią ir kitas visuomenės sveikatos biuro veiklą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena paremta tik pateiktu šaltiniu be išgalvotų faktų ir atitinka bendruomenės portalo stilių.",
+      "auto": true
     }
   ],
   "renginiai": [
