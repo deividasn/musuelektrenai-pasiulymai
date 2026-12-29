@@ -1,0 +1,85 @@
+{
+  "sukurta": "2026-12-30",
+  "naujienos": [
+    {
+      "id": "pamirsote-europos-sveikatos-draudimo-k-2026-12-29-d1e1e0",
+      "pavadinimas": "Pamiršote Europos sveikatos draudimo kortelę? Ją pakeis nemokamas sertifikatas",
+      "data": "2026-12-29",
+      "tekstas": "Jei išvykai į užsienį ir pamiršai užsisakyti Europos sveikatos draudimo kortelę, Valstybinė ligonių kasa primena apie paprastą išeitį. Vietoj kortelės gali atsisiųsti nemokamą sertifikatą, kuris patvirtina teisę į būtinąją medicinos pagalbą Europos šalyse.\n\nŠis dokumentas pravers Elektrėnų krašto gyventojams, švenčių laikotarpiu keliaujantiems svetur. Sertifikatą galima per kelias minutes savarankiškai susiformuoti internetu, o prireikus – atsisiųsti tiesiai į telefoną.\n\nDaugiau informacijos apie tai, kaip prisijungti prie ligonių kasos informacinės sistemos ir gauti sertifikatą, rasi Valstybinės ligonių kasos interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8132",
+      "ivertinimas": 5,
+      "kodel": "Naujiena parengta tiksliai pagal šaltinį, laikantis nustatyto tono ir taisyklių.",
+      "auto": true
+    }
+  ],
+  "renginiai": [
+    {
+      "id": "elektrenu-kulturos-centras-3-2026-12-30-db7a40",
+      "pavadinimas": "Elektrėnų kultūros centras – 3",
+      "pradzia": "2026-12-30T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "teatro-komedija-poru-terapijaelektrenu-2026-12-30-d42484",
+      "pavadinimas": "Teatro komedija PORŲ TERAPIJAElektrėnų kultūros centrasnuo 27,60 €",
+      "pradzia": "2026-12-30T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/teatras/elektrenai/elektrenu-kulturos-centras/166346-teatras-teatro-komedija-poru-terapija-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "teatro-komedija-atostogos-su-zmonaelek-2026-12-30-b076f1",
+      "pavadinimas": "TEATRO KOMEDIJA | ATOSTOGOS SU ŽMONAElektrėnų kultūros centrasnuo 30 €",
+      "pradzia": "2026-12-30T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/teatras/elektrenai/elektrenu-kulturos-centras/170032-teatras-teatro-komedija-atostogos-su-zmona-elektrenai-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    }
+  ],
+  "vietos": []
+}
