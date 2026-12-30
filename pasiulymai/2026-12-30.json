@@ -87,6 +87,40 @@
       "auto": true
     },
     {
+      "id": "isvykote-be-europos-sveikatos-draudimo-2026-12-29-94defc",
+      "pavadinimas": "Išvykote be Europos sveikatos draudimo kortelės? Yra paprasta išeitis",
+      "data": "2026-12-29",
+      "tekstas": "Jei išvykai į žiemos atostogas užsienyje ir pamiršai pasiimti Europos sveikatos draudimo kortelę, yra paprastas būdas gauti reikiamą dokumentą. Tokiu atveju galima pateikti prašymą ir gauti sertifikatą, kuris laikinai pakeičia šią kortelę.\n\nŠi galimybė Elektrėnų krašto gyventojui padeda išvengti papildomų rūpesčių netikėtai susirgus ar patyrus traumą kitoje šalyje. Sertifikatas užtikrina, kad būtinoji medicinos pagalba bus suteikta pagal galiojančias taisykles.\n\nDaugiau informacijos ir tikslias prašymo pateikimo instrukcijas gali rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8132",
+      "ivertinimas": 4,
+      "kodel": "Pateikta naudinga administracinė informacija gyventojams be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "paskelbti-nauji-2027-metu-atlieku-isve-2026-12-29-7b8abe",
+      "pavadinimas": "Paskelbti nauji 2027 metų atliekų išvežimo grafikai Elektrėnų krašto gyventojams",
+      "data": "2026-12-29",
+      "tekstas": "UAB „Elektrėnų komunalinis ūkis“ paskelbė ateinančių 2027 metų atliekų išvežimo grafikus. Šiemet gyventojams siūloma naujovė – patogesnė paieška pagal konkrečią gyvenvietę.\n\nPasirinkę savo gyvenvietę iš pateikto sąrašo, iškart matysi numatytas atliekų išvežimo dienas. Jeigu tau kyla toks poreikis, grafiką galėsi lengvai atsispausdinti popieriuje.\n\nDaugiau informacijos ir pačius grafikus rasi UAB „Elektrėnų komunalinis ūkis“ interneto svetainėje, skiltyje „Atliekų ir teritorijų tvarkymas“.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/2027-m.-atlieku-isvezimo-grafikai-jau-paskelbti:334",
+      "ivertinimas": 4,
+      "kodel": "Pateikiama tiksli ir naudinga informacija gyventojams apie paskelbtus atliekų grafikus be jokių išgalvotų elementų.",
+      "auto": true
+    },
+    {
       "id": "pamokeles-apie-ziemos-pavojus-vievio-m-2026-12-22-8d727e",
       "pavadinimas": "Pamokėlės apie žiemos pavojus Vievio mokykloje",
       "data": "2026-12-22",
