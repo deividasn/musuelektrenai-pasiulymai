@@ -19,6 +19,40 @@
       "auto": true
     },
     {
+      "id": "keiciasi-karsto-vandens-kaina-elektren-2026-12-30-c33965",
+      "pavadinimas": "Keičiasi karšto vandens kaina Elektrėnuose",
+      "data": "2026-12-30",
+      "tekstas": "Valstybinė energetikos reguliavimo taryba patvirtino naujas bendrovės karšto vandens kainas. Pastovioji kainos dalis didėja dėl išaugusių pastoviųjų sąnaudų.\n\nElektrėnų krašto gyventojams tai reiškia, kad keičiasi sąskaitų už karštą vandenį skaičiavimo dedamosios. Pastovioji dalis sieks nurodytą naują dydį, o kintamoji dalis priklausys nuo perkamų energijos išteklių kainų biržoje.\n\nDaugiau informacijos apie patvirtintas kainas ir jų dedamąsias galima rasti bendrovės „Elektrėnų komunalinis ūkis“ interneto svetainėje.",
+      "svarbu": true,
+      "galioja": "2027-01-01",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/keiciasi-karsto-vandens-kaina:335",
+      "ivertinimas": 5,
+      "kodel": "Pateikta oficiali informacija apie karšto vandens kainų pasikeitimus be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "maisto-ir-virtuves-atlieku-rusiavimas-2026-12-30-54f324",
+      "pavadinimas": "Maisto ir virtuvės atliekų rūšiavimas Elektrėnuose ir Vievyje",
+      "data": "2026-12-30",
+      "tekstas": "Nuo 2027 m. sausio 4 d. Elektrėnų ir Vievio miestų daugiabučių bei individualių namų gyventojams pradėti nemokamai dalyti oranžiniai maisto ir virtuvės atliekų rūšiavimo maišeliai. Kiekvienam būstui skiriama po vieną pakuotę visiems metams, kurioje yra šimtas maišelių.\n\nŠis pokytis reiškia, kad galėsi patogiai rūšiuoti maisto atliekas namuose. Užpildytus oranžinius maišelius reikės mesti į įprastus mišrių komunalinių atliekų konteinerius.\n\nElektrėnų gyventojai maišelius gali atsiimti bendrovės klientų aptarnavimo centre, esančiame Elektrinės g. 8. Vievio gyventojai laukiami patalpose Bažnyčios g. 14, o daugiau informacijos ieškok bendrovės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai ir Vievis",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/maisto-ir-virtuves-atlieku-rusiavimas:336",
+      "ivertinimas": 5,
+      "kodel": "Pateikta tikslus ir naudingas pranešimas bendruomenei apie maisto atliekų rūšiavimo pradžią.",
+      "auto": true
+    },
+    {
       "id": "pamirsote-europos-sveikatos-draudimo-k-2026-12-29-d1e1e0",
       "pavadinimas": "Pamiršote Europos sveikatos draudimo kortelę? Ją pakeis nemokamas sertifikatas",
       "data": "2026-12-29",
@@ -155,6 +189,23 @@
       "auto": true
     },
     {
+      "id": "paskelbti-2027-metu-atlieku-isvezimo-g-2026-12-29-796c47",
+      "pavadinimas": "Paskelbti 2027 metų atliekų išvežimo grafikai",
+      "data": "2026-12-29",
+      "tekstas": "UAB „Elektrėnų komunalinis ūkis“ informuoja, kad interneto svetainėje jau yra paskelbti nauji 2027 metų atliekų išvežimo grafikai. Gyventojams patogiau ieškoti reikalingos informacijos – grafikus galima rasti pasirinkus savo gyvenvietę iš pateikto sąrašo.\n\nŠis pokytis leidžia paprasčiau sužinoti atliekų išvežimo dienas ir prireikus grafiką atsispausdinti. Kviečiame iš anksto susipažinti su naujais planais ir pasitikrinti išvežimo datas savo gyvenvietėje.\n\nIšsamesnę informaciją ir grafikus rasi UAB „Elektrėnų komunalinis ūkis“ interneto svetainėje www.eku.lt, skiltyje „Atliekų ir teritorijų tvarkymas“.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/2027-m.-atlieku-isvezimo-grafikai-jau-paskelbti:334",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa ir naudinga bendruomenėsnė informacija remiantis tik oficialiu šaltiniu.",
+      "auto": true
+    },
+    {
       "id": "pamokeles-apie-ziemos-pavojus-vievio-m-2026-12-22-8d727e",
       "pavadinimas": "Pamokėlės apie žiemos pavojus Vievio mokykloje",
       "data": "2026-12-22",
@@ -201,6 +252,40 @@
         24.66016
       ],
       "nuoroda": "https://www.kronika.lt/elektrenu-jaunimas-nuo-tarptautiniu-mokymu-iki-jaunimo-tyrimu-ir-pokyciu-savivaldybeje/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "uzbaigeme-projekta-mokyklu-pedsakais-n-2026-12-30-7e57e9",
+      "pavadinimas": "Užbaigėme projektą „Mokyklų pėdsakais: nuo spaudos draudimo laikų iki šių dienų“",
+      "data": "2026-12-30",
+      "tekstas": "Elektrėnų kronika praneša: „Užbaigėme projektą „Mokyklų pėdsakais: nuo spaudos draudimo laikų iki šių dienų““.\n\nDI vizualizacija   Virginija Jacinavičiūtė Tirpsta paskutinės 2026-ųjų dienos. Į archyvinį segtuvą jau įsegėme paskutinį šių metų „Elektrėnų kronikos“ numerį, o, rodos, dar taip neseniai ieškojome idėjų Medijų rėmimo fondo finansuojamam projektui.…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Žebertonių biblioteka",
+      "taskas": [
+        54.7654,
+        24.7695
+      ],
+      "nuoroda": "https://www.kronika.lt/uzbaigeme-projekta-mokyklu-pedsakais-nuo-spaudos-draudimo-laiku-iki-siu-dienu/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "nuo-energetikos-specialistu-rengimo-ik-2026-12-30-8099f6",
+      "pavadinimas": "Nuo energetikos specialistų rengimo iki šiuolaikiško profesinio mokymo centro",
+      "data": "2026-12-30",
+      "tekstas": "Elektrėnų kronika praneša: „Nuo energetikos specialistų rengimo iki šiuolaikiško profesinio mokymo centro“.\n\nMoksleiviai prie neseniai pastatyto profesinės mokyklos pastato apie 1970 m.   Elektrėnai – antras pagal jaunumą Lietuvos miestas, pradėtas statyti kartu su Lietuvos elektrine. Į naujai besistatantį miestą dirbti ir gyventi kėlėsi žmonės iš visos Lietuvos ir…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/nuo-energetikos-specialistu-rengimo-iki-siuolaikisko-profesinio-mokymo-centro/",
       "ivertinimas": 3,
       "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
       "auto": false
@@ -282,6 +367,66 @@
       "aprasas": "",
       "kaina": "",
       "nuoroda": "https://allevents.lt/teatras/elektrenai/elektrenu-kulturos-centras/178200-teatras-kameros-karalius-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "22saus-pn-18-00broliu-tautku-rondo-sve-2026-12-30-cb48f6",
+      "pavadinimas": "22saus.pn 18:00BROLIŲ TAUTKŲ RONDO švenčia 50-IES METŲ ĮKŪRIMO JUBILIEJŲ!Elektrėnų kultūros centrasnuo 26 €",
+      "pradzia": "2026-12-30T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras/164512-koncertas-broliu-tautku-rondo-svencia-50-ies-metu-ikurimo-jubilieju-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "19kov-pn-18-00z-levicki-ir-v-lukocius-2026-12-30-e5de28",
+      "pavadinimas": "19kov.pn 18:00Z. LEVICKI IR V. LUKOČIUS | NUO QUEEN IKI KLASIKOS GENIJŲElektrėnų kultūros centrasnuo 26,70 €",
+      "pradzia": "2026-12-30T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras/178214-koncertas-z-levicki-ir-v-lukocius-nuo-queen-iki-klasikos-geniju-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "4vas-kt-19-00-romantic-sax-italiska-pr-2026-12-30-7a314b",
+      "pavadinimas": "4vas.kt 19:00„ROMANTIC SAX“ – ITALIŠKA PROGRAMA / JUOZAS KURAITIS (saksofonas)Elektrėnų kultūros centrasnuo 26,60 €",
+      "pradzia": "2026-12-30T19:00",
+      "pabaiga": "",
+      "kategorija": "koncertas",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras/155945-koncertas-romantic-sax-italiska-programa-juozas-kuraitis-saksofonas-elektrenai-2027-bilietai",
       "saltinis": "https://allevents.lt/koncertai/elektrenai",
       "ivertinimas": 3,
       "kodel": "Renginys iš AllEvents Elektrėnai.",
