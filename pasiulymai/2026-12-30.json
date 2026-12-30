@@ -2,6 +2,23 @@
   "sukurta": "2026-12-30",
   "naujienos": [
     {
+      "id": "keiciasi-karsto-vandens-kaina-valstybi-2026-12-30-61dd0c",
+      "pavadinimas": "Keičiasi karšto vandens kaina Valstybinė energetikos reguliavimo taryba 2026-12-29 posėdyje patvirtino bendrovės karšt",
+      "data": "2026-12-30",
+      "tekstas": "Keičiasi karšto vandens kaina\n\nPradžia\n\nNaujienos\n\nKeičiasi karšto vandens kaina\n\n2026-12-30\n\nValstybinė energetikos reguliavimo taryba 2026-12-29 posėdyje patvirtino bendrovės karšto vandens kainas,\niš kurių pastovioji dalis didės 0,09 Eur/m3 (galiojanti - 0,81 Eur/m3 , nauja – 0,90 Eur/m3 ). Didėjimą lėmė\npastovių sąnaudų augimas.\n\nKintamoji kainos dalis yra skaičiuojama pagal nustatytą formulę, kur didžiausią įtaką turi šilumos energijos\nkaina, kurią bendrovė perka iš NŠG Baltpool biržoje ir kuri kiekvieną mėnesį yra skirtinga.\n\nNustatytos UAB „Elektrėnų komunalinis ūkis“ karšto vandens kainos (be PVM),\nišreiškiamos formule 0,90 + Tkv kd, dedamąsias:\n- karšto vandens kainos pastoviąją dedamąją – 0,90 Eur/m3.\n- karšto vandens kainos kintamąją dedamąją – Tkv kd:\n\nKaršto vandens kainos kintamosios dedamosios Tkv kd formulė vartotojams daugiabučiuose namuose:\nDedamoji formulė Tkv kd = (51,97 × Tš) + (1,02 × Tgv) + (0,021 × Tgv. pard);\nKaršto vandens kainos kintamosios dedamosios Tkv kd formulė kitiems vartotojams:\nDedamoji formulė Tkv kd = (51,00 × Tš) + (1,00 × Tgv) + (0,021 × Tgv. pard).\n\nčia:\nTš – pirktos (pagamintos) šilumos kaina (Eur/kWh);\nTgv – geriamojo vandens tiekimo ir…",
+      "svarbu": true,
+      "galioja": "2027-01-01",
+      "vieta": "UAB „Elektrėnų komunalinis ūkis“",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/keiciasi-karsto-vandens-kaina:335",
+      "ivertinimas": 5,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
+      "auto": true
+    },
+    {
       "id": "pamirsote-europos-sveikatos-draudimo-k-2026-12-29-d1e1e0",
       "pavadinimas": "Pamiršote Europos sveikatos draudimo kortelę? Ją pakeis nemokamas sertifikatas",
       "data": "2026-12-29",
@@ -50,6 +67,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8132",
       "ivertinimas": 5,
       "kodel": "Naujiena parengta tiksliai pagal šaltinį, laikantis nustatyto tono ir be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "maisto-ir-virtuves-atlieku-rusiavimas-2026-12-30-f4219e",
+      "pavadinimas": "Maisto ir virtuvės atliekų rūšiavimas Nuo 2027 m. sausio 4 d. Elektrėnų savivaldybės Elektrėnų ir Vievio miestų daugia",
+      "data": "2026-12-30",
+      "tekstas": "Maisto ir virtuvės atliekų rūšiavimas\n\nPradžia\n\nNaujienos\n\nMaisto ir virtuvės atliekų rūšiavimas\n\n2026-12-30\n\nNuo 2027 m. sausio 4 d. Elektrėnų savivaldybės Elektrėnų ir Vievio miestų daugiabučių bei individualių namų gyventojams pradedami nemokamai dalyti oranžiniai maisto ir virtuvės atliekų rūšiavimo maišeliai.\n\nKur atsiimti maišelius?\n\nElektrėnų miesto gyventojams:\nUAB „Elektrėnų komunalinis ūkis“ klientų aptarnavimo centre, Elektrinės g. 8, Elektrėnuose.\n\nVievio miesto gyventojams:\nUAB „Elektrėnų komunalinis ūkis“ patalpose, Bažnyčios g. 14, Vievyje.\n\nKiek maišelių skiriama?\n\nKiekvienam butui ar individualiam gyvenamajam namui skiriama 1 pakuotė visiems 2027 metams.\n\nPakuotėje – 4 rulonėliai po 25 maišelius (iš viso 100 maišelių).\n\nVienas rulonėlis skirtas 3 mėnesiams – vidutiniškai po 2 maišelius per savaitę.\n\nSvarbu žinoti!\n\nUžpildytus oranžinius maišelius su maisto ir virtuvės atliekomis reikia mesti į mišrių komunalinių atliekų konteinerį.\n\nRūšiuokime atsakingai ir prisidėkime prie švaresnės aplinkos!\n\nDalintis\n\nSpausdinti\n\nGrįžti atgal",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "UAB „Elektrėnų komunalinis ūkis“",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/maisto-ir-virtuves-atlieku-rusiavimas:336",
+      "ivertinimas": 4,
+      "kodel": "Surinkta iš Elektrėnų komunalinis ūkis.",
       "auto": true
     },
     {
@@ -136,6 +170,40 @@
       "ivertinimas": 4,
       "kodel": "Naujiena paremta tik pateiktu šaltiniu be išgalvotų faktų ir atitinka bendruomenės portalo stilių.",
       "auto": true
+    },
+    {
+      "id": "kai-susitinka-geros-sirdys-gimsta-steb-2026-12-30-e4ce3f",
+      "pavadinimas": "Kai susitinka geros širdys, gimsta stebuklai",
+      "data": "2026-12-30",
+      "tekstas": "Elektrėnų kronika praneša: „Kai susitinka geros širdys, gimsta stebuklai“.\n\nSimboliškai atidarymo juostelę perkirpo: (iš dešinės) Elektrėnų miesto VVG pirmininkė Giedrė Tomkevičiūtė-Kalinauskienė, meras Gediminas Ratkevičius, asociacijos „Ištiesk gerumo ranką“ vadovė Birutė Grybauskienė, seniūnė Toma Žilinskytė, asociacijos valdybos…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.kronika.lt/kai-susitinka-geros-sirdys-gimsta-stebuklai/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
+    },
+    {
+      "id": "elektrenu-jaunimas-nuo-tarptautiniu-mo-2026-12-30-4ae927",
+      "pavadinimas": "Elektrėnų jaunimas – nuo tarptautinių mokymų iki jaunimo tyrimų ir pokyčių savivaldybėje",
+      "data": "2026-12-30",
+      "tekstas": "Elektrėnų kronika praneša: „Elektrėnų jaunimas – nuo tarptautinių mokymų iki jaunimo tyrimų ir pokyčių savivaldybėje“.\n\nProjekto vadovė Marta Renāte Jērica ir Nerijus Miginis   Kaip Elektrėnų savivaldybės jaunuoliai leidžia laisvalaikį? Kokių veiklų ir erdvių jiems trūksta? Kokią įtaką jų elgsenai daro kompiuteriniuose žaidimuose integruoti mokami elementai ir paslėpti…\n\nVisą straipsnį skaityk originaliame šaltinyje (Elektrėnų kronika).",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų kultūros centras",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "nuoroda": "https://www.kronika.lt/elektrenu-jaunimas-nuo-tarptautiniu-mokymu-iki-jaunimo-tyrimu-ir-pokyciu-savivaldybeje/",
+      "ivertinimas": 3,
+      "kodel": "Krašto spaudos apžvalga (Elektrėnų kronika) – trumpa nuoroda į originalą.",
+      "auto": false
     }
   ],
   "renginiai": [
