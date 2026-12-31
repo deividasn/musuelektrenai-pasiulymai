@@ -19,6 +19,23 @@
       "auto": true
     },
     {
+      "id": "prasideda-maisto-ir-virtuves-atlieku-r-2026-12-30-22a770",
+      "pavadinimas": "Prasideda maisto ir virtuvės atliekų rūšiavimas Elektrėnuose ir Vievyje",
+      "data": "2026-12-30",
+      "tekstas": "Nuo 2027 metų sausio 4 dienos Elektrėnų ir Vievio miestų gyventojams pradedami nemokamai dalyti oranžiniai maisto bei virtuvės atliekų rūšiavimo maišeliai.\n\nGyventojams tai reiškia naują kasdienį įprotį ir galimybę patogiai atskirti maisto atliekas, kurias vėliau reikės mesti į įprastus mišrių komunalinių atliekų konteinerius.\n\nAtsiimti vieną pakuotę visiems metams galima UAB „Elektrėnų komunalinis ūkis“ klientų aptarnavimo centruose Elektrėnuose arba Vievyje. Daugiau informacijos ieškokite įmonės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų ir Vievio miestai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/maisto-ir-virtuves-atlieku-rusiavimas:336",
+      "ivertinimas": 5,
+      "kodel": "Informacija pateikta tiesiai iš šaltinio, be išgalvotų faktų ir atitinka bendruomenės portalo stilių.",
+      "auto": true
+    },
+    {
       "id": "isvykai-be-europos-sveikatos-draudimo-2026-12-29-bc0da3",
       "pavadinimas": "Išvykai be Europos sveikatos draudimo kortelės? Yra paprasta išeitis",
       "data": "2026-12-29",
@@ -36,6 +53,23 @@
       "auto": true
     },
     {
+      "id": "pamirsote-europos-sveikatos-draudimo-k-2026-12-29-7d1f0d",
+      "pavadinimas": "Pamiršote Europos sveikatos draudimo kortelę? Pagelbės internetu gautas sertifikatas",
+      "data": "2026-12-29",
+      "tekstas": "Jei išvykai į užsienį pamiršai pasiimti Europos sveikatos draudimo kortelę arba jos nespėjai užsisakyti, ją galima lengvai pakeisti. Valstybinė ligonių kasa primena, kad internetu galima nemokamai ir vos per kelias minutes susiformuoti laikiną sertifikatą.\n\nŠis dokumentas užtikrina teisę į būtinąją medicinos pagalbą Europos Sąjungos ir keliose kitose šalyse. Sertifikatą į telefoną gali atsisiųsti tiek suaugusieji, tiek tėvai savo nepilnamečiams vaikams. Svarbu žinoti, kad gruodį išduotas dokumentas galioja tik iki mėnesio pabaigos, o prasidėjus naujiems metams prireiks naujo.\n\nDaugiau informacijos apie tai, kaip internetu susiformuoti sertifikatą, rasi Valstybinės ligonių kasos interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8132",
+      "ivertinimas": 5,
+      "kodel": "Tekstas parengtas ramiu tonu, be išgalvotų faktų ir tiksliai atitinka šaltinį.",
+      "auto": true
+    },
+    {
       "id": "zemetvarkos-paslaugu-tvarka-kas-keisis-2026-12-29-d1542e",
       "pavadinimas": "Žemėtvarkos paslaugų tvarka: kas keisis",
       "data": "2026-12-29",
@@ -50,6 +84,40 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8133",
       "ivertinimas": 4,
       "kodel": "Tekstas parengtas tiksliai remiantis pateiktu šaltiniu, be išgalvotų detalių.",
+      "auto": true
+    },
+    {
+      "id": "elektrenu-komunalinis-ukis-siuncia-sve-2026-12-23-1f44d7",
+      "pavadinimas": "Elektrėnų komunalinis ūkis siunčia šventinius sveikinimus",
+      "data": "2026-12-23",
+      "tekstas": "Artėjant gražiausioms metų šventėms, UAB „Elektrėnų komunalinis ūkis“ kolektyvas nuoširdžiai sveikina visus krašto gyventojus, klientus bei partnerius.\n\nKomunalininkai linki visiems jaukių bei šiltų švenčių namuose ir sėkmingų ateinančių metų.\n\nDaugiau informacijos apie bendrovės veiklą ir pranešimus galima rasti oficialioje svetainėje www.eku.lt.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.7779,
+        24.6458
+      ],
+      "nuoroda": "https://www.eku.lt/naujienos/536/jaukiu-sv.-kaledu-ir-laimingu-naujuju-metu:332",
+      "ivertinimas": 4,
+      "kodel": "Tai tik trumpas šventinis sveikinimas be jokių konkrečių naujienų ar pasikeitimų.",
+      "auto": true
+    },
+    {
+      "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-23-a5d19a",
+      "pavadinimas": "Elektrėnų visuomenės sveikatos biuras siunčia šventinius linkėjimus",
+      "data": "2026-12-23",
+      "tekstas": "Elektrėnų savivaldybės visuomenės sveikatos biuras dalijasi šventiniu sveikinimu su krašto gyventojais. Biuro kolektyvas linki ramių, šiltų ir sveikų švenčių bei prasmingų ateinančių metų.\n\nGyventojams primenama per šventes branginti sveikatą, artimųjų dėmesį ir laiką, praleistą kartu.\n\nDaugiau informacijos ir vaizdo sveikinimą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje bei jų socialiniame tinkle.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/jaukiu-sviesiu-ir-sveiku-sv-kaledu/",
+      "ivertinimas": 4,
+      "kodel": "Pateiktas tik trumpas biuro sveikinimas be jokių konkrečių naujienų ar faktų.",
       "auto": true
     },
     {
