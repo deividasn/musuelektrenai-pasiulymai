@@ -189,6 +189,23 @@
       "auto": true
     },
     {
+      "id": "elektrenu-visuomenes-sveikatos-biuras-2026-12-23-b8d86f",
+      "pavadinimas": "Elektrėnų visuomenės sveikatos biuras siunčia kalėdinį sveikinimą",
+      "data": "2026-12-23",
+      "tekstas": "Elektrėnų savivaldybės visuomenės sveikatos biuras siunčia šventinius linkėjimus gyventojams. Keliamos mintys apie ramybę, šilumą ir brangiausių dalykų – sveikatos bei buvimo su artimaisiais – vertinimą.\n\nŠis sveikinimas primena sustoti šurmulingu švenčių laikotarpiu ir pasirūpinti savimi bei savo artimaisiais.\n\nDaugiau informacijos ir vaizdo sveikinimą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje bei jų „Facebook“ paskyroje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/jaukiu-sviesiu-ir-sveiku-sv-kaledu/",
+      "ivertinimas": 4,
+      "kodel": "Tekstas yra tik trumpas šventinis biuro sveikinimas be konkrečių naujienų ar faktų.",
+      "auto": true
+    },
+    {
       "id": "kur-kreiptis-mediku-pagalbos-svenciu-d-2026-12-22-afd255",
       "pavadinimas": "Kur kreiptis medikų pagalbos švenčių dienomis",
       "data": "2026-12-22",
@@ -240,6 +257,23 @@
       "auto": true
     },
     {
+      "id": "pamokeles-vievio-pradinukams-apie-ziem-2026-12-22-791d3b",
+      "pavadinimas": "Pamokėlės Vievio pradinukams apie žiemos pavojus ir saugumą",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje vyko edukacinės pamokėlės pradinukams, skirtos žiemos pavojams ir traumų prevencijai. Visuomenės sveikatos specialistė Dovilė Kieravičienė su mokiniais aptarė saugų elgesį ant slidžių šaligatvių, ledo bei čiuožinėjant nuo kalniukų.\n\nVaikai sužinojo, kaip svarbu tinkamai rengtis šaltuoju metu laiku, kad išvengtų nušalimų ir sušalimo. Mokiniams priminta, kaip elgtis susižeidus, kada kreiptis į suaugusiuosius bei skambinti skubiosios pagalbos numeriu 112.\n\nDaugiau informacijos apie vykusias pamokėles ir sveikatos biuro veiklą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena trumpai informuoja apie mokykloje vykusias saugumo pamokėles be jokių išgalvotų detalių.",
+      "auto": true
+    },
+    {
       "id": "pokyciai-elektrenu-autobusu-eisme-sven-2026-12-17-e84c25",
       "pavadinimas": "Pokyčiai Elektrėnų autobusų eisme šventiniu laikotarpiu",
       "data": "2026-12-17",
@@ -254,6 +288,23 @@
       "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/del-autobusu-kursavimo-sventiniu-laikotarpiu/",
       "ivertinimas": 4,
       "kodel": "Pateikta aktuali ir naudinga informacija gyventojams apie transporto tvarkaraščio pokyčius švenčių metu be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "pokyciai-elektrenu-autobusu-eisme-sven-2026-12-17-a8aef3",
+      "pavadinimas": "Pokyčiai Elektrėnų autobusų eisme šventinėmis dienomis",
+      "data": "2026-12-17",
+      "tekstas": "Elektrėnų autobusų parkas praneša, kaip šventiniu laikotarpiu bus organizuojamas vietinio ir priemiestinio reguliaraus susisiekimo autobusų eismas.\n\nGruodžio dvidešimt ketvirtą, dvidešimt penktą bei sausio pirmą dienomis autobusai važiuos pagal sekmadienio tvarkaraštį. Gruodžio dvidešimt šeštą dieną eismas bus organizuojamas pagal šeštadienio tvarkaraštį.\n\nŠie pakeitimai svarbūs visiems, kurie švenčių dienomis planuoja keliones autobusu po Elektrėnų kraštą. Tikslesnius tvarkaraščius ir daugiau informacijos rasi Elektrėnų autobusų parko interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/del-autobusu-kursavimo-sventiniu-laikotarpiu/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie autobusų tvarkaraščių pasikeitimus švenčių laikotarpiui be išgalvotų faktų.",
       "auto": true
     }
   ],
