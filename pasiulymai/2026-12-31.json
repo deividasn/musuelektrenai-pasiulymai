@@ -87,6 +87,23 @@
       "auto": true
     },
     {
+      "id": "pamirsai-europos-sveikatos-draudimo-ko-2026-12-29-f84aba",
+      "pavadinimas": "Pamiršai Europos sveikatos draudimo kortelę? Pagalba pasiekiama internetu",
+      "data": "2026-12-29",
+      "tekstas": "Jei išvykai į užsienį ir pamiršai pasiimti Europos sveikatos draudimo kortelę arba jos nespėjai užsisakyti, ją gali lengvai pakeisti nemokamas sertifikatas. Šį dokumentą galima savarankiškai ir greitai susiformuoti internetu būnant bet kurioje Europos šalyje.\n\nŠis sertifikatas tau užtikrina teisę gauti būtinąją medicinos pagalbą Europos Sąjungoje bei keliose kitose šalyse, jei staiga susirgsi ar patirsi traumą. Tėvai gali pasirūpinti tokiais dokumentais ir savo nepilnamečiams vaikams. Svarbu žinoti, kad gruodį išduotas sertifikatas galioja tik iki gruodžio 31 dienos.\n\nDaugiau informacijos apie tai, kaip prisijungti prie ligonių kasos sistemos ir gauti sertifikatą, rasi Valstybinės ligonių kasos interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8132",
+      "ivertinimas": 5,
+      "kodel": "Straipsnis trumpai ir aiškiai informuoja gyventojus apie aktualų sveikatos draudimo dokumentą kelionėse.",
+      "auto": true
+    },
+    {
       "id": "zemetvarkos-paslaugu-tvarka-kas-keisis-2026-12-29-d1542e",
       "pavadinimas": "Žemėtvarkos paslaugų tvarka: kas keisis",
       "data": "2026-12-29",
