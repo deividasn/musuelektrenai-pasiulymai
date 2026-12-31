@@ -85,6 +85,23 @@
       "ivertinimas": 4,
       "kodel": "Naujiena parengta remiantis tik pateiktu šaltiniu, be išgalvotų faktų.",
       "auto": true
+    },
+    {
+      "id": "nikotino-maiseliai-ir-snusas-ka-svarbu-2026-12-21-a88ec4",
+      "pavadinimas": "Nikotino maišeliai ir snusas: ką svarbu žinoti apie jų žalą sveikatai",
+      "data": "2026-12-21",
+      "tekstas": "Elektrėnų visuomenės sveikatos biuras atkreipia dėmesį į nikotino maišelių ir snuso vartojimo pavojus. Šiuose gaminiuose gali būti labai didelis nikotino kiekis, prilygstantis keliems cigarečių pakeliams.\n\nJaunimui šie gaminiai kelia ypatingą grėsmę, nes nikotinas neigiamai veikia besivystančias smegenis, mokymosi gebėjimus bei emocinę sveikatą. Vartojimas gali sukelti širdies ritmo ir kraujospūdžio pokyčius, galvos svaigimą, priklausomybę bei burnos gleivinės pažeidimus.\n\nDaugiau informacijos apie nikotino maišelių poveikį sveikatai gyventojai gali rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/be-dumu-bet-ne-be-zalos-nikotino-maiseliai-snusas-ka-turi-zinoti-jaunimas/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena paremta tik biuro informacija apie nikotino žalą jaunimui, be išgalvotų faktų.",
+      "auto": true
     }
   ],
   "renginiai": [
