@@ -153,6 +153,23 @@
       "ivertinimas": 4,
       "kodel": "Pateikta informacija yra trumpa, o visi šaltinio faktai tiksliai atspaklinti be išgalvotų detalių.",
       "auto": true
+    },
+    {
+      "id": "pokyciai-elektrenu-autobusu-eisme-sven-2026-12-17-e84c25",
+      "pavadinimas": "Pokyčiai Elektrėnų autobusų eisme šventiniu laikotarpiu",
+      "data": "2026-12-17",
+      "tekstas": "Elektrėnų autobusų parkas praneša, kaip šventinėmis dienomis kursuos vietinio ir priemiestinio reguliaraus susisiekimo autobusai. Gruodžio 24, 25 dienomis bei sausio 1 dieną autobusai važiuos pagal sekmadienio tvarkaraštį. Gruodžio 26 dieną eismas bus organizuojamas pagal šeštadienio tvarkaraštį.\n\nŠie tvarkaraščio pakeitimai padės planuoti keliones per šventes visiems Elektrėnų krašto gyventojams, kurie naudojasi viešuoju transportu. Verta atkreipti dėmesį į šias datas prieš vykstant į susitikimus ar reikalus.\n\nTikslesnių laiko grafikų ir papildomos informacijos kviečiame ieškoti oficialioje Elektrėnų autobusų parko svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenuap.lt/naujienos/2026/del-autobusu-kursavimo-sventiniu-laikotarpiu/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta aktuali ir naudinga informacija gyventojams apie transporto tvarkaraščio pokyčius švenčių metu be išgalvotų faktų.",
+      "auto": true
     }
   ],
   "renginiai": [
