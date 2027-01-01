@@ -70,6 +70,40 @@
       "auto": true
     },
     {
+      "id": "sveikatos-nykstuku-manksta-elektrenu-d-2027-12-22-15108b",
+      "pavadinimas": "Sveikatos nykštukų mankšta Elektrėnų darželyje „Žiogelis“",
+      "data": "2027-12-22",
+      "tekstas": "Elektrėnų mokykloje-darželyje „Žiogelis“ vyko šventinė sveikatos nykštukų mankšta, kurią organizavo įstaigos psichologas ir visuomenės sveikatos specialistė.\n\nVaikai susirinko salėje, kur kartu su specialistais ir nykštukais mankštinosi, žaidė bei prisiminė pagrindines sveikatos stiprinimo taisykles. Veiklos pabaigoje mažieji gavo priminimus, padėsiančius nepamiršti sveikesnių kasdiennių įpročių.\n\nDaugiau informacijos apie darželio veiklą ir sveikatos biuro naujienas galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų mokykla-darželis „Žiogelis“",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/sveikatos-nykstuku-manksta-elektrenu-mokykloje-darzelyje-ziogelis/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija apie sveikatos renginį darželyje be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "pokyciai-zemetvarkos-paslaugose-nuo-20-2026-12-29-7148d6",
+      "pavadinimas": "Pokyčiai žemėtvarkos paslaugose nuo 2027 metų",
+      "data": "2026-12-29",
+      "tekstas": "Baigiant valstybinės žemės valdymo pertvarką, nuo 2027 metų sausio 1 dienos keičiasi žemėtvarkos paslaugų teikimo tvarka. Savivaldybės perims valstybinę žemę ir kaimo gyvenamosiose vietovėse, o pagrindinis šio žingsnio tikslas yra sprendimus priimti vietos lygmeniu.\n\nElektrėnų krašto gyventojams ir verslui tai reiškia, kad dėl valstybinės žemės nuomos, panaudos, sutikimų statyboms ar žemės sklypų pertvarkymo reikės kreiptis į savivaldybę. Tuo metu valstybinės žemės pardavimo klausimai ir privačios žemės sandoriai liks Nacionalinės žemės tarnybos kompetencijoje.\n\nIšsamią informaciją bei atmintines apie tai, kur kreiptis dėl konkrečių paslaugų, gyventojai gali rasti Elektrėnų savivaldybės ir Nacionalinės žemės tarnybos interneto svetainėse.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8133",
+      "ivertinimas": 4,
+      "kodel": "Naujiena trumpai ir aiškiai informuoja apie būsimus žemėtvarkos paslaugų pokyčius Elektrėnų krašto gyventojams.",
+      "auto": true
+    },
+    {
       "id": "pamokeles-vievio-pradinukams-apie-saug-2026-12-22-1e0565",
       "pavadinimas": "Pamokėlės Vievio pradinukams apie saugumą žiemą",
       "data": "2026-12-22",
@@ -84,6 +118,23 @@
       "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
       "ivertinimas": 4,
       "kodel": "Naujiena parengta remiantis tik pateiktu šaltiniu, be išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "semeliskiu-darzelio-gandriukas-vaikai-2026-12-22-95fc4e",
+      "pavadinimas": "Semeliškių darželio „Gandriukas“ vaikai dalyvavo sveikos mitybos valandėlėje",
+      "data": "2026-12-22",
+      "tekstas": "Semeliškių vaikų darželio „Gandriukas“ ugdytiniai susitiko su visuomenės sveikatos specialiste Aurelija Kuzmičiene. Užsiėmimo metu vaikai susipažino su sveikais maisto produktais, aptarė vaisių, daržovių, grūdinių bei pieno produktų naudą augančiam organizmui, taip pat sužinojo apie vandens gėrimo ir sveikų užkandžių svarbą.\n\nPraktinės veiklos dalyviai dėliojo sveikos mitybos piramidę ir mokėsi atpažinti skirtingas maisto grupes. Vaikai sužinojo, kurios maisto grupuotės yra pačios svarbiausios kasdienai, o kurių gaminių reikėtų vartoti saikingiau ir rečiau.\n\nDaugiau informacijos apie šį renginį ir kitas visuomenės sveikatos biuro veiklas galima rasti interneto svetainėje www.elektrenuvsb.lt.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Semeliškių vaikų darželis „Gandriukas“",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/semeliskiu-vaiku-darzelio-gandriukas-sveikos-mitybos-valandele/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena trumpai ir ramiai nušviečia sveikatos biuro užsiėmimą darželyje be išgalvotų faktų.",
       "auto": true
     },
     {
