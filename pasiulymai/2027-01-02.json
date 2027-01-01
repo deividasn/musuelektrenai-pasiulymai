@@ -1,0 +1,162 @@
+{
+  "sukurta": "2027-01-02",
+  "naujienos": [
+    {
+      "id": "oru-perspejimas-elektrenuose-arteja-sm-2027-01-02-2b67eb",
+      "pavadinimas": "Orų perspėjimas Elektrėnuose: artėja smarkus snygis",
+      "data": "2027-01-02",
+      "tekstas": "Artimiausiomis dienomis Elektrėnų krašte prognozuojami nepalankūs orai, o meteorologai perspėja apie artėjantį smarkų snygį.\n\nPlanuodamas keliones, laiką prie Elektrėnų marių ar darbus lauke, atidžiai įvertink oro sąlygas ir būk atsargus kelyje.\n\nNaujausią orų prognozę ir daugiau informacijos rasi Lietuvos hidrometeorologijos tarnybos interneto svetainėje meteo.lt.",
+      "svarbu": true,
+      "galioja": "2027-01-04",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.75556,
+        24.67472
+      ],
+      "nuoroda": "https://www.meteo.lt/prognozes/vietoves/elektrenai/",
+      "ivertinimas": 5,
+      "kodel": "Pateikta tiksli ir saugi orų informacija iš oficialaus šaltinio be jokių išgalvotų faktų.",
+      "auto": true
+    },
+    {
+      "id": "vievio-pradinukams-pamokeles-apie-ziem-2026-12-22-cacb4c",
+      "pavadinimas": "Vievio pradinukams – pamokėlės apie žiemos pavojus ir saugumą",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje vyko edukacinės pamokėlės pradinukams apie žiemos pavojus, galimas traumas ir jų prevenciją. Jų metu mokiniai aptarė, kaip saugiai elgtis ant slidžių šaligatvių, kalniukų bei užšalusių vandens telkinių, ir kalbėjosi apie nušalimus bei griuvimus.\n\nVaikai sužinojo, kaip tinkamai apsirengti šaltuoju metu laiku, kaip pasirūpinti savo saugumu ir kaip elgtis susižeidus ar pastebėjus nelaimės ištiktą žmogų. Taip pat buvo priminta apie būtinybę kreiptis pagalbos į suaugusiuosius ar skambinti skubiosios pagalbos numeriu 112.\n\nDaugiau informacijos apie šią visuomenės sveikatos specialistės Dovilės Kieravičienės veiklą galima rasti Elektrėnų visuomenės sveikatos biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa, bendruomenei naudinga informacija be išgalvotų faktų.",
+      "auto": true
+    }
+  ],
+  "renginiai": [
+    {
+      "id": "22saus-pn-18-00broliu-tautku-rondo-sve-2027-01-02-fcf520",
+      "pavadinimas": "22saus.pn 18:00BROLIŲ TAUTKŲ RONDO švenčia 50-IES METŲ ĮKŪRIMO JUBILIEJŲ!Elektrėnų kultūros centrasnuo 26 €",
+      "pradzia": "2027-01-02T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras/164512-koncertas-broliu-tautku-rondo-svencia-50-ies-metu-ikurimo-jubilieju-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "19kov-pn-18-00z-levicki-ir-v-lukocius-2027-01-02-f62e37",
+      "pavadinimas": "19kov.pn 18:00Z. LEVICKI IR V. LUKOČIUS | NUO QUEEN IKI KLASIKOS GENIJŲElektrėnų kultūros centrasnuo 26,70 €",
+      "pradzia": "2027-01-02T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras/178214-koncertas-z-levicki-ir-v-lukocius-nuo-queen-iki-klasikos-geniju-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "elektrenu-kulturos-centras-3-2027-01-02-b5b9a4",
+      "pavadinimas": "Elektrėnų kultūros centras – 3",
+      "pradzia": "2027-01-02T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "teatro-komedija-kameros-karaliuselektr-2027-01-02-7feb77",
+      "pavadinimas": "Teatro komedija KAMEROS KARALIUSElektrėnų kultūros centrasnuo 26,60 €",
+      "pradzia": "2027-01-02T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/teatras/elektrenai/elektrenu-kulturos-centras/178200-teatras-kameros-karalius-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "teatro-komedija-atostogos-su-zmonaelek-2027-01-02-2ba9e1",
+      "pavadinimas": "TEATRO KOMEDIJA | ATOSTOGOS SU ŽMONAElektrėnų kultūros centrasnuo 30 €",
+      "pradzia": "2027-01-02T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/teatras/elektrenai/elektrenu-kulturos-centras/170032-teatras-teatro-komedija-atostogos-su-zmona-elektrenai-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "4vas-kt-19-00-romantic-sax-italiska-pr-2027-01-02-c1895e",
+      "pavadinimas": "4vas.kt 19:00„ROMANTIC SAX“ – ITALIŠKA PROGRAMA / JUOZAS KURAITIS (saksofonas)Elektrėnų kultūros centrasnuo 26,60 €",
+      "pradzia": "2027-01-02T19:00",
+      "pabaiga": "",
+      "kategorija": "koncertas",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/koncertai/elektrenai/elektrenu-kulturos-centras/155945-koncertas-romantic-sax-italiska-programa-juozas-kuraitis-saksofonas-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    }
+  ],
+  "vietos": []
+}
