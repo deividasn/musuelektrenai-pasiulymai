@@ -53,6 +53,23 @@
       "auto": true
     },
     {
+      "id": "pamirsote-europos-sveikatos-draudimo-k-2026-12-29-998c34",
+      "pavadinimas": "Pamiršote Europos sveikatos draudimo kortelę? Pagelbės internetu gaunamas sertifikatas",
+      "data": "2026-12-29",
+      "tekstas": "Jei išvykai į užsienį pamiršai pasiimti Europos sveikatos draudimo kortelę arba nespėjai jos užsisakyti, Valstybinė ligonių kasa primena apie paprastą išeitį. Ją gali pakeisti nemokamas sertifikatas, kurį galima per kelias minutes savarankiškai susiformuoti internetu būnant net ir svetur.\n\nElektrėnų krašto gyventojui, keliaujančiam po Europą, tai reiškia ramesnę kelionę. Šį dokumentą nesunkiai atsisiųsi į savo telefoną, o prireikus galėsi pateikti užsienio gydymo įstaigoje. Taip pat gali pasirūpinti ir savo nepilnamečiais vaikais.\n\nPrisijunk prie ligonių kasos informacinės sistemos per Elektroninių valdžios vartus ir atsisiųsk dokumentą. Daugiau informacijos rasi Valstybinės ligonių kasos interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.7852,
+        24.6662
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8132",
+      "ivertinimas": 5,
+      "kodel": "Naujiena naudinga gyventojams, aiškiai pateikiama be išgalvotų faktų ir atitinka portalo toną.",
+      "auto": true
+    },
+    {
       "id": "sveikatos-nykstuku-manksta-elektrenu-m-2027-12-22-bc56ee",
       "pavadinimas": "Sveikatos nykštukų mankšta Elektrėnų mokykloje-darželyje „Žiogelis“",
       "data": "2027-12-22",
@@ -101,6 +118,23 @@
       "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8133",
       "ivertinimas": 4,
       "kodel": "Naujiena trumpai ir aiškiai informuoja apie būsimus žemėtvarkos paslaugų pokyčius Elektrėnų krašto gyventojams.",
+      "auto": true
+    },
+    {
+      "id": "keiciasi-zemetvarkos-paslaugu-teikimo-2026-12-29-e06d98",
+      "pavadinimas": "Keičiasi žemėtvarkos paslaugų teikimo tvarka",
+      "data": "2026-12-29",
+      "tekstas": "Baigiant įgyvendinti valstybinės žemės valdymo pertvarką, nuo ateinančių metų sausio mėnesio keičiasi žemėtvarkos paslaugų teikimo tvarka. Savivaldybės perims valstybinę žemę ir kaimo gyvenamosiose vietovėse, kad daugiau sprendimų būtų priimta vietos lygmeniu.\n\nElektrėnų krašto gyventojui tai reiškia, kad dėl valstybinės žemės nuomos, panaudos ar sutikimų statyti statinius reikės kreiptis tiesiai į savivaldybę. Nacionalinė žemės tarnyba ir toliau spręs valstybinės žemės pardavimo klausimus bei išduos pažymas dėl privačios žemės sandorių.\n\nDaugiau informacijos ir išsamias atmintines gyventojai gali rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8133",
+      "ivertinimas": 4,
+      "kodel": "Tekstas parengtas tiksliai pagal šaltinį, laikantis bendruomeniško tono ir nurodytų apribojimų.",
       "auto": true
     },
     {
@@ -251,6 +285,26 @@
       "aprasas": "",
       "kaina": "",
       "nuoroda": "https://allevents.lt/teatras/elektrenai/elektrenu-kulturos-centras/166346-teatras-teatro-komedija-poru-terapija-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "teatro-komedija-atostogos-su-zmonaelek-2027-01-01-b0ed5d",
+      "pavadinimas": "TEATRO KOMEDIJA | ATOSTOGOS SU ŽMONAElektrėnų kultūros centrasnuo 30 €",
+      "pradzia": "2027-01-01T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/teatras/elektrenai/elektrenu-kulturos-centras/170032-teatras-teatro-komedija-atostogos-su-zmona-elektrenai-elektrenai-2027-bilietai",
       "saltinis": "https://allevents.lt/koncertai/elektrenai",
       "ivertinimas": 3,
       "kodel": "Renginys iš AllEvents Elektrėnai.",
