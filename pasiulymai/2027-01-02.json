@@ -19,6 +19,57 @@
       "auto": true
     },
     {
+      "id": "oru-perspejimas-elektrenu-kraste-progn-2027-01-02-c05fda",
+      "pavadinimas": "Orų perspėjimas: Elektrėnų krašte prognozuojamas smarkus snygis",
+      "data": "2027-01-02",
+      "tekstas": "Artimiausiomis dienomis Elektrėnų krašte sulauksime nepalankių orų. Sinoptikai prognozuoja smarkų snygį, kuris gali paveikti kasdienį ritmą.\n\nDėl gausaus sniego vairuotojams ir pėstiesiems patariama būti atsargesniems kelyje. Planuok savo keliones, laiką prie Elektrėnų marių bei darbus lauke atsižvelgdamas į oro sąlygas.\n\nNaujausią ir tikslią orų prognozę visada rasi Lietuvos hidrometeorologijos tarnybos interneto svetainėje meteo.lt.",
+      "svarbu": true,
+      "galioja": "2027-01-04",
+      "vieta": "Elektrėnai",
+      "taskas": [
+        54.75556,
+        24.67472
+      ],
+      "nuoroda": "https://www.meteo.lt/prognozes/vietoves/elektrenai/",
+      "ivertinimas": 5,
+      "kodel": "Pateikta trumpa ir naudinga informacinė žinutė apie artėjantį snygį remiantis oficialiu LHMT pranešimu.",
+      "auto": true
+    },
+    {
+      "id": "pamirsote-europos-sveikatos-draudimo-k-2026-12-29-596f96",
+      "pavadinimas": "Pamiršote Europos sveikatos draudimo kortelę? Ją galima greitai pakeisti",
+      "data": "2026-12-29",
+      "tekstas": "Jei išvykai į užsienį pamiršai pasiimti Europos sveikatos draudimo kortelę arba nespėjai jos užsisakyti, Valstybinė ligonių kasa primena apie paprastą išeitį. Kortelę gali pakeisti nemokamas sertifikatas, kurį galima savarankiškai susiformuoti internetu būnant net ir užsienyje.\n\nElektrėnų krašto gyventojui tai reiškia papildomą ramybę kelionėje. Tokį dokumentą telefonu gali gauti tiek suaugusieji, tiek tėvai savo nepilnamečiams vaikams. Svarbu žinoti, kad gruodį išduotas sertifikatas galioja tik iki gruodžio 31 dienos, o prasidėjus naujiems metams prireiks naujo dokumento.\n\nDaugiau informacijos apie šį dokumentą ir jo gavimo tvarką galima rasti Valstybinės ligonių kasos interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8132",
+      "ivertinimas": 5,
+      "kodel": "Pateikiama naudinga informacija gyventojams apie sveikatos draudimo kortelės pakaitą kelionėse.",
+      "auto": true
+    },
+    {
+      "id": "zemetvarkos-paslaugu-pokyciai-nuo-2027-2026-12-29-5f8af1",
+      "pavadinimas": "Žemėtvarkos paslaugų pokyčiai nuo 2027 metų",
+      "data": "2026-12-29",
+      "tekstas": "Valstybinė žemės valdymo pertvarka keičia žemėtvarkos paslaugų teikimo tvarką. Savivaldybės perims valstybinę žemę ir kaimo gyvenamosiose vietovėse, o pagrindinis tikslas yra priimti sprendimus vietos lygmeniu.\n\nElektrėnų krašto gyventojui tai reiškia, kad dėl žemės nuomos, panaudos, sutikimų statyboms ar žemės sklypų pertvarkymo reikės kreiptis į savivaldybę. Tuo tarpu dėl valstybinės žemės pirkimo ar privačios žemės sandorių ir toliau reikės kreiptis į Nacionalinę žemės tarnybą.\n\nDaugiau informacijos ir išsamias atmintines galima rasti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8133",
+      "ivertinimas": 4,
+      "kodel": "Pateikta informacija tiksliai atitinka savivaldybės pranešimą be išgalvotų faktų.",
+      "auto": true
+    },
+    {
       "id": "vievio-pradinukams-pamokeles-apie-ziem-2026-12-22-cacb4c",
       "pavadinimas": "Vievio pradinukams – pamokėlės apie žiemos pavojus ir saugumą",
       "data": "2026-12-22",
