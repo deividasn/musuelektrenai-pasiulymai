@@ -85,6 +85,40 @@
       "ivertinimas": 4,
       "kodel": "Pateikta trumpa, bendruomenei naudinga informacija be išgalvotų faktų.",
       "auto": true
+    },
+    {
+      "id": "elektrenu-savivaldybeje-igyvendinamas-2026-12-22-237df4",
+      "pavadinimas": "Elektrėnų savivaldybėje įgyvendinamas socialinio būsto fondo plėtros projektas",
+      "data": "2026-12-22",
+      "tekstas": "Elektrėnų savivaldybė praneša apie pradedamą įgyvendinti projektą „Socialinio būsto fondo plėtra Elektrėnų savivaldybėje“. Šio sumanymu siekiama padidinti socialinio būsto prieinamumą savivaldybėje gyventojams, kuriems reikalinga valstybės parama būstui įsigyti ar išsinuomoti.\n\nGyventojams tai reiškia galimybę ateityje tikėtis didesnės socialinio būsto pasiūlos, kas yra svarbu šeimoms bei asmenims, laukiantiems eilėje paramos. Tokie projektai prisideda prie bendruomenės stabilumo ir padeda spręsti būsto trūkumo klausimus.\n\nIšsamesnę informaciją apie projekto eigą, numatomus darbus ir sąlygas kviečiame sekti Elektrėnų savivaldybės interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Elektrėnų savivaldybė",
+      "taskas": [
+        54.785,
+        24.663
+      ],
+      "nuoroda": "https://www.elektrenai.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_name[1]=m_article_view&article_id=8129",
+      "ivertinimas": 4,
+      "kodel": "Pateikta trumpa ir tiksli informacija iš oficialaus pranešimo apie socialinio būsto plėtrą savivaldybėje.",
+      "auto": true
+    },
+    {
+      "id": "vievio-pradinukams-pamokeles-apie-saug-2026-12-22-0cb70c",
+      "pavadinimas": "Vievio pradinukams – pamokėlės apie saugias žiemos pramogas",
+      "data": "2026-12-22",
+      "tekstas": "Vievio Jurgio Milančiaus pradinėje mokykloje vyko visuomenės sveikatos specialistės pamokėlės pradinių klasių mokiniams. Jų metu mokiniai aptarė žiemos pavojus, galimas traumas bei būdus, kaip jų išvengti.\n\nŠios žinios padeda mūsų krašto vaikams saugiau jaustis einant slidžiais šaligatviais, žaidžiant lauke ar čiuožinėjant. Vaikai sužinojo, kaip teisingai rengtis šaltuoju metu, kaip atpažinti nušalimus bei kaip elgtis susižeidus ar pastebėjus nelaimę.\n\nDaugiau informacijos apie Visuomenės sveikatos biuro veiklą ir organizuojamas pamokėles galima rasti biuro interneto svetainėje.",
+      "svarbu": false,
+      "galioja": "",
+      "vieta": "Vievio Jurgio Milančiaus pradinė mokykla",
+      "taskas": [
+        54.78565,
+        24.6654
+      ],
+      "nuoroda": "https://www.elektrenuvsb.lt/naujienos/apie-ziemos-pavojus-vievio-jurgio-milanciaus-pradineje-mokykloje/",
+      "ivertinimas": 4,
+      "kodel": "Naujiena paremta tik pateiktu šaltiniu be jokių išgalvotų faktų.",
+      "auto": true
     }
   ],
   "renginiai": [
@@ -183,6 +217,26 @@
       "aprasas": "",
       "kaina": "",
       "nuoroda": "https://allevents.lt/teatras/elektrenai/elektrenu-kulturos-centras/170032-teatras-teatro-komedija-atostogos-su-zmona-elektrenai-elektrenai-2027-bilietai",
+      "saltinis": "https://allevents.lt/koncertai/elektrenai",
+      "ivertinimas": 3,
+      "kodel": "Renginys iš AllEvents Elektrėnai.",
+      "auto": false
+    },
+    {
+      "id": "premjera-pagrobimaselektrenu-kulturos-2027-01-02-2aa163",
+      "pavadinimas": "Premjera PAGROBIMASElektrėnų kultūros centrasnuo 29 €",
+      "pradzia": "2027-01-02T00:00",
+      "pabaiga": "",
+      "kategorija": "kita",
+      "vieta": "Elektrėnų kultūros centras",
+      "adresas": "Draugystės g. 2, Elektrėnai",
+      "taskas": [
+        54.78287,
+        24.66016
+      ],
+      "aprasas": "",
+      "kaina": "",
+      "nuoroda": "https://allevents.lt/teatras/elektrenai/elektrenu-kulturos-centras/175878-teatras-premjera-pagrobimas-elektrenai-2027-bilietai",
       "saltinis": "https://allevents.lt/koncertai/elektrenai",
       "ivertinimas": 3,
       "kodel": "Renginys iš AllEvents Elektrėnai.",
