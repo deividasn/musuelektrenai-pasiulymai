@@ -36,6 +36,23 @@
       "auto": true
     },
     {
+      "id": "oru-perspejimas-elektrenuose-smarkus-s-2027-01-02-29f32f",
+      "pavadinimas": "Orų perspėjimas Elektrėnuose: smarkus snygis",
+      "data": "2027-01-02",
+      "tekstas": "Artimiausiomis dienomis Elektrėnų krašte prognozuojami nepalankūs orai: smarkus snygis.\n\nPlanuodamas keliones, laiką prie Elektrėnų marių ar darbus lauke, pasitikrink naujausią LHMT prognozę.\n\nŠaltinis: LHMT (meteo.lt).",
+      "svarbu": true,
+      "galioja": "2027-01-04",
+      "vieta": "Elektrėnų marios",
+      "taskas": [
+        54.75556,
+        24.67472
+      ],
+      "nuoroda": "https://www.meteo.lt/prognozes/vietoves/elektrenai/",
+      "ivertinimas": 5,
+      "kodel": "Surinkta iš LHMT (meteo.lt).",
+      "auto": true
+    },
+    {
       "id": "pamirsote-europos-sveikatos-draudimo-k-2026-12-29-596f96",
       "pavadinimas": "Pamiršote Europos sveikatos draudimo kortelę? Ją galima greitai pakeisti",
       "data": "2026-12-29",
